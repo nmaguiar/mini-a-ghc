@@ -8,8 +8,8 @@ RUN apt-get update -y\
  && rm -rf /var/lib/apt/lists/*\
  && rm -rf /tmp/*\
  && rm -rf /var/tmp/*\
- && /openaf/opack install ghcopilot tika lucene\
- && /openaf/opack install mini-a -force\
+ && /openaf/opack install ghcopilot tika\
+ && /openaf/opack install mini-a AWS Mermaid S3 oJob-common Jsoup lucene -force\
  && mkdir -p /openaf/ojobs\
  && curl -s https://ojob.io/oaf/colorFormats.yaml > /openaf/ojobs/colorFormats.yaml\
  && /openaf/oaf --sb /openaf/ojobs/colorFormats.yaml\
