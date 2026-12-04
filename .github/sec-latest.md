@@ -138,7 +138,178 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-19617      
 │                       │      ├ PublishedDate   : 2026-08-14T06:17:14.41Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T11:17:17.687Z 
-│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-19617 
+│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       │      ├ PkgID           : libc-bin@2.44-1ubuntu2.1 
+│                       │      ├ PkgName         : libc-bin 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&di
+│                       │      │                  │       stro=ubuntu-26.10 
+│                       │      │                  ╰ UID : eeab38a80cd1a963 
+│                       │      ├ InstalledVersion: 2.44-1ubuntu2.1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:3f165fb31d544ebbf613387591ab8a89e3fe37e490550b7878954
+│                       │      │                   855142797a5 
+│                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                       │      │                   CP949 character conversion 
+│                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                       │      │                   and ignoring invalid characters, in the GNU C Library
+│                       │      │                   version 2.1 or later may result in the converter reading
+│                       │      │                   past the end of the input buffer, causing the calling
+│                       │      │                   application to crash.
+│                       │      │                   
+│                       │      │                   When the CP949 decoder encounters an invalid input byte
+│                       │      │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                       │      │                   tracking the read buffer position twice.  If //IGNORE is set
+│                       │      │                    on the destination encoding and this sequence is at the end
+│                       │      │                    of the input buffer, the decoder may then end up reading
+│                       │      │                   past the bounds of the input buffer.  To exploit this, the
+│                       │      │                   target iconv function needs to set //IGNORE on the
+│                       │      │                   destination of the conversion and the input and encoding
+│                       │      │                   needs to be attacker controlled. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-126
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-121757       
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757             
+│                       │      │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016        
+│                       │      │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=adviso
+│                       │      │                  ries/GLIBC-SA-2026-0029                                      
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121757             
+│                       │      │                                                                               
+│                       │      │                  https://www.openwall.com/lists/oss-security/2026/11/17/32    
+│                       │      ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                       │      ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       │      ├ PkgID           : libc-gconv-modules-extra@2.44-1ubuntu2.1 
+│                       │      ├ PkgName         : libc-gconv-modules-extra 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2
+│                       │      │                  │       .1?arch=amd64&distro=ubuntu-26.10 
+│                       │      │                  ╰ UID : 3eb0f6445f842d2f 
+│                       │      ├ InstalledVersion: 2.44-1ubuntu2.1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:08c68d681a17ba7e8a4a5ed52d6438785d0808d01d3c6fe7c5478
+│                       │      │                   fdc275704ad 
+│                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                       │      │                   CP949 character conversion 
+│                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                       │      │                   and ignoring invalid characters, in the GNU C Library
+│                       │      │                   version 2.1 or later may result in the converter reading
+│                       │      │                   past the end of the input buffer, causing the calling
+│                       │      │                   application to crash.
+│                       │      │                   
+│                       │      │                   When the CP949 decoder encounters an invalid input byte
+│                       │      │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                       │      │                   tracking the read buffer position twice.  If //IGNORE is set
+│                       │      │                    on the destination encoding and this sequence is at the end
+│                       │      │                    of the input buffer, the decoder may then end up reading
+│                       │      │                   past the bounds of the input buffer.  To exploit this, the
+│                       │      │                   target iconv function needs to set //IGNORE on the
+│                       │      │                   destination of the conversion and the input and encoding
+│                       │      │                   needs to be attacker controlled. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-126
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-121757       
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757             
+│                       │      │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016        
+│                       │      │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=adviso
+│                       │      │                  ries/GLIBC-SA-2026-0029                                      
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121757             
+│                       │      │                                                                               
+│                       │      │                  https://www.openwall.com/lists/oss-security/2026/11/17/32    
+│                       │      ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                       │      ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       │      ├ PkgID           : libc6@2.44-1ubuntu2.1 
+│                       │      ├ PkgName         : libc6 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distr
+│                       │      │                  │       o=ubuntu-26.10 
+│                       │      │                  ╰ UID : ba80b5396e4b04d5 
+│                       │      ├ InstalledVersion: 2.44-1ubuntu2.1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:67fccb45e313f795153df5bc6e521e406adfa8561a2dc18694576
+│                       │      │                   958c8d3fe5b 
+│                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                       │      │                   CP949 character conversion 
+│                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                       │      │                   and ignoring invalid characters, in the GNU C Library
+│                       │      │                   version 2.1 or later may result in the converter reading
+│                       │      │                   past the end of the input buffer, causing the calling
+│                       │      │                   application to crash.
+│                       │      │                   
+│                       │      │                   When the CP949 decoder encounters an invalid input byte
+│                       │      │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                       │      │                   tracking the read buffer position twice.  If //IGNORE is set
+│                       │      │                    on the destination encoding and this sequence is at the end
+│                       │      │                    of the input buffer, the decoder may then end up reading
+│                       │      │                   past the bounds of the input buffer.  To exploit this, the
+│                       │      │                   target iconv function needs to set //IGNORE on the
+│                       │      │                   destination of the conversion and the input and encoding
+│                       │      │                   needs to be attacker controlled. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-126
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-121757       
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757             
+│                       │      │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016        
+│                       │      │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=adviso
+│                       │      │                  ries/GLIBC-SA-2026-0029                                      
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121757             
+│                       │      │                                                                               
+│                       │      │                  https://www.openwall.com/lists/oss-security/2026/11/17/32    
+│                       │      ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                       │      ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-19617 
 │                       │      ├ PkgID           : libdevmapper1.02.1@2:1.02.205-2ubuntu4 
 │                       │      ├ PkgName         : libdevmapper1.02.1 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libdevmapper1.02.1@1.02.205-2ubuntu4?a
@@ -185,7 +356,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-19617      
 │                       │      ├ PublishedDate   : 2026-08-14T06:17:14.41Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T11:17:17.687Z 
-│                       ├ [4]  ╭ VulnerabilityID : CVE-2025-66382 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2025-66382 
 │                       │      ├ PkgID           : libexpat1@2.8.3-1ubuntu1 
 │                       │      ├ PkgName         : libexpat1 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libexpat1@2.8.3-1ubuntu1?arch=amd64&di
@@ -242,7 +413,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2025-66382              
 │                       │      ├ PublishedDate   : 2025-11-28T07:15:57.9Z 
 │                       │      ╰ LastModifiedDate: 2026-10-19T13:10:00.11Z 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : libnss-systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libnss-systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@261.3-0ubuntu3?arch=amd
@@ -437,7 +608,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : libnss-systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libnss-systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@261.3-0ubuntu3?arch=amd
@@ -484,7 +655,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : libpam-systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libpam-systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@261.3-0ubuntu3?arch=amd
@@ -679,7 +850,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [11] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : libpam-systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libpam-systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@261.3-0ubuntu3?arch=amd
@@ -726,7 +897,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [12] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │      ├ PkgID           : libsasl2-2@2.1.28+dfsg1-11ubuntu2 
 │                       │      ├ PkgName         : libsasl2-2 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-2@2.1.28%2Bdfsg1-11ubuntu2?ar
@@ -787,7 +958,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107161             
 │                       │      ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [13] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │      ├ PkgID           : libsasl2-modules@2.1.28+dfsg1-11ubuntu2 
 │                       │      ├ PkgName         : libsasl2-modules 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules@2.1.28%2Bdfsg1-11ubun
@@ -848,7 +1019,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107161             
 │                       │      ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [11] ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [14] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │      ├ PkgID           : libsasl2-modules-db@2.1.28+dfsg1-11ubuntu2 
 │                       │      ├ PkgName         : libsasl2-modules-db 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules-db@2.1.28%2Bdfsg1-11u
@@ -909,7 +1080,210 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107161             
 │                       │      ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [12] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [15] ╭ VulnerabilityID : CVE-2026-120667 
+│                       │      ├ PkgID           : libssl4@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : libssl4 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl4@4.0.3-1ubuntu1?arch=amd64&dist
+│                       │      │                  │       ro=ubuntu-26.10 
+│                       │      │                  ╰ UID : b08aa66170dce871 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:1792df5082445c378363706716a8e9cb2338ff1bb81b80ee2f474
+│                       │      │                   3affd722534 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
+│                       │      │                    during ASN.1 re-encoding 
+│                       │      ├ Description     : Issue summary: An application that parses a maliciously
+│                       │      │                   crafted DER CRL,
+│                       │      │                   certificate or CSR from a buffer larger than 4 GiB may
+│                       │      │                   trigger a heap buffer
+│                       │      │                   overflow when OpenSSL re-encodes the item's cached
+│                       │      │                   encoding.
+│                       │      │                   
+│                       │      │                   Impact summary: An attacker who supplies a crafted CRL,
+│                       │      │                   certificate or CSR to
+│                       │      │                   an application that parses untrusted DER from a buffer
+│                       │      │                   larger than 4 GiB
+│                       │      │                   causes a heap out-of-bounds write of attacker-controlled
+│                       │      │                   data, crashing the
+│                       │      │                   process: Denial of Service.
+│                       │      │                   CWE: CWE-787: Out-of-bounds Write
+│                       │      │                   Description: ASN1_item_i2d() encodes an item in two passes,
+│                       │      │                   sizing the buffer
+│                       │      │                   first and writing it second. For an item with a cached DER
+│                       │      │                   encoding,
+│                       │      │                   ossl_asn1_enc_restore() reports that length through an int
+│                       │      │                   while copying the
+│                       │      │                   full long. A cached encoding longer than INT_MAX is reported
+│                       │      │                    truncated, so the
+│                       │      │                   caller allocates a small buffer and the second pass copies
+│                       │      │                   the whole span into
+│                       │      │                   it.
+│                       │      │                   The cache is kept for the signed parts of CRLs, certificates
+│                       │      │                    and CSRs. Parsing
+│                       │      │                   a CRL reaches it: d2i_X509_CRL() fingerprints the CRL and
+│                       │      │                   re-encodes that
+│                       │      │                   part, and a CRL inside PKCS#7 or CMS triggers it when the
+│                       │      │                   container is parsed.
+│                       │      │                   Certificates reach it at the first X509_verify() or
+│                       │      │                   extension-cache
+│                       │      │                   fingerprint, CSRs at X509_REQ_verify(). The attacker must
+│                       │      │                   supply a DER object
+│                       │      │                   whose signed part spans more than 2^32 bytes from a buffer
+│                       │      │                   of at least 4 GiB,
+│                       │      │                   on a platform with a 64-bit long. TLS, the HTTP CRL fetch,
+│                       │      │                   the BIO, PEM,
+│                       │      │                   decoder and store readers cap input below 4 GiB.
+│                       │      │                   The oversized copy runs off the end of the heap mapping and
+│                       │      │                   the process dies.
+│                       │      │                   Nothing is read out of bounds or returned to the attacker,
+│                       │      │                   and the fixed
+│                       │      │                   overrun size leaves no partial overwrite to steer.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-787
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-120667       
+│                       │      │                  https://github.com/openssl/openssl/commit/8257d58a42033fd7ea4
+│                       │      │                  cc439cddcb0c71a879d47                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e70e09fbecc5c1dc2dd
+│                       │      │                  159cb63216bf06318e579                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-120667             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-120667             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [16] ╭ VulnerabilityID : CVE-2026-123780 
+│                       │      ├ PkgID           : libssl4@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : libssl4 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl4@4.0.3-1ubuntu1?arch=amd64&dist
+│                       │      │                  │       ro=ubuntu-26.10 
+│                       │      │                  ╰ UID : b08aa66170dce871 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:6834147c2cd31c8e7cd3767b78f3a15520aaead728b44dba3102d
+│                       │      │                   ed849ef0923 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
+│                       │      │                   from repeated ClientHello messages 
+│                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
+│                       │      │                   server process
+│                       │      │                   repeated ClientHellos on the same connection, causes the
+│                       │      │                   server to append
+│                       │      │                   every message to a per-connection buffer without any limit.
+│                       │      │                   This happens even
+│                       │      │                   if the server does not use ECH (Encrypted Client Hello)
+│                       │      │                   support.
+│                       │      │                   
+│                       │      │                   Impact summary: An unauthenticated peer can exhaust a
+│                       │      │                   server's memory by
+│                       │      │                   sending ClientHellos that the server retains, causing Denial
+│                       │      │                    of Service.
+│                       │      │                   Servers in their default configuration are affected,
+│                       │      │                   including TLS 1.2 only
+│                       │      │                   servers. The attacker must send as much data as is retained,
+│                       │      │                    and the memory is
+│                       │      │                   released when the connection is freed.
+│                       │      │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                       │      │                   Throttling
+│                       │      │                   Description: OpenSSL keeps a per-connection copy of the
+│                       │      │                   inner ClientHello so
+│                       │      │                   that ECH (Encrypted Client Hello) can confirm the handshake.
+│                       │      │                    However,
+│                       │      │                   the server appends every ClientHello carrying an
+│                       │      │                   encrypted_client_hello
+│                       │      │                   extension of type inner to that copy, including ones the
+│                       │      │                   server goes on
+│                       │      │                   to refuse, and the copy is only freed with the connection.
+│                       │      │                   Although ECH is only defined for TLS 1.3, this code runs for
+│                       │      │                    every ClientHello
+│                       │      │                   a server receives, whether or not the server has an ECH
+│                       │      │                   configuration and
+│                       │      │                   whether or not it supports TLS 1.3. ECH support is built in
+│                       │      │                   by default.
+│                       │      │                   Any peer that can make a server read one ClientHello after
+│                       │      │                   another on the same
+│                       │      │                   connection therefore controls how much memory that
+│                       │      │                   connection holds. By
+│                       │      │                   default a TLS 1.2 or DTLS 1.2 server refuses a
+│                       │      │                   client-initiated renegotiation
+│                       │      │                   with a warning alert and keeps the connection open, so a
+│                       │      │                   client that has
+│                       │      │                   completed a handshake can repeat this indefinitely. A DTLS
+│                       │      │                   server doing cookie
+│                       │      │                   exchange (as openssl s_server -dtls does, and as a DTLS
+│                       │      │                   listener created with
+│                       │      │                   SSL_new_listener() does by default in OpenSSL 4.1) reads
+│                       │      │                   ClientHellos the same
+│                       │      │                   way before the peer's address is validated, as does a TLS
+│                       │      │                   1.3 server that
+│                       │      │                   calls SSL_stateless() repeatedly on one SSL object. Servers
+│                       │      │                   using
+│                       │      │                   DTLSv1_listen() are not affected by the cookie exchange
+│                       │      │                   path, but are affected
+│                       │      │                   through renegotiation.
+│                       │      │                   Each ClientHello can add up to about 128 KB. The attacker
+│                       │      │                   must send as much
+│                       │      │                   data as the server retains, so there is no amplification,
+│                       │      │                   and the memory is
+│                       │      │                   freed when the application frees the connection. Because a
+│                       │      │                   single connection
+│                       │      │                   can grow without limit and servers in their default
+│                       │      │                   configuration are
+│                       │      │                   affected, this issue was assessed as Moderate severity.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-770
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-123780       
+│                       │      │                  https://github.com/openssl/openssl/commit/467a4a7f6095e65eb99
+│                       │      │                  25b64493073063c62f03f                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e268c987b15c19e01df
+│                       │      │                  b9151fe2083c61be87e40                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-123780             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-123780             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : libsystemd-shared@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libsystemd-shared 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@261.3-0ubuntu3?arch=
@@ -1104,7 +1478,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [13] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : libsystemd-shared@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libsystemd-shared 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@261.3-0ubuntu3?arch=
@@ -1151,7 +1525,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [14] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : libsystemd0@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libsystemd0 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@261.3-0ubuntu3?arch=amd64&
@@ -1346,7 +1720,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [15] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : libsystemd0@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libsystemd0 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@261.3-0ubuntu3?arch=amd64&
@@ -1393,7 +1767,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [16] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : libudev1@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libudev1 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@261.3-0ubuntu3?arch=amd64&dis
@@ -1588,7 +1962,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [17] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : libudev1@261.3-0ubuntu3 
 │                       │      ├ PkgName         : libudev1 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@261.3-0ubuntu3?arch=amd64&dis
@@ -1635,7 +2009,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [18] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [23] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │      ├ PkgID           : login.defs@1:4.19.3-2ubuntu2 
 │                       │      ├ PkgName         : login.defs 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login.defs@4.19.3-2ubuntu2?arch=all&di
@@ -1682,7 +2056,6 @@
 │                       │      │                           ╰ V3Score : 3.6 
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
-│                       │      │                  https://access.redhat.com/errata/RHSA-2025:20145             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2025:20559             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2024-56433        
 │                       │      │                  https://bugzilla.redhat.com/2334165                          
@@ -1695,7 +2068,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/9/ALSA-2025-20559.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20145                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20559                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bd
 │                       │      │                  d81a8c2d0029b6222728cf0/etc/login.defs#L238-L241             
@@ -1712,7 +2085,413 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2024-56433              
 │                       │      ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │      ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [19] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [24] ╭ VulnerabilityID : CVE-2026-120667 
+│                       │      ├ PkgID           : openssl@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dist
+│                       │      │                  │       ro=ubuntu-26.10 
+│                       │      │                  ╰ UID : 1bddc045dbd73bfd 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:946e076d2c47e33958f4049798c65c9e0129c78dc72f5ba9423d0
+│                       │      │                   06e41b6b430 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
+│                       │      │                    during ASN.1 re-encoding 
+│                       │      ├ Description     : Issue summary: An application that parses a maliciously
+│                       │      │                   crafted DER CRL,
+│                       │      │                   certificate or CSR from a buffer larger than 4 GiB may
+│                       │      │                   trigger a heap buffer
+│                       │      │                   overflow when OpenSSL re-encodes the item's cached
+│                       │      │                   encoding.
+│                       │      │                   
+│                       │      │                   Impact summary: An attacker who supplies a crafted CRL,
+│                       │      │                   certificate or CSR to
+│                       │      │                   an application that parses untrusted DER from a buffer
+│                       │      │                   larger than 4 GiB
+│                       │      │                   causes a heap out-of-bounds write of attacker-controlled
+│                       │      │                   data, crashing the
+│                       │      │                   process: Denial of Service.
+│                       │      │                   CWE: CWE-787: Out-of-bounds Write
+│                       │      │                   Description: ASN1_item_i2d() encodes an item in two passes,
+│                       │      │                   sizing the buffer
+│                       │      │                   first and writing it second. For an item with a cached DER
+│                       │      │                   encoding,
+│                       │      │                   ossl_asn1_enc_restore() reports that length through an int
+│                       │      │                   while copying the
+│                       │      │                   full long. A cached encoding longer than INT_MAX is reported
+│                       │      │                    truncated, so the
+│                       │      │                   caller allocates a small buffer and the second pass copies
+│                       │      │                   the whole span into
+│                       │      │                   it.
+│                       │      │                   The cache is kept for the signed parts of CRLs, certificates
+│                       │      │                    and CSRs. Parsing
+│                       │      │                   a CRL reaches it: d2i_X509_CRL() fingerprints the CRL and
+│                       │      │                   re-encodes that
+│                       │      │                   part, and a CRL inside PKCS#7 or CMS triggers it when the
+│                       │      │                   container is parsed.
+│                       │      │                   Certificates reach it at the first X509_verify() or
+│                       │      │                   extension-cache
+│                       │      │                   fingerprint, CSRs at X509_REQ_verify(). The attacker must
+│                       │      │                   supply a DER object
+│                       │      │                   whose signed part spans more than 2^32 bytes from a buffer
+│                       │      │                   of at least 4 GiB,
+│                       │      │                   on a platform with a 64-bit long. TLS, the HTTP CRL fetch,
+│                       │      │                   the BIO, PEM,
+│                       │      │                   decoder and store readers cap input below 4 GiB.
+│                       │      │                   The oversized copy runs off the end of the heap mapping and
+│                       │      │                   the process dies.
+│                       │      │                   Nothing is read out of bounds or returned to the attacker,
+│                       │      │                   and the fixed
+│                       │      │                   overrun size leaves no partial overwrite to steer.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-787
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-120667       
+│                       │      │                  https://github.com/openssl/openssl/commit/8257d58a42033fd7ea4
+│                       │      │                  cc439cddcb0c71a879d47                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e70e09fbecc5c1dc2dd
+│                       │      │                  159cb63216bf06318e579                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-120667             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-120667             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [25] ╭ VulnerabilityID : CVE-2026-123780 
+│                       │      ├ PkgID           : openssl@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dist
+│                       │      │                  │       ro=ubuntu-26.10 
+│                       │      │                  ╰ UID : 1bddc045dbd73bfd 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:b027b5b443abade467a13c20d7fb3f214d050a9a96b5b24aa34d1
+│                       │      │                   57f13030da3 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
+│                       │      │                   from repeated ClientHello messages 
+│                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
+│                       │      │                   server process
+│                       │      │                   repeated ClientHellos on the same connection, causes the
+│                       │      │                   server to append
+│                       │      │                   every message to a per-connection buffer without any limit.
+│                       │      │                   This happens even
+│                       │      │                   if the server does not use ECH (Encrypted Client Hello)
+│                       │      │                   support.
+│                       │      │                   
+│                       │      │                   Impact summary: An unauthenticated peer can exhaust a
+│                       │      │                   server's memory by
+│                       │      │                   sending ClientHellos that the server retains, causing Denial
+│                       │      │                    of Service.
+│                       │      │                   Servers in their default configuration are affected,
+│                       │      │                   including TLS 1.2 only
+│                       │      │                   servers. The attacker must send as much data as is retained,
+│                       │      │                    and the memory is
+│                       │      │                   released when the connection is freed.
+│                       │      │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                       │      │                   Throttling
+│                       │      │                   Description: OpenSSL keeps a per-connection copy of the
+│                       │      │                   inner ClientHello so
+│                       │      │                   that ECH (Encrypted Client Hello) can confirm the handshake.
+│                       │      │                    However,
+│                       │      │                   the server appends every ClientHello carrying an
+│                       │      │                   encrypted_client_hello
+│                       │      │                   extension of type inner to that copy, including ones the
+│                       │      │                   server goes on
+│                       │      │                   to refuse, and the copy is only freed with the connection.
+│                       │      │                   Although ECH is only defined for TLS 1.3, this code runs for
+│                       │      │                    every ClientHello
+│                       │      │                   a server receives, whether or not the server has an ECH
+│                       │      │                   configuration and
+│                       │      │                   whether or not it supports TLS 1.3. ECH support is built in
+│                       │      │                   by default.
+│                       │      │                   Any peer that can make a server read one ClientHello after
+│                       │      │                   another on the same
+│                       │      │                   connection therefore controls how much memory that
+│                       │      │                   connection holds. By
+│                       │      │                   default a TLS 1.2 or DTLS 1.2 server refuses a
+│                       │      │                   client-initiated renegotiation
+│                       │      │                   with a warning alert and keeps the connection open, so a
+│                       │      │                   client that has
+│                       │      │                   completed a handshake can repeat this indefinitely. A DTLS
+│                       │      │                   server doing cookie
+│                       │      │                   exchange (as openssl s_server -dtls does, and as a DTLS
+│                       │      │                   listener created with
+│                       │      │                   SSL_new_listener() does by default in OpenSSL 4.1) reads
+│                       │      │                   ClientHellos the same
+│                       │      │                   way before the peer's address is validated, as does a TLS
+│                       │      │                   1.3 server that
+│                       │      │                   calls SSL_stateless() repeatedly on one SSL object. Servers
+│                       │      │                   using
+│                       │      │                   DTLSv1_listen() are not affected by the cookie exchange
+│                       │      │                   path, but are affected
+│                       │      │                   through renegotiation.
+│                       │      │                   Each ClientHello can add up to about 128 KB. The attacker
+│                       │      │                   must send as much
+│                       │      │                   data as the server retains, so there is no amplification,
+│                       │      │                   and the memory is
+│                       │      │                   freed when the application frees the connection. Because a
+│                       │      │                   single connection
+│                       │      │                   can grow without limit and servers in their default
+│                       │      │                   configuration are
+│                       │      │                   affected, this issue was assessed as Moderate severity.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-770
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-123780       
+│                       │      │                  https://github.com/openssl/openssl/commit/467a4a7f6095e65eb99
+│                       │      │                  25b64493073063c62f03f                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e268c987b15c19e01df
+│                       │      │                  b9151fe2083c61be87e40                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-123780             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-123780             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [26] ╭ VulnerabilityID : CVE-2026-120667 
+│                       │      ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : openssl-provider-legacy 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu1
+│                       │      │                  │       ?arch=amd64&distro=ubuntu-26.10 
+│                       │      │                  ╰ UID : 8d1417118c68e7ad 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:d120135d408a4f9ea37241a9440f5b292cb395070ab970893420c
+│                       │      │                   8f46227cd53 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
+│                       │      │                    during ASN.1 re-encoding 
+│                       │      ├ Description     : Issue summary: An application that parses a maliciously
+│                       │      │                   crafted DER CRL,
+│                       │      │                   certificate or CSR from a buffer larger than 4 GiB may
+│                       │      │                   trigger a heap buffer
+│                       │      │                   overflow when OpenSSL re-encodes the item's cached
+│                       │      │                   encoding.
+│                       │      │                   
+│                       │      │                   Impact summary: An attacker who supplies a crafted CRL,
+│                       │      │                   certificate or CSR to
+│                       │      │                   an application that parses untrusted DER from a buffer
+│                       │      │                   larger than 4 GiB
+│                       │      │                   causes a heap out-of-bounds write of attacker-controlled
+│                       │      │                   data, crashing the
+│                       │      │                   process: Denial of Service.
+│                       │      │                   CWE: CWE-787: Out-of-bounds Write
+│                       │      │                   Description: ASN1_item_i2d() encodes an item in two passes,
+│                       │      │                   sizing the buffer
+│                       │      │                   first and writing it second. For an item with a cached DER
+│                       │      │                   encoding,
+│                       │      │                   ossl_asn1_enc_restore() reports that length through an int
+│                       │      │                   while copying the
+│                       │      │                   full long. A cached encoding longer than INT_MAX is reported
+│                       │      │                    truncated, so the
+│                       │      │                   caller allocates a small buffer and the second pass copies
+│                       │      │                   the whole span into
+│                       │      │                   it.
+│                       │      │                   The cache is kept for the signed parts of CRLs, certificates
+│                       │      │                    and CSRs. Parsing
+│                       │      │                   a CRL reaches it: d2i_X509_CRL() fingerprints the CRL and
+│                       │      │                   re-encodes that
+│                       │      │                   part, and a CRL inside PKCS#7 or CMS triggers it when the
+│                       │      │                   container is parsed.
+│                       │      │                   Certificates reach it at the first X509_verify() or
+│                       │      │                   extension-cache
+│                       │      │                   fingerprint, CSRs at X509_REQ_verify(). The attacker must
+│                       │      │                   supply a DER object
+│                       │      │                   whose signed part spans more than 2^32 bytes from a buffer
+│                       │      │                   of at least 4 GiB,
+│                       │      │                   on a platform with a 64-bit long. TLS, the HTTP CRL fetch,
+│                       │      │                   the BIO, PEM,
+│                       │      │                   decoder and store readers cap input below 4 GiB.
+│                       │      │                   The oversized copy runs off the end of the heap mapping and
+│                       │      │                   the process dies.
+│                       │      │                   Nothing is read out of bounds or returned to the attacker,
+│                       │      │                   and the fixed
+│                       │      │                   overrun size leaves no partial overwrite to steer.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-787
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-120667       
+│                       │      │                  https://github.com/openssl/openssl/commit/8257d58a42033fd7ea4
+│                       │      │                  cc439cddcb0c71a879d47                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e70e09fbecc5c1dc2dd
+│                       │      │                  159cb63216bf06318e579                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-120667             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-120667             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [27] ╭ VulnerabilityID : CVE-2026-123780 
+│                       │      ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
+│                       │      ├ PkgName         : openssl-provider-legacy 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu1
+│                       │      │                  │       ?arch=amd64&distro=ubuntu-26.10 
+│                       │      │                  ╰ UID : 8d1417118c68e7ad 
+│                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
+│                       │      ├ Status          : affected 
+│                       │      ├ Layer            ╭ Digest: sha256:59c810308d76c2e8a70116d8a3502277dbf6935e87ad
+│                       │      │                  │         35343b598ed5bd8bef3a 
+│                       │      │                  ╰ DiffID: sha256:7d55f64a42371eff23b3109985d3d42d3b7a44a1edf4
+│                       │      │                            4e56d47a014607848780 
+│                       │      ├ SeveritySource  : ubuntu 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
+│                       │      ├ DataSource       ╭ ID  : ubuntu 
+│                       │      │                  ├ Name: Ubuntu CVE Tracker 
+│                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │      ├ Fingerprint     : sha256:76a3d41aa78ae6ed64a920bf10715e5153ee709def5b165434d4c
+│                       │      │                   d6a8a0c4659 
+│                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
+│                       │      │                   from repeated ClientHello messages 
+│                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
+│                       │      │                   server process
+│                       │      │                   repeated ClientHellos on the same connection, causes the
+│                       │      │                   server to append
+│                       │      │                   every message to a per-connection buffer without any limit.
+│                       │      │                   This happens even
+│                       │      │                   if the server does not use ECH (Encrypted Client Hello)
+│                       │      │                   support.
+│                       │      │                   
+│                       │      │                   Impact summary: An unauthenticated peer can exhaust a
+│                       │      │                   server's memory by
+│                       │      │                   sending ClientHellos that the server retains, causing Denial
+│                       │      │                    of Service.
+│                       │      │                   Servers in their default configuration are affected,
+│                       │      │                   including TLS 1.2 only
+│                       │      │                   servers. The attacker must send as much data as is retained,
+│                       │      │                    and the memory is
+│                       │      │                   released when the connection is freed.
+│                       │      │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                       │      │                   Throttling
+│                       │      │                   Description: OpenSSL keeps a per-connection copy of the
+│                       │      │                   inner ClientHello so
+│                       │      │                   that ECH (Encrypted Client Hello) can confirm the handshake.
+│                       │      │                    However,
+│                       │      │                   the server appends every ClientHello carrying an
+│                       │      │                   encrypted_client_hello
+│                       │      │                   extension of type inner to that copy, including ones the
+│                       │      │                   server goes on
+│                       │      │                   to refuse, and the copy is only freed with the connection.
+│                       │      │                   Although ECH is only defined for TLS 1.3, this code runs for
+│                       │      │                    every ClientHello
+│                       │      │                   a server receives, whether or not the server has an ECH
+│                       │      │                   configuration and
+│                       │      │                   whether or not it supports TLS 1.3. ECH support is built in
+│                       │      │                   by default.
+│                       │      │                   Any peer that can make a server read one ClientHello after
+│                       │      │                   another on the same
+│                       │      │                   connection therefore controls how much memory that
+│                       │      │                   connection holds. By
+│                       │      │                   default a TLS 1.2 or DTLS 1.2 server refuses a
+│                       │      │                   client-initiated renegotiation
+│                       │      │                   with a warning alert and keeps the connection open, so a
+│                       │      │                   client that has
+│                       │      │                   completed a handshake can repeat this indefinitely. A DTLS
+│                       │      │                   server doing cookie
+│                       │      │                   exchange (as openssl s_server -dtls does, and as a DTLS
+│                       │      │                   listener created with
+│                       │      │                   SSL_new_listener() does by default in OpenSSL 4.1) reads
+│                       │      │                   ClientHellos the same
+│                       │      │                   way before the peer's address is validated, as does a TLS
+│                       │      │                   1.3 server that
+│                       │      │                   calls SSL_stateless() repeatedly on one SSL object. Servers
+│                       │      │                   using
+│                       │      │                   DTLSv1_listen() are not affected by the cookie exchange
+│                       │      │                   path, but are affected
+│                       │      │                   through renegotiation.
+│                       │      │                   Each ClientHello can add up to about 128 KB. The attacker
+│                       │      │                   must send as much
+│                       │      │                   data as the server retains, so there is no amplification,
+│                       │      │                   and the memory is
+│                       │      │                   freed when the application frees the connection. Because a
+│                       │      │                   single connection
+│                       │      │                   can grow without limit and servers in their default
+│                       │      │                   configuration are
+│                       │      │                   affected, this issue was assessed as Moderate severity.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs                  
+│                       │      │                  ───────
+│                       │      │                  CWE-770
+│                       │      ├ VendorSeverity   ╭ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References                                                                    
+│                       │      │                  ─────────────────────────────────────────────────────────────
+│                       │      │                  https://access.redhat.com/security/cve/CVE-2026-123780       
+│                       │      │                  https://github.com/openssl/openssl/commit/467a4a7f6095e65eb99
+│                       │      │                  25b64493073063c62f03f                                        
+│                       │      │                  https://github.com/openssl/openssl/commit/e268c987b15c19e01df
+│                       │      │                  b9151fe2083c61be87e40                                        
+│                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-123780             
+│                       │      │                                                                               
+│                       │      │                  https://openssl-library.org/news/secadv/20261201.txt         
+│                       │      │                                                                               
+│                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-123780             
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       ├ [28] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │      ├ PkgID           : passwd@1:4.19.3-2ubuntu2 
 │                       │      ├ PkgName         : passwd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/passwd@4.19.3-2ubuntu2?arch=amd64&dist
@@ -1759,7 +2538,6 @@
 │                       │      │                           ╰ V3Score : 3.6 
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
-│                       │      │                  https://access.redhat.com/errata/RHSA-2025:20145             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2025:20559             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2024-56433        
 │                       │      │                  https://bugzilla.redhat.com/2334165                          
@@ -1772,7 +2550,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/9/ALSA-2025-20559.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20145                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20559                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bd
 │                       │      │                  d81a8c2d0029b6222728cf0/etc/login.defs#L238-L241             
@@ -1789,7 +2567,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2024-56433              
 │                       │      ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │      ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [20] ╭ VulnerabilityID : CVE-2026-15534 
+│                       ├ [29] ╭ VulnerabilityID : CVE-2026-15534 
 │                       │      ├ PkgID           : perl-base@5.42.3-1ubuntu0.1 
 │                       │      ├ PkgName         : perl-base 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.42.3-1ubuntu0.1?arch=amd64
@@ -1859,7 +2637,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-15534              
 │                       │      ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │      ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [21] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [30] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dist
@@ -2054,7 +2832,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [22] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [31] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dist
@@ -2101,7 +2879,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [23] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [32] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-cryptsetup 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arch
@@ -2296,7 +3074,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [24] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [33] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-cryptsetup 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arch
@@ -2343,7 +3121,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [25] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [34] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-resolved 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=a
@@ -2538,7 +3316,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [26] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [35] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-resolved 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=a
@@ -2585,7 +3363,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [27] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [36] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-sysv 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd64
@@ -2780,7 +3558,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [28] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [37] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-sysv 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd64
@@ -2827,7 +3605,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [29] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [38] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-timesyncd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch=
@@ -3022,7 +3800,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [30] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [39] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-timesyncd 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch=
@@ -3069,7 +3847,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [31] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [40] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │      ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-tpm 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64&
@@ -3264,7 +4042,7 @@
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │      ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │      ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [32] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [41] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │      ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │      ├ PkgName         : systemd-tpm 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64&
@@ -3311,7 +4089,7 @@
 │                       │      │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │      ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │      ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [33] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [42] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │      ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │      ├ PkgName         : tar 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&di
@@ -3370,27 +4148,26 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-18477        
+│                       │      │                  https://bugzilla.redhat.com/2379592                          
 │                       │      │                  https://bugzilla.redhat.com/2455360                          
 │                       │      │                  https://bugzilla.redhat.com/2509735                          
 │                       │      │                  https://bugzilla.redhat.com/2509843                          
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2379592          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2455360          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2509735          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2509843          
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-45582
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │      │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:70390                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-18477.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18477              
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │      ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │      ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ╰ [34] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ╰ [43] ╭ VulnerabilityID : CVE-2026-18508 
 │                              ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                              ├ PkgName         : tar 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&di
@@ -3444,20 +4221,19 @@
 │                              │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                              │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                              │                  https://access.redhat.com/security/cve/CVE-2026-18508        
+│                              │                  https://bugzilla.redhat.com/2379592                          
 │                              │                  https://bugzilla.redhat.com/2455360                          
 │                              │                  https://bugzilla.redhat.com/2509735                          
 │                              │                  https://bugzilla.redhat.com/2509843                          
-│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2379592          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2455360          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2509735          
 │                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2509843          
 │                              │                  https://creativecommons.org/licenses/by/4.0/                 
-│                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-45582
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                              │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                              │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
-│                              │                  https://errata.rockylinux.org/RLSA-2026:70390                
+│                              │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                              │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                              │                  https://linux.oracle.com/cve/CVE-2026-18508.html             
 │                              │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18508              
@@ -3562,8 +4338,8 @@
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
-                              │                  https://errata.rockylinux.org/RLSA-2026:102592               
+                              │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
+                              │                  https://errata.rockylinux.org/RLSA-2026:102586               
                               │                  https://go.dev/cl/862185                                     
                               │                  https://go.dev/issue/82563                                   
                               │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
