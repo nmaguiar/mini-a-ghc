@@ -408,6 +408,373 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-19617
     PublishedDate: '2026-08-14T06:17:14.41Z'
     LastModifiedDate: '2026-11-24T11:17:17.687Z'
+  - VulnerabilityID: CVE-2026-102010
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:654b99caf312c384c0e390103673550cbf218fef2c964c34aecf1e4928cd9d29
+    Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
+    Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-825
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102895
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:73642
+    - https://access.redhat.com/errata/RHSA-2026:74569
+    - https://access.redhat.com/errata/RHSA-2026:89830
+    - https://access.redhat.com/errata/RHSA-2026:89891
+    - https://access.redhat.com/errata/RHSA-2026:90915
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98474
+    - https://access.redhat.com/errata/RHSA-2026:98475
+    - https://access.redhat.com/errata/RHSA-2026:98483
+    - https://access.redhat.com/errata/RHSA-2026:98576
+    - https://access.redhat.com/errata/RHSA-2026:98577
+    - https://access.redhat.com/errata/RHSA-2026:98580
+    - https://access.redhat.com/errata/RHSA-2026:99032
+    - https://access.redhat.com/errata/RHSA-2026:99041
+    - https://access.redhat.com/errata/RHSA-2026:99089
+    - https://access.redhat.com/security/cve/CVE-2026-102010
+    - https://bugzilla.redhat.com/2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
+    - https://errata.almalinux.org/9/ALSA-2026-98483.html
+    - https://errata.rockylinux.org/RLSA-2026:89830
+    - https://linux.oracle.com/cve/CVE-2026-102010.html
+    - https://linux.oracle.com/errata/ELSA-2026-98580.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://www.cve.org/CVERecord?id=CVE-2026-102010
+    PublishedDate: '2026-09-28T19:16:48.83Z'
+    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+  - VulnerabilityID: CVE-2026-114690
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:763339e1a984a7adfb5f7a8d15253f878a54deb22ee6c3c1e5c38a68ff5b07d3
+    Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
+    Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114690
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114690.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
+    - https://www.cve.org/CVERecord?id=CVE-2026-114690
+    PublishedDate: '2026-10-30T08:16:55.047Z'
+    LastModifiedDate: '2026-12-01T03:17:12.4Z'
+  - VulnerabilityID: CVE-2026-114691
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:dd3ede19ce4dea3d6eedb0efd4ea859eaa1f195900d06f9bffe71372e097880d
+    Title: 'gcc: Integer wrap in `std'
+    Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-190
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114691
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114691.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
+    - https://www.cve.org/CVERecord?id=CVE-2026-114691
+    PublishedDate: '2026-10-30T08:16:55.257Z'
+    LastModifiedDate: '2026-12-01T03:17:12.763Z'
+  - VulnerabilityID: CVE-2026-115455
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:55bf7ce29e466e0a477c620e08d902eafef56a9c795ea038454ec976a6549f74
+    Title: 'gcc: Stack overflow in std::bitset on libstdc++'
+    Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:94989
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115455
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
+    - https://linux.oracle.com/cve/CVE-2026-115455.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115455
+    - https://www.cve.org/CVERecord?id=CVE-2026-115455
+    PublishedDate: '2026-10-30T08:16:55.463Z'
+    LastModifiedDate: '2026-11-24T10:17:45.113Z'
+  - VulnerabilityID: CVE-2026-115456
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d42324f7445efbaf28f13d9d81b074f9eef3a1f9528256470c90304fbf6cad73
+    Title: 'gcc: Out-of-bounds read in std::from_chars'
+    Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 1
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115456
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-115456.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
+    - https://www.cve.org/CVERecord?id=CVE-2026-115456
+    PublishedDate: '2026-10-30T09:17:14.413Z'
+    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+  - VulnerabilityID: CVE-2026-125709
+    PkgID: gcc-16-base@16.2.0-3ubuntu1
+    PkgName: gcc-16-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 314f94fc9b2c39a8
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:1d98d82cb948823281958c875c4363935d1ea06a95768fa7f1f55e4d10cb2bb3
+    Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
+    Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L
+        V3Score: 4.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:100125
+    - https://access.redhat.com/security/cve/CVE-2026-125709
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
+    - https://www.cve.org/CVERecord?id=CVE-2026-125709
+    PublishedDate: '2026-11-10T12:17:18.407Z'
+    LastModifiedDate: '2026-11-24T12:17:19.36Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -431,6 +798,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -1408,6 +1776,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -1521,6 +1890,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -1634,6 +2004,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -1749,6 +2120,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -1865,6 +2237,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -2081,6 +2454,7 @@
     - CWE-408
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -2195,6 +2569,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -2295,6 +2670,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -2944,6 +3320,373 @@
     - https://www.vulncheck.com/advisories/libexpat-2.7.2-through-2.8.5-integer-overflow-in-expat-realloc
     PublishedDate: '2026-09-29T17:17:06.98Z'
     LastModifiedDate: '2026-11-10T13:18:18.873Z'
+  - VulnerabilityID: CVE-2026-102010
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:3b43bd740341b51174e22c00e2fe77b59e4570ae74089bd5997d996c7d4d8595
+    Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
+    Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-825
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102895
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:73642
+    - https://access.redhat.com/errata/RHSA-2026:74569
+    - https://access.redhat.com/errata/RHSA-2026:89830
+    - https://access.redhat.com/errata/RHSA-2026:89891
+    - https://access.redhat.com/errata/RHSA-2026:90915
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98474
+    - https://access.redhat.com/errata/RHSA-2026:98475
+    - https://access.redhat.com/errata/RHSA-2026:98483
+    - https://access.redhat.com/errata/RHSA-2026:98576
+    - https://access.redhat.com/errata/RHSA-2026:98577
+    - https://access.redhat.com/errata/RHSA-2026:98580
+    - https://access.redhat.com/errata/RHSA-2026:99032
+    - https://access.redhat.com/errata/RHSA-2026:99041
+    - https://access.redhat.com/errata/RHSA-2026:99089
+    - https://access.redhat.com/security/cve/CVE-2026-102010
+    - https://bugzilla.redhat.com/2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
+    - https://errata.almalinux.org/9/ALSA-2026-98483.html
+    - https://errata.rockylinux.org/RLSA-2026:89830
+    - https://linux.oracle.com/cve/CVE-2026-102010.html
+    - https://linux.oracle.com/errata/ELSA-2026-98580.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://www.cve.org/CVERecord?id=CVE-2026-102010
+    PublishedDate: '2026-09-28T19:16:48.83Z'
+    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+  - VulnerabilityID: CVE-2026-114690
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:dfde8bba54bac337dc9e5eddaa2ea597d1a1a31a5791f330dcc651e7207d5c36
+    Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
+    Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114690
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114690.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
+    - https://www.cve.org/CVERecord?id=CVE-2026-114690
+    PublishedDate: '2026-10-30T08:16:55.047Z'
+    LastModifiedDate: '2026-12-01T03:17:12.4Z'
+  - VulnerabilityID: CVE-2026-114691
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0f94dc393a894b977d589c99f54c185b4a2f8158edfa65cf2d693839bd06fe76
+    Title: 'gcc: Integer wrap in `std'
+    Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-190
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114691
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114691.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
+    - https://www.cve.org/CVERecord?id=CVE-2026-114691
+    PublishedDate: '2026-10-30T08:16:55.257Z'
+    LastModifiedDate: '2026-12-01T03:17:12.763Z'
+  - VulnerabilityID: CVE-2026-115455
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:806e7c9c085d5e60f208db685ed41db903fac2f0903a1d6c8acc59abf17d606b
+    Title: 'gcc: Stack overflow in std::bitset on libstdc++'
+    Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:94989
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115455
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
+    - https://linux.oracle.com/cve/CVE-2026-115455.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115455
+    - https://www.cve.org/CVERecord?id=CVE-2026-115455
+    PublishedDate: '2026-10-30T08:16:55.463Z'
+    LastModifiedDate: '2026-11-24T10:17:45.113Z'
+  - VulnerabilityID: CVE-2026-115456
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:986018287dd4674d0bad6724b6d256a7f6157adeccdaa049d18d3ca97f8e40ac
+    Title: 'gcc: Out-of-bounds read in std::from_chars'
+    Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 1
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115456
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-115456.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
+    - https://www.cve.org/CVERecord?id=CVE-2026-115456
+    PublishedDate: '2026-10-30T09:17:14.413Z'
+    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+  - VulnerabilityID: CVE-2026-125709
+    PkgID: libgcc-s1@16.2.0-3ubuntu1
+    PkgName: libgcc-s1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: aa855ded17ee84c1
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:31f189dc52c0e20e22b660f4ce7127898a6c343136527c24bc5bdd3d9f41dfa8
+    Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
+    Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L
+        V3Score: 4.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:100125
+    - https://access.redhat.com/security/cve/CVE-2026-125709
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
+    - https://www.cve.org/CVERecord?id=CVE-2026-125709
+    PublishedDate: '2026-11-10T12:17:18.407Z'
+    LastModifiedDate: '2026-11-24T12:17:19.36Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -2967,6 +3710,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -3944,6 +4688,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -4057,6 +4802,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -4170,6 +4916,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -4285,6 +5032,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -4401,6 +5149,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -4617,6 +5366,7 @@
     - CWE-408
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -4731,6 +5481,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -4831,6 +5582,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -4931,6 +5683,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -5908,6 +6661,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -6021,6 +6775,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -6134,6 +6889,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -6249,6 +7005,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -6365,6 +7122,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -6581,6 +7339,7 @@
     - CWE-408
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -6695,6 +7454,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -6795,6 +7555,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -6895,6 +7656,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -7872,6 +8634,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -7985,6 +8748,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -8098,6 +8862,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -8213,6 +8978,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -8329,6 +9095,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -8545,6 +9312,7 @@
     - CWE-408
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -8659,6 +9427,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -8759,6 +9528,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -8859,6 +9629,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -9836,6 +10607,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -9949,6 +10721,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -10062,6 +10835,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 3
       oracle-oval: 3
       photon: 3
@@ -10177,6 +10951,7 @@
     - CWE-770
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -10293,6 +11068,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -10509,6 +11285,7 @@
     - CWE-408
     VendorSeverity:
       alma: 3
+      amazon: 3
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -10623,6 +11400,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -10723,6 +11501,7 @@
     Severity: MEDIUM
     VendorSeverity:
       alma: 3
+      amazon: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -11973,6 +12752,373 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-123780
     PublishedDate: '2026-12-01T17:17:22.563Z'
     LastModifiedDate: '2026-12-02T19:30:17.79Z'
+  - VulnerabilityID: CVE-2026-102010
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:f0385f43423c63e66cf91bc012bd2ec803b5f27e5be6271be6b8d9e4b3f09663
+    Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
+    Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-825
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102895
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:73642
+    - https://access.redhat.com/errata/RHSA-2026:74569
+    - https://access.redhat.com/errata/RHSA-2026:89830
+    - https://access.redhat.com/errata/RHSA-2026:89891
+    - https://access.redhat.com/errata/RHSA-2026:90915
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98474
+    - https://access.redhat.com/errata/RHSA-2026:98475
+    - https://access.redhat.com/errata/RHSA-2026:98483
+    - https://access.redhat.com/errata/RHSA-2026:98576
+    - https://access.redhat.com/errata/RHSA-2026:98577
+    - https://access.redhat.com/errata/RHSA-2026:98580
+    - https://access.redhat.com/errata/RHSA-2026:99032
+    - https://access.redhat.com/errata/RHSA-2026:99041
+    - https://access.redhat.com/errata/RHSA-2026:99089
+    - https://access.redhat.com/security/cve/CVE-2026-102010
+    - https://bugzilla.redhat.com/2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
+    - https://errata.almalinux.org/9/ALSA-2026-98483.html
+    - https://errata.rockylinux.org/RLSA-2026:89830
+    - https://linux.oracle.com/cve/CVE-2026-102010.html
+    - https://linux.oracle.com/errata/ELSA-2026-98580.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://www.cve.org/CVERecord?id=CVE-2026-102010
+    PublishedDate: '2026-09-28T19:16:48.83Z'
+    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+  - VulnerabilityID: CVE-2026-114690
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:afbaad10b71e9a993e17227692f6d2181f65aff8ab97ee35cce4a63a96a03619
+    Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
+    Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114690
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114690.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
+    - https://www.cve.org/CVERecord?id=CVE-2026-114690
+    PublishedDate: '2026-10-30T08:16:55.047Z'
+    LastModifiedDate: '2026-12-01T03:17:12.4Z'
+  - VulnerabilityID: CVE-2026-114691
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ea95cd4335f3abe6efde5a233d969b27571fc8577dd9cc714cae5d25b28ad416
+    Title: 'gcc: Integer wrap in `std'
+    Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-190
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98115
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-114691
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-114691.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
+    - https://www.cve.org/CVERecord?id=CVE-2026-114691
+    PublishedDate: '2026-10-30T08:16:55.257Z'
+    LastModifiedDate: '2026-12-01T03:17:12.763Z'
+  - VulnerabilityID: CVE-2026-115455
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:40afaa8e81782b4fa144f3c2f779bec12194b439ff96c158f0e5351eb4335966
+    Title: 'gcc: Stack overflow in std::bitset on libstdc++'
+    Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:94989
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115455
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
+    - https://linux.oracle.com/cve/CVE-2026-115455.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115455
+    - https://www.cve.org/CVERecord?id=CVE-2026-115455
+    PublishedDate: '2026-10-30T08:16:55.463Z'
+    LastModifiedDate: '2026-11-24T10:17:45.113Z'
+  - VulnerabilityID: CVE-2026-115456
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:eb6a432acbb136b32162580738aede331c9f66b7903442704bd0225d1341d2de
+    Title: 'gcc: Out-of-bounds read in std::from_chars'
+    Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 1
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104803
+    - https://access.redhat.com/errata/RHSA-2026:95581
+    - https://access.redhat.com/errata/RHSA-2026:95981
+    - https://access.redhat.com/errata/RHSA-2026:98524
+    - https://access.redhat.com/errata/RHSA-2026:98526
+    - https://access.redhat.com/errata/RHSA-2026:98534
+    - https://access.redhat.com/errata/RHSA-2026:98633
+    - https://access.redhat.com/errata/RHSA-2026:98640
+    - https://access.redhat.com/errata/RHSA-2026:98648
+    - https://access.redhat.com/errata/RHSA-2026:99632
+    - https://access.redhat.com/security/cve/CVE-2026-115456
+    - https://bugzilla.redhat.com/2478508
+    - https://bugzilla.redhat.com/2478652
+    - https://bugzilla.redhat.com/2562933
+    - https://bugzilla.redhat.com/2563044
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+    - https://errata.almalinux.org/9/ALSA-2026-98534.html
+    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://linux.oracle.com/cve/CVE-2026-115456.html
+    - https://linux.oracle.com/errata/ELSA-2026-99632.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
+    - https://www.cve.org/CVERecord?id=CVE-2026-115456
+    PublishedDate: '2026-10-30T09:17:14.413Z'
+    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+  - VulnerabilityID: CVE-2026-125709
+    PkgID: libstdc++6@16.2.0-3ubuntu1
+    PkgName: libstdc++6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8f74155e28df4ae
+    InstalledVersion: 16.2.0-3ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:0d2ec283f3bb82cbadc146e968d6baafd995923ab95f8b9797ad99b339a2b3de
+      DiffID: sha256:b44eeb85ad39318decbc9de336e5b121735102173c3be582818fd4934da318bb
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:6a961d9848ba8b8b0dbac7e2541b954877c2182793ce43dba890082116fa712c
+    Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
+    Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L
+        V3Score: 4.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:100125
+    - https://access.redhat.com/security/cve/CVE-2026-125709
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
+    - https://www.cve.org/CVERecord?id=CVE-2026-125709
+    PublishedDate: '2026-11-10T12:17:18.407Z'
+    LastModifiedDate: '2026-11-24T12:17:19.36Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: libsystemd-shared@261.3-0ubuntu3
     PkgName: libsystemd-shared
@@ -15730,7 +16876,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 3
+      amazon: 2
       bitnami: 2
       oracle-oval: 2
       photon: 2
