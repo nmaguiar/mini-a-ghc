@@ -15,10 +15,35 @@ A Mini-A wiki is a folder of Markdown pages plus a search index. You build it fr
 | A git repository | `mini-a-ghc wiki ingest ingestsource=https://github.com/OWNER/REPO wiki=NAME` |
 | Preview without writing | add `dryrun=true` (hydrate) or `ingestdryrun=true` (ingest) |
 
-* `hydrate` ingests a whole folder and compacts the index. Run it again after the sources change. `prune=true` also removes pages whose sources are gone.
-* Building calls the model in `OAF_MODEL` (Copilot by default), so it needs a token. Texts, Office documents, PDFs and images are supported.
-* Narrow the sources with `ingestinclude=docs,src` or `ingestexclude=node_modules,dist`.
-* Stop other servers using the same wiki (MCP, web) before `hydrate`: compaction rebuilds the index.
+`hydrate` ingests the source and compacts the search index. Stop other readers and writers of the wiki before compaction, or pass `compact=false` to skip that step. Run ingestion again when the sources change.
+
+### Who manages `index.md`?
+
+| `ingestindexpolicy` | What happens to source `index.md` files |
+|---------------------|----------------------------------------|
+| `preserve` (default) | Each source `index.md` becomes its folder's landing page. Mini-A keeps its Markdown body and links, fills in missing wiki metadata and generates navigation for folders without a source index. Check the preview for relative links that may need updating. |
+| `manage` | Mini-A generates and refreshes the folder navigation. Incoming `index.md` files are imported as regular pages. A previously imported landing page requires manual conversion. |
+
+For example, preview a folder import with generated navigation, then run the same command without `dryrun=true` to apply:
+
+```bash
+mini-a-ghc wiki hydrate source=/work/docs wiki=NAME ingestindexpolicy=manage dryrun=true
+```
+
+Use the same `ingestindexpolicy` values with `wiki ingest` and `ingestdryrun=true` to preview. In the console, use `/ingest /work/docs indexpolicy=manage dryrun`. In Wiki Studio, choose **Folder indexes** during ingestion.
+
+If the preview lists a destination under `index_replacements`, review it and pass its `replacement_id` as `ingestreplaceindex=ID` on apply (`replaceindex=ID` in the console). Use comma-separated IDs for multiple replacements and preview again if either page changes.
+
+### Other ingestion options
+
+| Option | Effect |
+|--------|--------|
+| `ingestlayout=source` (default) or `flat` | Mirror the source folders or flatten regular pages into the destination section. Preserved `index.md` files keep their folder paths. |
+| `ingestmode=auto` (default), `normalize`, `raw`, or `distill` | Start with deterministic normalization in `auto`, choose `normalize` or `raw` for deterministic text imports, or use `distill` for model-based rewriting. Image descriptions use a vision model. The laptop launcher still expects model configuration or a Copilot token for `hydrate` and `ingest`. |
+| `ingestsection=NAME` | Choose the destination section. The default comes from the source name. |
+| `ingestinclude=docs,src` or `ingestexclude=node_modules,dist` | Filter sources by path fragment. |
+| `ingestprune=true` (`prune=true` with `hydrate`) | Remove eligible pages from the same import whose sources are verified missing. A confirmed empty folder additionally requires `ingestallowemptyprune=true`. |
+| `ingestsourceid=ID` | Give a source a stable identity across runs, including when you move it. Keep the destination section the same. |
 
 ## 2️⃣  Try it
 
@@ -32,6 +57,25 @@ A Mini-A wiki is a folder of Markdown pages plus a search index. You build it fr
 
 * With `wiki=` the launcher uses Mini-A's `mode=wiki` preset: read-only wiki answers, no shell and no writes. Add `wikiaccess=rw` to let the agent edit pages, or pass your own `mode=`.
 * In the console, `/wiki list`, `/wiki search ...` and `/wiki read ...` browse the pages directly.
+
+### Use the wiki knowledge graph
+
+| Option | Where to use it |
+|--------|-----------------|
+| `usewikigraph=true` or `false` | The graph is on by default for `wiki hydrate`, `wiki dream`, `wiki query` and the `mode=wiki` preset. Set `usewikigraph=false` to disable it, or enable it explicitly with `wiki ingest`, `wiki ops` and `mcp`. A configured `wikigraphfalkorhost` also enables it. |
+| `wikigraphsearchhints=false` | Keep graph commands available and omit graph-related page hints from ordinary search. |
+| `semantic=true` | Request semantic enrichment with model assistance on `wiki hydrate` or `wiki dream`. The standalone `wiki ingest` flag is `wikigraphsemantic=true`. Enable the graph for these flags to take effect. |
+
+Build a graph from an existing wiki and inspect its counts:
+
+```bash
+mini-a-ghc wiki ops operation=graph.build wiki=NAME usewikigraph=true wikiaccess=rw confirm=true 'params={"extraction":"structural","modelHelp":"off"}'
+mini-a-ghc wiki ops operation=graph.stats wiki=NAME usewikigraph=true
+```
+
+For concept extraction during a build, use `extraction=semantic` in `params` with `modelHelp=off` for deterministic extraction or `modelHelp=auto` for optional model assistance. The build accepts `strategy=incremental|full|resume` and model budgets `maxCalls`, `maxTokens` and `maxMinutes`.
+
+In the console, try `/graph stats`, `/graph retrieve deployment` or `/graph neighbors <node>`. Use `mini-a-ghc console wiki=NAME usewikigraph=false` to query with the graph disabled. In Wiki Studio, enable **Knowledge graph** in the wiki's settings, build it, then choose **Graph** or **Combined** in the page search.
 
 ## 3️⃣  Wiki Studio (browser)
 
@@ -51,10 +95,12 @@ mini-a-ghc studio                    # http://localhost:8890
 | Rebuild the search index | `mini-a-ghc wiki ops operation=wiki.reindex wiki=NAME wikiaccess=rw confirm=true` | no |
 | Reorganize pages (zips a backup first) | `mini-a-ghc wiki dream wiki=NAME` | yes |
 | Compact the index | `mini-a-ghc wiki compact dir=/data/wikis/NAME apply=true offline=true` | no |
-| Offline HTML graph | `mini-a-ghc wiki graph dir=/data/wikis/NAME output=/data/wikis/NAME-graph.html` | no |
+| Export an offline HTML graph | `mini-a-ghc wiki graph dir=/data/wikis/NAME output=/data/wikis/NAME-graph.html` | no |
 | Reviewable bulk changes | `mini-a-ghc wiki absorb absorbop=plan ...` then `absorbop=apply` | yes |
 
 Operations that change the wiki (`wiki ops`) need `wikiaccess=rw confirm=true`; without them they refuse with `Requires a writable primary wiki` or `Mutation requires confirm=true`.
+
+The HTML export uses the saved graph when available and scans Markdown links otherwise. Use `wiki ops operation=graph.build` to create or refresh the saved graph.
 
 ## 5️⃣  Serve it over MCP
 
@@ -67,11 +113,13 @@ Operations that change the wiki (`wiki ops`) need `wikiaccess=rw confirm=true`; 
 
 Add `--http` for an HTTP server instead of STDIO. See `help mcp` for client configuration.
 
+Add `usewikigraph=true` to `mcp` to use an existing graph for search hints and related-page discovery. On `mcp-safe`, this enables bounded related-page hints.
+
 ---
 
 ## 🔎 All parameters
 
-Every wiki command lists its parameters with `-jobhelp`, for example `mini-a-ghc wiki hydrate -jobhelp`. Run `mini-a-ghc wiki` for the command summary.
+Use `-jobhelp` to see a job's built-in help, for example `mini-a-ghc wiki hydrate -jobhelp`. Run `mini-a-ghc wiki` for the command summary.
 
 ## 🐳 Plain Docker equivalents
 

@@ -19,6 +19,8 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 |------|-----------------|------------|
 | Build and edit wikis in the browser | `mini-a-ghc studio` | `help wiki` |
 | Build a wiki from a folder | `mini-a-ghc wiki hydrate source=/work wiki=NAME` | `help wiki` |
+| Generate folder navigation during ingestion | `mini-a-ghc wiki hydrate source=/work wiki=NAME ingestindexpolicy=manage` | `help wiki` |
+| Query a wiki with the knowledge graph | `mini-a-ghc wiki query wiki=NAME usewikigraph=true` | `help wiki` |
 | Try a wiki in the console | `mini-a-ghc console wiki=NAME` | `help web` |
 | Try a wiki in the simple web UI | `mini-a-ghc web wiki=NAME` | `help web` |
 | Try a wiki in the Advanced web UI | `mini-a-ghc web-adv wiki=NAME` | `help web` |
@@ -33,7 +35,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | Command | Shows |
 |---------|-------|
 | `help` | This overview |
-| `help wiki` (or `help-wiki`) | Wiki lifecycle: build, try, maintain, serve, Wiki Studio, troubleshooting |
+| `help wiki` (or `help-wiki`) | Ingestion and folder indexes, wiki graph, Wiki Studio, maintenance and serving |
 | `help web` | Console, simple web and Advanced web UIs |
 | `help mcp` | MCP servers (normal, safe, ops) and client configuration |
 | `help batch` | Agent batch mode, goals, agent files, presets and output files |
