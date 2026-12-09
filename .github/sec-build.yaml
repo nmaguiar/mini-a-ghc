@@ -369,6 +369,730 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-102474
     PublishedDate: '2026-09-29T10:17:10.707Z'
     LastModifiedDate: '2026-11-05T17:17:31.94Z'
+  - VulnerabilityID: CVE-2026-143951
+    PkgID: dbus-bin@1.16.2-5ubuntu2
+    PkgName: dbus-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-bin@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 10f6a3c4b80d1d3a
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ceeba8ade891fcc56c2631833422e4302eeead1e692a89bfcd981fce90c67216
+    Title: '[privilege escalation via forged replies]'
+    Description: 'dbus#595: privilege escalation via forged replies'
+    Severity: HIGH
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143951
+  - VulnerabilityID: CVE-2026-120749
+    PkgID: dbus-bin@1.16.2-5ubuntu2
+    PkgName: dbus-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-bin@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 10f6a3c4b80d1d3a
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120749
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:7f6f6923d6652280278cf275ca33ec96da0d08ade0a03c03516b5a636409a0be
+    Title: 'dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus'
+    Description: A flaw was found in D-Bus. With a privileged Monitoring client attached (for example dbus-monitor or busctl monitor), an unprivileged local user can cause dbus-daemon to abort if a driver-originated broadcast such as NameOwnerChanged or ActivatableServicesChanged cannot be delivered to a recipient (for example due to a deny rule or an exceeded outgoing message queue). Driver broadcasts still use serial 0; when delivery fails, composing the monitor error reply asserts reply_serial != 0 and aborts the daemon.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-617
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:97846
+    - https://access.redhat.com/security/cve/CVE-2026-120749
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567978
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/565
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/592
+    - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/576
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120749
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-120749
+    PublishedDate: '2026-11-06T07:17:06.153Z'
+    LastModifiedDate: '2026-11-24T11:17:06.917Z'
+  - VulnerabilityID: CVE-2026-128886
+    PkgID: dbus-bin@1.16.2-5ubuntu2
+    PkgName: dbus-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-bin@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 10f6a3c4b80d1d3a
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128886
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:e2764485af3aa08f04e15e3d9372530b2e2c5746f8ab4eb85cf14705789f2497
+    Title: 'dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path'
+    Description: A flaw was found in dbus when configured with the nonce-tcp transport. An unauthenticated attacker able to connect to an exposed listener can cause a Denial of Service (DoS) by opening a connection and withholding the expected authentication token. Because the server processes this verification without enforcing a timeout, the stalled connection blocks the accept process and prevents legitimate clients from establishing new connections.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1322
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128886
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2472930
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128886
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128886
+    PublishedDate: '2026-11-13T22:17:23.657Z'
+    LastModifiedDate: '2026-11-24T12:17:20.907Z'
+  - VulnerabilityID: CVE-2026-128987
+    PkgID: dbus-bin@1.16.2-5ubuntu2
+    PkgName: dbus-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-bin@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 10f6a3c4b80d1d3a
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128987
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:b342b63fc2b421d4a410f36df534f5fc825b33d1f6f8d31e1167cce1a945ba89
+    Title: 'dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations'
+    Description: A flaw was found in dbus. A local attacker can exploit this vulnerability by connecting to an affected service, requesting a response, and stopping socket reads while keeping the connection open. Because the socket transport handles broken pipe write errors as retryable, the application enters a continuous retry loop. This can lead to excessive CPU consumption, resulting in a denial of service (DoS) for the target process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-835
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2462869
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128987
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128987
+    PublishedDate: '2026-11-13T21:17:45.977Z'
+    LastModifiedDate: '2026-11-24T12:17:21.04Z'
+  - VulnerabilityID: CVE-2026-143952
+    PkgID: dbus-bin@1.16.2-5ubuntu2
+    PkgName: dbus-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-bin@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 10f6a3c4b80d1d3a
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:2976c24ef36dbd143c74cd89eb3db6cb3d3bf10662ee4b8f63155738e47acdee
+    Title: '[dbus-daemon denial of service via forged replies]'
+    Description: 'dbus#596: dbus-daemon denial of service via forged replies'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143952
+  - VulnerabilityID: CVE-2026-143951
+    PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-session-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-session-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 79f2404a2157aaa4
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:12294d30e2ece4c47165d8e0d3212be59dc0f21466ca9ff587693b6065cc9a01
+    Title: '[privilege escalation via forged replies]'
+    Description: 'dbus#595: privilege escalation via forged replies'
+    Severity: HIGH
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143951
+  - VulnerabilityID: CVE-2026-120749
+    PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-session-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-session-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 79f2404a2157aaa4
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120749
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:47831da2d31a32777d1e190526710cfa1146271f500ea8c06ed1697e38068ec2
+    Title: 'dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus'
+    Description: A flaw was found in D-Bus. With a privileged Monitoring client attached (for example dbus-monitor or busctl monitor), an unprivileged local user can cause dbus-daemon to abort if a driver-originated broadcast such as NameOwnerChanged or ActivatableServicesChanged cannot be delivered to a recipient (for example due to a deny rule or an exceeded outgoing message queue). Driver broadcasts still use serial 0; when delivery fails, composing the monitor error reply asserts reply_serial != 0 and aborts the daemon.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-617
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:97846
+    - https://access.redhat.com/security/cve/CVE-2026-120749
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567978
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/565
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/592
+    - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/576
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120749
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-120749
+    PublishedDate: '2026-11-06T07:17:06.153Z'
+    LastModifiedDate: '2026-11-24T11:17:06.917Z'
+  - VulnerabilityID: CVE-2026-128886
+    PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-session-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-session-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 79f2404a2157aaa4
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128886
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:55a0f701a33c26bc654cf3a1a01f753bf0bf4228eb2c6246f16216890a3871a8
+    Title: 'dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path'
+    Description: A flaw was found in dbus when configured with the nonce-tcp transport. An unauthenticated attacker able to connect to an exposed listener can cause a Denial of Service (DoS) by opening a connection and withholding the expected authentication token. Because the server processes this verification without enforcing a timeout, the stalled connection blocks the accept process and prevents legitimate clients from establishing new connections.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1322
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128886
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2472930
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128886
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128886
+    PublishedDate: '2026-11-13T22:17:23.657Z'
+    LastModifiedDate: '2026-11-24T12:17:20.907Z'
+  - VulnerabilityID: CVE-2026-128987
+    PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-session-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-session-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 79f2404a2157aaa4
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128987
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:33a4ed0a3fd51f6c688ada1e567f9bee684be55bb5d20d2f7688712da3f044b0
+    Title: 'dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations'
+    Description: A flaw was found in dbus. A local attacker can exploit this vulnerability by connecting to an affected service, requesting a response, and stopping socket reads while keeping the connection open. Because the socket transport handles broken pipe write errors as retryable, the application enters a continuous retry loop. This can lead to excessive CPU consumption, resulting in a denial of service (DoS) for the target process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-835
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2462869
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128987
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128987
+    PublishedDate: '2026-11-13T21:17:45.977Z'
+    LastModifiedDate: '2026-11-24T12:17:21.04Z'
+  - VulnerabilityID: CVE-2026-143952
+    PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-session-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-session-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 79f2404a2157aaa4
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:15727bdd13410e15cf4c03484b60361a354a397fab01e265a7b93e733cb37051
+    Title: '[dbus-daemon denial of service via forged replies]'
+    Description: 'dbus#596: dbus-daemon denial of service via forged replies'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143952
+  - VulnerabilityID: CVE-2026-143951
+    PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-system-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-system-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 660cdca0b57cac
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5eabed4ba6495e0318ffe20ec38a4d103bc1c0ec38f0515f257c70f852052329
+    Title: '[privilege escalation via forged replies]'
+    Description: 'dbus#595: privilege escalation via forged replies'
+    Severity: HIGH
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143951
+  - VulnerabilityID: CVE-2026-120749
+    PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-system-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-system-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 660cdca0b57cac
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120749
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:4b5c9977af10b51a5eb8885015fcc473f60c46f8ee456d9492e5d5b95e6ba1ee
+    Title: 'dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus'
+    Description: A flaw was found in D-Bus. With a privileged Monitoring client attached (for example dbus-monitor or busctl monitor), an unprivileged local user can cause dbus-daemon to abort if a driver-originated broadcast such as NameOwnerChanged or ActivatableServicesChanged cannot be delivered to a recipient (for example due to a deny rule or an exceeded outgoing message queue). Driver broadcasts still use serial 0; when delivery fails, composing the monitor error reply asserts reply_serial != 0 and aborts the daemon.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-617
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:97846
+    - https://access.redhat.com/security/cve/CVE-2026-120749
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567978
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/565
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/592
+    - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/576
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120749
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-120749
+    PublishedDate: '2026-11-06T07:17:06.153Z'
+    LastModifiedDate: '2026-11-24T11:17:06.917Z'
+  - VulnerabilityID: CVE-2026-128886
+    PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-system-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-system-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 660cdca0b57cac
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128886
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:6d0fdf1e15dfe17634264eaa32760c1fabbb5e9b9d6466f8340545014e2682b3
+    Title: 'dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path'
+    Description: A flaw was found in dbus when configured with the nonce-tcp transport. An unauthenticated attacker able to connect to an exposed listener can cause a Denial of Service (DoS) by opening a connection and withholding the expected authentication token. Because the server processes this verification without enforcing a timeout, the stalled connection blocks the accept process and prevents legitimate clients from establishing new connections.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1322
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128886
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2472930
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128886
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128886
+    PublishedDate: '2026-11-13T22:17:23.657Z'
+    LastModifiedDate: '2026-11-24T12:17:20.907Z'
+  - VulnerabilityID: CVE-2026-128987
+    PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-system-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-system-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 660cdca0b57cac
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128987
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ab48f128d2ec67c4c920c9a1b5f2ea35df04496e222d1fbb559798355093902f
+    Title: 'dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations'
+    Description: A flaw was found in dbus. A local attacker can exploit this vulnerability by connecting to an affected service, requesting a response, and stopping socket reads while keeping the connection open. Because the socket transport handles broken pipe write errors as retryable, the application enters a continuous retry loop. This can lead to excessive CPU consumption, resulting in a denial of service (DoS) for the target process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-835
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2462869
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128987
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128987
+    PublishedDate: '2026-11-13T21:17:45.977Z'
+    LastModifiedDate: '2026-11-24T12:17:21.04Z'
+  - VulnerabilityID: CVE-2026-143952
+    PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
+    PkgName: dbus-system-bus-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-system-bus-common@1.16.2-5ubuntu2?arch=all&distro=ubuntu-26.10
+      UID: 660cdca0b57cac
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0ec6ad06053bc2c9d34589a62418fd2cf6e326e2a001d52a5e77d77a8c334c57
+    Title: '[dbus-daemon denial of service via forged replies]'
+    Description: 'dbus#596: dbus-daemon denial of service via forged replies'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143952
+  - VulnerabilityID: CVE-2026-143951
+    PkgID: dbus-user-session@1.16.2-5ubuntu2
+    PkgName: dbus-user-session
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-user-session@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 955808482b94fba1
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ec1b13c2d0ec2cfc23ba31bd6b0260312b046cd7f9272cec526a4fde3cd20db7
+    Title: '[privilege escalation via forged replies]'
+    Description: 'dbus#595: privilege escalation via forged replies'
+    Severity: HIGH
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143951
+  - VulnerabilityID: CVE-2026-120749
+    PkgID: dbus-user-session@1.16.2-5ubuntu2
+    PkgName: dbus-user-session
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-user-session@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 955808482b94fba1
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120749
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:073b0dbbf5117dc3eab2e8bff0c91ee6beefd7aec9badb2ba5e60220bd2e541e
+    Title: 'dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus'
+    Description: A flaw was found in D-Bus. With a privileged Monitoring client attached (for example dbus-monitor or busctl monitor), an unprivileged local user can cause dbus-daemon to abort if a driver-originated broadcast such as NameOwnerChanged or ActivatableServicesChanged cannot be delivered to a recipient (for example due to a deny rule or an exceeded outgoing message queue). Driver broadcasts still use serial 0; when delivery fails, composing the monitor error reply asserts reply_serial != 0 and aborts the daemon.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-617
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:97846
+    - https://access.redhat.com/security/cve/CVE-2026-120749
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567978
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/565
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/592
+    - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/576
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120749
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-120749
+    PublishedDate: '2026-11-06T07:17:06.153Z'
+    LastModifiedDate: '2026-11-24T11:17:06.917Z'
+  - VulnerabilityID: CVE-2026-128886
+    PkgID: dbus-user-session@1.16.2-5ubuntu2
+    PkgName: dbus-user-session
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-user-session@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 955808482b94fba1
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128886
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:7a82aa2d52964eed5aba788b482b8f6489a8fdb90bb8b7583c58e72cc1da08f6
+    Title: 'dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path'
+    Description: A flaw was found in dbus when configured with the nonce-tcp transport. An unauthenticated attacker able to connect to an exposed listener can cause a Denial of Service (DoS) by opening a connection and withholding the expected authentication token. Because the server processes this verification without enforcing a timeout, the stalled connection blocks the accept process and prevents legitimate clients from establishing new connections.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1322
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128886
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2472930
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128886
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128886
+    PublishedDate: '2026-11-13T22:17:23.657Z'
+    LastModifiedDate: '2026-11-24T12:17:20.907Z'
+  - VulnerabilityID: CVE-2026-128987
+    PkgID: dbus-user-session@1.16.2-5ubuntu2
+    PkgName: dbus-user-session
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-user-session@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 955808482b94fba1
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128987
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:b4df298f5f4a257f611bb8e68309da862801e49f4087a4a5ef9006a8799f6bf7
+    Title: 'dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations'
+    Description: A flaw was found in dbus. A local attacker can exploit this vulnerability by connecting to an affected service, requesting a response, and stopping socket reads while keeping the connection open. Because the socket transport handles broken pipe write errors as retryable, the application enters a continuous retry loop. This can lead to excessive CPU consumption, resulting in a denial of service (DoS) for the target process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-835
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2462869
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128987
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128987
+    PublishedDate: '2026-11-13T21:17:45.977Z'
+    LastModifiedDate: '2026-11-24T12:17:21.04Z'
+  - VulnerabilityID: CVE-2026-143952
+    PkgID: dbus-user-session@1.16.2-5ubuntu2
+    PkgName: dbus-user-session
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/dbus-user-session@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 955808482b94fba1
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5b87a4f556c75ab5068df90b3f39a944376e958f45e545ad739078686cb6242a
+    Title: '[dbus-daemon denial of service via forged replies]'
+    Description: 'dbus#596: dbus-daemon denial of service via forged replies'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143952
   - VulnerabilityID: CVE-2026-19617
     PkgID: dmsetup@2:1.02.205-2ubuntu4
     PkgName: dmsetup
@@ -464,17 +1188,18 @@
     - https://bugzilla.redhat.com/2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
     - https://errata.almalinux.org/9/ALSA-2026-98483.html
-    - https://errata.rockylinux.org/RLSA-2026:98475
+    - https://errata.rockylinux.org/RLSA-2026:89830
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
-    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+    LastModifiedDate: '2026-12-08T13:18:53.997Z'
   - VulnerabilityID: CVE-2026-114690
     PkgID: gcc-16-base@16.2.0-3ubuntu1
     PkgName: gcc-16-base
@@ -528,13 +1253,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114690.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
@@ -594,13 +1317,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114691.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
@@ -664,7 +1385,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
     - https://linux.oracle.com/cve/CVE-2026-115455.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
@@ -724,19 +1445,22 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://linux.oracle.com/cve/CVE-2026-115456.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
     - https://www.cve.org/CVERecord?id=CVE-2026-115456
     PublishedDate: '2026-10-30T09:17:14.413Z'
-    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+    LastModifiedDate: '2026-12-08T13:18:57.957Z'
   - VulnerabilityID: CVE-2026-125709
     PkgID: gcc-16-base@16.2.0-3ubuntu1
     PkgName: gcc-16-base
@@ -771,10 +1495,11 @@
     - https://access.redhat.com/errata/RHSA-2026:100125
     - https://access.redhat.com/security/cve/CVE-2026-125709
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
     - https://www.cve.org/CVERecord?id=CVE-2026-125709
     PublishedDate: '2026-11-10T12:17:18.407Z'
-    LastModifiedDate: '2026-11-24T12:17:19.36Z'
+    LastModifiedDate: '2026-12-08T13:19:00.403Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: krb5-locales@1.22.1-3ubuntu2.1
     PkgName: krb5-locales
@@ -810,6 +1535,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -871,7 +1597,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99715
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -1177,6 +1903,133 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-78410
     PublishedDate: '2026-09-02T16:17:23.983Z'
     LastModifiedDate: '2026-11-30T18:19:58.773Z'
+  - VulnerabilityID: CVE-2026-136270
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-136270
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:644b43f92995f0dc4d4cb9fb4307bd420b399e094b19981816d58c33931d6c4c
+    Title: The OUTPUT_CHARSET environment variable is not sanitized and is passed ...
+    Description: |-
+      The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.
+
+      The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
+    Severity: HIGH
+    CweIDs:
+    - CWE-184
+    - CWE-270
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
+    - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-136270
+    PublishedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+  - VulnerabilityID: CVE-2026-100290
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-100290
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:c411f497e3b325269c8dbbe1178f52e157923dfed34aaad197f71d073075393a
+    Title: 'glibc: glibc: Denial of Service via memory allocation failure during regular expression processing'
+    Description: |-
+      The regcomp and regexec functions in the GNU C Library version 2.3 to version 2.44 may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  The re_dfa_add_node (the NFA node table) and build_range_exp (bracket ranges) grow several arrays with consecutive realloc calls and store the new pointers only after all of them succeed.  When a later call fails, the pattern buffer keeps pointers to blocks that were already freed, and the error cleanup frees them again.  In regexec, the back-reference cache (match_ctx_add_entry) frees its array when a realloc fails but keeps the pointer, which is freed again on the error path.
+
+      An attacker does not need to supply a crafted regular expression: patterns large enough to grow these arrays are common.  The failure has to hit a specific allocation, though, so the issue can only be reached when the system is already under memory pressure.  An attacker who supplies the pattern or the subject string has little control over which allocation fails, so the expected impact is a crash of the process.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-100290
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-100290
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=31935
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34991
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-100290
+    PublishedDate: '2026-11-11T16:17:24.667Z'
+    LastModifiedDate: '2026-11-17T15:17:27.667Z'
+  - VulnerabilityID: CVE-2026-115819
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115819
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5850e04e1b768444b93589a18773d4064630efc60809f983c9bc476534f3c31b
+    Title: 'glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions'
+    Description: |-
+      Calling the wide scanf family of functions (swscanf, fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s or %[ conversion without the 'l' length modifier in the GNU C Library version 2.2 to version 2.44 writes an extra null byte one past the end of the destination array when the converted multibyte string and its terminating null byte exactly fill that array.
+
+      These conversions store each wide input character into the caller's char array as a multibyte sequence.  The conversion ends with the sequence that returns to the initial shift state, which also stores the terminating null byte, and the functions then append a second null byte.  A destination sized for the converted string and one terminator, as the C standard requires the caller to provide, is therefore written one byte past its end.  The out-of-bounds byte is always a null byte, which may corrupt adjacent data or crash the process.  An attacker who supplies the input can trigger the overflow with a string whose converted length exactly fills the destination.
+
+      The narrow scanf functions, the %ls and %l[ conversions into a wchar_t array, and the 'a' and 'm' allocation modifiers are not affected, and storing a wide scanf conversion into a narrow char array is uncommon.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-193
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
+        V3Score: 4.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-115819
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115819
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34989
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-115819
+    PublishedDate: '2026-11-11T16:17:24.98Z'
+    LastModifiedDate: '2026-11-17T15:17:31.913Z'
   - VulnerabilityID: CVE-2026-121757
     PkgID: libc-bin@2.44-1ubuntu2.1
     PkgName: libc-bin
@@ -1219,6 +2072,262 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.723Z'
     LastModifiedDate: '2026-12-03T22:17:28.08Z'
+  - VulnerabilityID: CVE-2026-121758
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121758
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d4af87a8391e818afb9a4aad319264b612ff143ddcf8b24a4059d2f1afdfd6fa
+    Title: 'glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder'
+    Description: |-
+      Converting crafted ISO-2022-CN-EXT input in the GNU C Library version 2.2 through 2.44 may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When the ISO-2022-CN-EXT decoder encounters an invalid input byte sequence like '\x0e' it ends up advancing the pointer tracking the read buffer position twice.  If this sequence is at the end of the input buffer, the decoder may then end up reading past the bounds of the input buffer.  To exploit this, the input and encoding needs to be attacker controlled.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121758
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121758
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34774
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121758
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:45.85Z'
+    LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5de0b391aff2abafac351365f44a20961b4d97e8f74fdd88bcbf557f6cdbcbf4
+    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-126765
+    PkgID: libc-bin@2.44-1ubuntu2.1
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: eeab38a80cd1a963
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-126765
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:aaee0135502d07e2498f84be4c4005c749aeb168b5b1b95290b824115ac6d608
+    Title: 'glibc: glibc: Denial of Service via double free in glob functions'
+    Description: |-
+      The glob functions in the GNU C Library versions 2.44 and earlier may free the same heap block twice when a memory allocation fails while glob prepends the directory name to the names it matched.  The names already rewritten are freed, but their pointers stay in the result vector, and the error path frees them again with globfree.
+
+      The allocation must fail after at least one name has been rewritten, so the issue can only be reached when the process is already close to its memory limit, for example under an address space limit (RLIMIT_AS) or on a 32-bit system.  The attacker needs control to make the result large enough to make the program or service run out of memory, either by controlling the glob pattern and having knowledge of the filesystem layout or through other means.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/19/9
+    - https://access.redhat.com/security/cve/CVE-2026-126765
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-126765
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34993
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032
+    - https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-126765
+    - https://www.openwall.com/lists/oss-security/2026/11/19/9
+    PublishedDate: '2026-11-19T19:17:19.113Z'
+    LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-136270
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-136270
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:3e462ed73573e680e0b4cc9345f93996e132b2c5604b002972c97365bc2b3757
+    Title: The OUTPUT_CHARSET environment variable is not sanitized and is passed ...
+    Description: |-
+      The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.
+
+      The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
+    Severity: HIGH
+    CweIDs:
+    - CWE-184
+    - CWE-270
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
+    - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-136270
+    PublishedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+  - VulnerabilityID: CVE-2026-100290
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-100290
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d2cdcce014c4e5699e64c37aefba767717b2028d64ed9b8d0a7acf2907501904
+    Title: 'glibc: glibc: Denial of Service via memory allocation failure during regular expression processing'
+    Description: |-
+      The regcomp and regexec functions in the GNU C Library version 2.3 to version 2.44 may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  The re_dfa_add_node (the NFA node table) and build_range_exp (bracket ranges) grow several arrays with consecutive realloc calls and store the new pointers only after all of them succeed.  When a later call fails, the pattern buffer keeps pointers to blocks that were already freed, and the error cleanup frees them again.  In regexec, the back-reference cache (match_ctx_add_entry) frees its array when a realloc fails but keeps the pointer, which is freed again on the error path.
+
+      An attacker does not need to supply a crafted regular expression: patterns large enough to grow these arrays are common.  The failure has to hit a specific allocation, though, so the issue can only be reached when the system is already under memory pressure.  An attacker who supplies the pattern or the subject string has little control over which allocation fails, so the expected impact is a crash of the process.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-100290
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-100290
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=31935
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34991
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-100290
+    PublishedDate: '2026-11-11T16:17:24.667Z'
+    LastModifiedDate: '2026-11-17T15:17:27.667Z'
+  - VulnerabilityID: CVE-2026-115819
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115819
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:45cd9d2da6a9064cb7e1459adc6a882d7944bf326930a577481403890fb9bcd7
+    Title: 'glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions'
+    Description: |-
+      Calling the wide scanf family of functions (swscanf, fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s or %[ conversion without the 'l' length modifier in the GNU C Library version 2.2 to version 2.44 writes an extra null byte one past the end of the destination array when the converted multibyte string and its terminating null byte exactly fill that array.
+
+      These conversions store each wide input character into the caller's char array as a multibyte sequence.  The conversion ends with the sequence that returns to the initial shift state, which also stores the terminating null byte, and the functions then append a second null byte.  A destination sized for the converted string and one terminator, as the C standard requires the caller to provide, is therefore written one byte past its end.  The out-of-bounds byte is always a null byte, which may corrupt adjacent data or crash the process.  An attacker who supplies the input can trigger the overflow with a string whose converted length exactly fills the destination.
+
+      The narrow scanf functions, the %ls and %l[ conversions into a wchar_t array, and the 'a' and 'm' allocation modifiers are not affected, and storing a wide scanf conversion into a narrow char array is uncommon.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-193
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
+        V3Score: 4.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-115819
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115819
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34989
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-115819
+    PublishedDate: '2026-11-11T16:17:24.98Z'
+    LastModifiedDate: '2026-11-17T15:17:31.913Z'
   - VulnerabilityID: CVE-2026-121757
     PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
     PkgName: libc-gconv-modules-extra
@@ -1261,6 +2370,262 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.723Z'
     LastModifiedDate: '2026-12-03T22:17:28.08Z'
+  - VulnerabilityID: CVE-2026-121758
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121758
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:40b76132675a255f8dc9b9397694a75d83aa19b74939caed38e1d30c5ffc3688
+    Title: 'glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder'
+    Description: |-
+      Converting crafted ISO-2022-CN-EXT input in the GNU C Library version 2.2 through 2.44 may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When the ISO-2022-CN-EXT decoder encounters an invalid input byte sequence like '\x0e' it ends up advancing the pointer tracking the read buffer position twice.  If this sequence is at the end of the input buffer, the decoder may then end up reading past the bounds of the input buffer.  To exploit this, the input and encoding needs to be attacker controlled.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121758
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121758
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34774
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121758
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:45.85Z'
+    LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ec5e4bb9f45bfecc49767c3ce051dc34d808855320d2b037df971b18dca30d03
+    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-126765
+    PkgID: libc-gconv-modules-extra@2.44-1ubuntu2.1
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: 3eb0f6445f842d2f
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-126765
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:dde47c9094051f849d160769db1bfa8aaa95f332b13f932a59f3e1361992dccb
+    Title: 'glibc: glibc: Denial of Service via double free in glob functions'
+    Description: |-
+      The glob functions in the GNU C Library versions 2.44 and earlier may free the same heap block twice when a memory allocation fails while glob prepends the directory name to the names it matched.  The names already rewritten are freed, but their pointers stay in the result vector, and the error path frees them again with globfree.
+
+      The allocation must fail after at least one name has been rewritten, so the issue can only be reached when the process is already close to its memory limit, for example under an address space limit (RLIMIT_AS) or on a 32-bit system.  The attacker needs control to make the result large enough to make the program or service run out of memory, either by controlling the glob pattern and having knowledge of the filesystem layout or through other means.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/19/9
+    - https://access.redhat.com/security/cve/CVE-2026-126765
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-126765
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34993
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032
+    - https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-126765
+    - https://www.openwall.com/lists/oss-security/2026/11/19/9
+    PublishedDate: '2026-11-19T19:17:19.113Z'
+    LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-136270
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-136270
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:338735827c404dd8689e57d1cfdd67e46e1f16b5ed526d202b8bc0f54378dfeb
+    Title: The OUTPUT_CHARSET environment variable is not sanitized and is passed ...
+    Description: |-
+      The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.
+
+      The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.
+    Severity: HIGH
+    CweIDs:
+    - CWE-184
+    - CWE-270
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
+    - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-136270
+    PublishedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+  - VulnerabilityID: CVE-2026-100290
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-100290
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0bb968d1f8b49d8b9052d0fe169b992644edc9c2290d4958e9aa3d820989d743
+    Title: 'glibc: glibc: Denial of Service via memory allocation failure during regular expression processing'
+    Description: |-
+      The regcomp and regexec functions in the GNU C Library version 2.3 to version 2.44 may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  The re_dfa_add_node (the NFA node table) and build_range_exp (bracket ranges) grow several arrays with consecutive realloc calls and store the new pointers only after all of them succeed.  When a later call fails, the pattern buffer keeps pointers to blocks that were already freed, and the error cleanup frees them again.  In regexec, the back-reference cache (match_ctx_add_entry) frees its array when a realloc fails but keeps the pointer, which is freed again on the error path.
+
+      An attacker does not need to supply a crafted regular expression: patterns large enough to grow these arrays are common.  The failure has to hit a specific allocation, though, so the issue can only be reached when the system is already under memory pressure.  An attacker who supplies the pattern or the subject string has little control over which allocation fails, so the expected impact is a crash of the process.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-100290
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-100290
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=31935
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34991
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-100290
+    PublishedDate: '2026-11-11T16:17:24.667Z'
+    LastModifiedDate: '2026-11-17T15:17:27.667Z'
+  - VulnerabilityID: CVE-2026-115819
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115819
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:4793a3919abfb356938598bcdeb6b3946067675b69c8891f73c9d406e3975d85
+    Title: 'glibc: glibc: Memory corruption via out-of-bounds write in wide scanf functions'
+    Description: |-
+      Calling the wide scanf family of functions (swscanf, fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s or %[ conversion without the 'l' length modifier in the GNU C Library version 2.2 to version 2.44 writes an extra null byte one past the end of the destination array when the converted multibyte string and its terminating null byte exactly fill that array.
+
+      These conversions store each wide input character into the caller's char array as a multibyte sequence.  The conversion ends with the sequence that returns to the initial shift state, which also stores the terminating null byte, and the functions then append a second null byte.  A destination sized for the converted string and one terminator, as the C standard requires the caller to provide, is therefore written one byte past its end.  The out-of-bounds byte is always a null byte, which may corrupt adjacent data or crash the process.  An attacker who supplies the input can trigger the overflow with a string whose converted length exactly fills the destination.
+
+      The narrow scanf functions, the %ls and %l[ conversions into a wchar_t array, and the 'a' and 'm' allocation modifiers are not affected, and storing a wide scanf conversion into a narrow char array is uncommon.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-193
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
+        V3Score: 4.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-115819
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115819
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34989
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-115819
+    PublishedDate: '2026-11-11T16:17:24.98Z'
+    LastModifiedDate: '2026-11-17T15:17:31.913Z'
   - VulnerabilityID: CVE-2026-121757
     PkgID: libc6@2.44-1ubuntu2.1
     PkgName: libc6
@@ -1303,6 +2668,316 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.723Z'
     LastModifiedDate: '2026-12-03T22:17:28.08Z'
+  - VulnerabilityID: CVE-2026-121758
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121758
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:8cab30a51246f4a8105340e2a5d4f1287669fad6bca8a39b79160d29f3753db0
+    Title: 'glibc: glibc: Denial of Service via out-of-bounds read in ISO-2022-CN-EXT decoder'
+    Description: |-
+      Converting crafted ISO-2022-CN-EXT input in the GNU C Library version 2.2 through 2.44 may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When the ISO-2022-CN-EXT decoder encounters an invalid input byte sequence like '\x0e' it ends up advancing the pointer tracking the read buffer position twice.  If this sequence is at the end of the input buffer, the decoder may then end up reading past the bounds of the input buffer.  To exploit this, the input and encoding needs to be attacker controlled.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121758
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121758
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34774
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121758
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:45.85Z'
+    LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:cc215029526a3d14f03484763adbcb9aafdf1329935bd2c45eaa60b6ba605551
+    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-126765
+    PkgID: libc6@2.44-1ubuntu2.1
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2.1?arch=amd64&distro=ubuntu-26.10
+      UID: ba80b5396e4b04d5
+    InstalledVersion: 2.44-1ubuntu2.1
+    FixedVersion: 2.44-1ubuntu2.2
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-126765
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:37281995fa67d059a718c9077befef93e2b9fa9047613ee84670f5a9fa7f7c4d
+    Title: 'glibc: glibc: Denial of Service via double free in glob functions'
+    Description: |-
+      The glob functions in the GNU C Library versions 2.44 and earlier may free the same heap block twice when a memory allocation fails while glob prepends the directory name to the names it matched.  The names already rewritten are freed, but their pointers stay in the result vector, and the error path frees them again with globfree.
+
+      The allocation must fail after at least one name has been rewritten, so the issue can only be reached when the process is already close to its memory limit, for example under an address space limit (RLIMIT_AS) or on a 32-bit system.  The attacker needs control to make the result large enough to make the program or service run out of memory, either by controlling the glob pattern and having knowledge of the filesystem layout or through other means.  This issue affects all architectures and ABIs supported by the GNU C Library.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/19/9
+    - https://access.redhat.com/security/cve/CVE-2026-126765
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-126765
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34993
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032
+    - https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-126765
+    - https://www.openwall.com/lists/oss-security/2026/11/19/9
+    PublishedDate: '2026-11-19T19:17:19.113Z'
+    LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-143951
+    PkgID: libdbus-1-3@1.16.2-5ubuntu2
+    PkgName: libdbus-1-3
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libdbus-1-3@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 8ece014f9ee39a79
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:c842e116f7ac80ae5233cd408eec885298026bd82dc4c0471de94ba0220e1d5f
+    Title: '[privilege escalation via forged replies]'
+    Description: 'dbus#595: privilege escalation via forged replies'
+    Severity: HIGH
+    VendorSeverity:
+      ubuntu: 3
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143951
+  - VulnerabilityID: CVE-2026-120749
+    PkgID: libdbus-1-3@1.16.2-5ubuntu2
+    PkgName: libdbus-1-3
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libdbus-1-3@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 8ece014f9ee39a79
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120749
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:dd480fda0ddb7569a4d7ed2b5105bc31225e58542e752841e8f02c03c40a5f35
+    Title: 'dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0) when a broadcast from the driver cannot be delivered to a monitored bus'
+    Description: A flaw was found in D-Bus. With a privileged Monitoring client attached (for example dbus-monitor or busctl monitor), an unprivileged local user can cause dbus-daemon to abort if a driver-originated broadcast such as NameOwnerChanged or ActivatableServicesChanged cannot be delivered to a recipient (for example due to a deny rule or an exceeded outgoing message queue). Driver broadcasts still use serial 0; when delivery fails, composing the monitor error reply asserts reply_serial != 0 and aborts the daemon.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-617
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:97846
+    - https://access.redhat.com/security/cve/CVE-2026-120749
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567978
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/565
+    - https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/592
+    - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/576
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120749
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-120749
+    PublishedDate: '2026-11-06T07:17:06.153Z'
+    LastModifiedDate: '2026-11-24T11:17:06.917Z'
+  - VulnerabilityID: CVE-2026-128886
+    PkgID: libdbus-1-3@1.16.2-5ubuntu2
+    PkgName: libdbus-1-3
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libdbus-1-3@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 8ece014f9ee39a79
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128886
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:e9bb8f9dd937fb87c0a5e412d0b6087072a1b8347a63081ff194be8889af8509
+    Title: 'dbus: Server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path'
+    Description: A flaw was found in dbus when configured with the nonce-tcp transport. An unauthenticated attacker able to connect to an exposed listener can cause a Denial of Service (DoS) by opening a connection and withholding the expected authentication token. Because the server processes this verification without enforcing a timeout, the stalled connection blocks the accept process and prevents legitimate clients from establishing new connections.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1322
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128886
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2472930
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128886
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128886
+    PublishedDate: '2026-11-13T22:17:23.657Z'
+    LastModifiedDate: '2026-11-24T12:17:20.907Z'
+  - VulnerabilityID: CVE-2026-128987
+    PkgID: libdbus-1-3@1.16.2-5ubuntu2
+    PkgName: libdbus-1-3
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libdbus-1-3@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 8ece014f9ee39a79
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128987
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:49929cf254971f39d2e2852126ab9d97f959df1205c487738392c99d66c06df0
+    Title: 'dbus: Infinite CPU-spin loop in libdbus socket transport when EPIPE is received during write operations'
+    Description: A flaw was found in dbus. A local attacker can exploit this vulnerability by connecting to an affected service, requesting a response, and stopping socket reads while keeping the connection open. Because the socket transport handles broken pipe write errors as retryable, the application enters a continuous retry loop. This can lead to excessive CPU consumption, resulting in a denial of service (DoS) for the target process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-835
+    VendorSeverity:
+      amazon: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2462869
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128987
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128987
+    PublishedDate: '2026-11-13T21:17:45.977Z'
+    LastModifiedDate: '2026-11-24T12:17:21.04Z'
+  - VulnerabilityID: CVE-2026-143952
+    PkgID: libdbus-1-3@1.16.2-5ubuntu2
+    PkgName: libdbus-1-3
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libdbus-1-3@1.16.2-5ubuntu2?arch=amd64&distro=ubuntu-26.10
+      UID: 8ece014f9ee39a79
+    InstalledVersion: 1.16.2-5ubuntu2
+    FixedVersion: 1.16.2-5ubuntu2.1
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-143952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:e87e9ec8139e09940f41d4237a841025e665a00c9719059a0fb657dc7a266503
+    Title: '[dbus-daemon denial of service via forged replies]'
+    Description: 'dbus#596: dbus-daemon denial of service via forged replies'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://ubuntu.com/security/notices/USN-9728-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-143952
   - VulnerabilityID: CVE-2026-19617
     PkgID: libdevmapper1.02.1@2:1.02.205-2ubuntu4
     PkgName: libdevmapper1.02.1
@@ -1427,24 +3102,21 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:92323
     - https://access.redhat.com/errata/RHSA-2026:98478
     - https://access.redhat.com/security/cve/CVE-2026-102633
     - https://bugzilla.redhat.com/2517901
     - https://bugzilla.redhat.com/2538967
     - https://bugzilla.redhat.com/2543288
     - https://bugzilla.redhat.com/2547476
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2517901
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2538967
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543288
     - https://bugzilla.redhat.com/show_bug.cgi?id=2547476
     - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102633
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66046
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-77214
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93990
     - https://errata.almalinux.org/9/ALSA-2026-98478.html
-    - https://errata.rockylinux.org/RLSA-2026:98478
+    - https://errata.rockylinux.org/RLSA-2026:92323
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/R_2_8_5/expat/lib/xmlparse.c#L1003
     - https://github.com/libexpat/libexpat/commit/209801d7fbaf07ab74bae8cb32dd2ab9e5846118
@@ -1513,17 +3185,18 @@
     - https://bugzilla.redhat.com/2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
     - https://errata.almalinux.org/9/ALSA-2026-98483.html
-    - https://errata.rockylinux.org/RLSA-2026:98475
+    - https://errata.rockylinux.org/RLSA-2026:89830
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
-    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+    LastModifiedDate: '2026-12-08T13:18:53.997Z'
   - VulnerabilityID: CVE-2026-114690
     PkgID: libgcc-s1@16.2.0-3ubuntu1
     PkgName: libgcc-s1
@@ -1577,13 +3250,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114690.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
@@ -1643,13 +3314,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114691.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
@@ -1713,7 +3382,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
     - https://linux.oracle.com/cve/CVE-2026-115455.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
@@ -1773,19 +3442,22 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://linux.oracle.com/cve/CVE-2026-115456.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
     - https://www.cve.org/CVERecord?id=CVE-2026-115456
     PublishedDate: '2026-10-30T09:17:14.413Z'
-    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+    LastModifiedDate: '2026-12-08T13:18:57.957Z'
   - VulnerabilityID: CVE-2026-125709
     PkgID: libgcc-s1@16.2.0-3ubuntu1
     PkgName: libgcc-s1
@@ -1820,10 +3492,11 @@
     - https://access.redhat.com/errata/RHSA-2026:100125
     - https://access.redhat.com/security/cve/CVE-2026-125709
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
     - https://www.cve.org/CVERecord?id=CVE-2026-125709
     PublishedDate: '2026-11-10T12:17:18.407Z'
-    LastModifiedDate: '2026-11-24T12:17:19.36Z'
+    LastModifiedDate: '2026-12-08T13:19:00.403Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2.1
     PkgName: libgssapi-krb5-2
@@ -1859,6 +3532,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -1920,7 +3594,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99715
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -1969,6 +3643,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -2030,7 +3705,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99715
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -2079,6 +3754,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -2140,7 +3816,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99715
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -2189,6 +3865,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -2250,7 +3927,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99715
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -3288,6 +4965,89 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-78410
     PublishedDate: '2026-09-02T16:17:23.983Z'
     LastModifiedDate: '2026-11-30T18:19:58.773Z'
+  - VulnerabilityID: CVE-2026-120665
+    PkgID: libssl4@4.0.3-1ubuntu1
+    PkgName: libssl4
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libssl4@4.0.3-1ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 9c4b9072cb875c28
+    InstalledVersion: 4.0.3-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:79af70d05c129c6f0a2c76a354262bfb4129580d87e1066656c682d5290875ca
+    Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
+    Description: |-
+      Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
+      accept a certificate for a domain chosen by an attacker as valid for the
+      server name the application requested.
+
+      Impact summary: An attacker who can forge DNS responses to a client can
+      impersonate any server the client connects to using ECH. The client then sends
+      its application data to the attacker and accepts the attacker's responses as
+      coming from the requested server.
+
+      CWE: CWE-295: Improper Certificate Validation
+
+      Description: When ECH is rejected, a client verifies the server's certificate
+      against the public name in the ECH configuration, so that it can obtain a
+      corrected configuration, and then aborts the handshake. The server's first
+      message decides whether ECH was accepted. If that message is a
+      HelloRetryRequest which rejects ECH, the OpenSSL client switches certificate
+      verification to the public name but does not treat the rejection as final. A
+      following ServerHello which signals ECH acceptance then causes the client to
+      complete the handshake and report ECH success, while the certificate is still
+      checked against the public name instead of the name the application set with
+      SSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().
+
+      ECH configurations are normally obtained from DNS HTTPS records, which are not
+      authenticated unless DNSSEC is used. An attacker who can forge those records
+      can give the client an ECH configuration for which it holds the private key,
+      with a public name for a domain it controls and holds a valid certificate
+      for. The same forged DNS responses can direct the client to connect to the
+      attacker's own server. That server can then send a HelloRetryRequest that
+      rejects ECH followed by a ServerHello that accepts it, and the client will
+      accept its certificate as authenticating the requested server. The same
+      applies to a client-facing server in a split-mode ECH deployment, which holds
+      the ECH private key and a certificate for the public name but must not be able
+      to impersonate the backend servers.
+
+      Only TLS clients that are configured to use ECH are affected. Clients that
+      send only GREASE ECH and servers are not affected. ECH support was added in
+      OpenSSL 4.0, it must be explicitly configured by the application, and the
+      attacker must be able to forge DNS responses to the client or otherwise supply
+      it with an ECH configuration. For these reasons this issue was assessed as
+      Moderate severity.
+
+      FIPS impact: no
+      No FIPS modules are affected by this issue as the affected code is outside
+      the OpenSSL FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-295
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N
+        V3Score: 6.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120665
+    - https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2
+    - https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120665
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120665
+    PublishedDate: '2026-12-01T17:17:20.197Z'
+    LastModifiedDate: '2026-12-07T19:17:29.783Z'
   - VulnerabilityID: CVE-2026-120667
     PkgID: libssl4@4.0.3-1ubuntu1
     PkgName: libssl4
@@ -3497,17 +5257,18 @@
     - https://bugzilla.redhat.com/2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478395
     - https://bugzilla.redhat.com/show_bug.cgi?id=2537811
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
     - https://errata.almalinux.org/9/ALSA-2026-98483.html
-    - https://errata.rockylinux.org/RLSA-2026:98475
+    - https://errata.rockylinux.org/RLSA-2026:89830
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
-    LastModifiedDate: '2026-12-01T15:17:45.56Z'
+    LastModifiedDate: '2026-12-08T13:18:53.997Z'
   - VulnerabilityID: CVE-2026-114690
     PkgID: libstdc++6@16.2.0-3ubuntu1
     PkgName: libstdc++6
@@ -3561,13 +5322,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114690.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114690
@@ -3627,13 +5386,11 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:98115
     - https://linux.oracle.com/cve/CVE-2026-114691.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114691
@@ -3697,7 +5454,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98534
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219
     - https://linux.oracle.com/cve/CVE-2026-115455.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
@@ -3757,19 +5514,22 @@
     - https://bugzilla.redhat.com/2563044
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478508
     - https://bugzilla.redhat.com/show_bug.cgi?id=2478652
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562933
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563044
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
     - https://errata.almalinux.org/9/ALSA-2026-98534.html
-    - https://errata.rockylinux.org/RLSA-2026:98524
+    - https://errata.rockylinux.org/RLSA-2026:99632
     - https://linux.oracle.com/cve/CVE-2026-115456.html
     - https://linux.oracle.com/errata/ELSA-2026-99632.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115456
     - https://www.cve.org/CVERecord?id=CVE-2026-115456
     PublishedDate: '2026-10-30T09:17:14.413Z'
-    LastModifiedDate: '2026-12-01T04:17:17.83Z'
+    LastModifiedDate: '2026-12-08T13:18:57.957Z'
   - VulnerabilityID: CVE-2026-125709
     PkgID: libstdc++6@16.2.0-3ubuntu1
     PkgName: libstdc++6
@@ -3804,10 +5564,11 @@
     - https://access.redhat.com/errata/RHSA-2026:100125
     - https://access.redhat.com/security/cve/CVE-2026-125709
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569390
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125709
     - https://www.cve.org/CVERecord?id=CVE-2026-125709
     PublishedDate: '2026-11-10T12:17:18.407Z'
-    LastModifiedDate: '2026-11-24T12:17:19.36Z'
+    LastModifiedDate: '2026-12-08T13:19:00.403Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: libsystemd-shared@261.3-0ubuntu3
     PkgName: libsystemd-shared
@@ -5087,6 +6848,7 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N
         V3Score: 3.6
     References:
+    - https://access.redhat.com/errata/RHSA-2025:20145
     - https://access.redhat.com/errata/RHSA-2025:20559
     - https://access.redhat.com/security/cve/CVE-2024-56433
     - https://bugzilla.redhat.com/2334165
@@ -5095,7 +6857,7 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-56433
     - https://errata.almalinux.org/9/ALSA-2025-20559.html
-    - https://errata.rockylinux.org/RLSA-2025:20559
+    - https://errata.rockylinux.org/RLSA-2025:20145
     - https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bdd81a8c2d0029b6222728cf0/etc/login.defs#L238-L241
     - https://github.com/shadow-maint/shadow/issues/1157
     - https://github.com/shadow-maint/shadow/releases/tag/4.4
@@ -5397,6 +7159,89 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-78410
     PublishedDate: '2026-09-02T16:17:23.983Z'
     LastModifiedDate: '2026-11-30T18:19:58.773Z'
+  - VulnerabilityID: CVE-2026-120665
+    PkgID: openssl@4.0.3-1ubuntu1
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 1bddc045dbd73bfd
+    InstalledVersion: 4.0.3-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:64d4c7cdb7dce089dfb418c60766e8d971f562c1a826ffad354dcefadd6c8315
+    Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
+    Description: |-
+      Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
+      accept a certificate for a domain chosen by an attacker as valid for the
+      server name the application requested.
+
+      Impact summary: An attacker who can forge DNS responses to a client can
+      impersonate any server the client connects to using ECH. The client then sends
+      its application data to the attacker and accepts the attacker's responses as
+      coming from the requested server.
+
+      CWE: CWE-295: Improper Certificate Validation
+
+      Description: When ECH is rejected, a client verifies the server's certificate
+      against the public name in the ECH configuration, so that it can obtain a
+      corrected configuration, and then aborts the handshake. The server's first
+      message decides whether ECH was accepted. If that message is a
+      HelloRetryRequest which rejects ECH, the OpenSSL client switches certificate
+      verification to the public name but does not treat the rejection as final. A
+      following ServerHello which signals ECH acceptance then causes the client to
+      complete the handshake and report ECH success, while the certificate is still
+      checked against the public name instead of the name the application set with
+      SSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().
+
+      ECH configurations are normally obtained from DNS HTTPS records, which are not
+      authenticated unless DNSSEC is used. An attacker who can forge those records
+      can give the client an ECH configuration for which it holds the private key,
+      with a public name for a domain it controls and holds a valid certificate
+      for. The same forged DNS responses can direct the client to connect to the
+      attacker's own server. That server can then send a HelloRetryRequest that
+      rejects ECH followed by a ServerHello that accepts it, and the client will
+      accept its certificate as authenticating the requested server. The same
+      applies to a client-facing server in a split-mode ECH deployment, which holds
+      the ECH private key and a certificate for the public name but must not be able
+      to impersonate the backend servers.
+
+      Only TLS clients that are configured to use ECH are affected. Clients that
+      send only GREASE ECH and servers are not affected. ECH support was added in
+      OpenSSL 4.0, it must be explicitly configured by the application, and the
+      attacker must be able to forge DNS responses to the client or otherwise supply
+      it with an ECH configuration. For these reasons this issue was assessed as
+      Moderate severity.
+
+      FIPS impact: no
+      No FIPS modules are affected by this issue as the affected code is outside
+      the OpenSSL FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-295
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N
+        V3Score: 6.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120665
+    - https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2
+    - https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120665
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120665
+    PublishedDate: '2026-12-01T17:17:20.197Z'
+    LastModifiedDate: '2026-12-07T19:17:29.783Z'
   - VulnerabilityID: CVE-2026-120667
     PkgID: openssl@4.0.3-1ubuntu1
     PkgName: openssl
@@ -5550,6 +7395,89 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-123780
     PublishedDate: '2026-12-01T17:17:22.563Z'
     LastModifiedDate: '2026-12-02T19:30:17.79Z'
+  - VulnerabilityID: CVE-2026-120665
+    PkgID: openssl-provider-legacy@4.0.3-1ubuntu1
+    PkgName: openssl-provider-legacy
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu1?arch=amd64&distro=ubuntu-26.10
+      UID: 8d1417118c68e7ad
+    InstalledVersion: 4.0.3-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:c38db6e9e1adb4caaee5e33ec132f386aa3215f28da47489845c7f6fad4b0f24
+    Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
+    Description: |-
+      Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
+      accept a certificate for a domain chosen by an attacker as valid for the
+      server name the application requested.
+
+      Impact summary: An attacker who can forge DNS responses to a client can
+      impersonate any server the client connects to using ECH. The client then sends
+      its application data to the attacker and accepts the attacker's responses as
+      coming from the requested server.
+
+      CWE: CWE-295: Improper Certificate Validation
+
+      Description: When ECH is rejected, a client verifies the server's certificate
+      against the public name in the ECH configuration, so that it can obtain a
+      corrected configuration, and then aborts the handshake. The server's first
+      message decides whether ECH was accepted. If that message is a
+      HelloRetryRequest which rejects ECH, the OpenSSL client switches certificate
+      verification to the public name but does not treat the rejection as final. A
+      following ServerHello which signals ECH acceptance then causes the client to
+      complete the handshake and report ECH success, while the certificate is still
+      checked against the public name instead of the name the application set with
+      SSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().
+
+      ECH configurations are normally obtained from DNS HTTPS records, which are not
+      authenticated unless DNSSEC is used. An attacker who can forge those records
+      can give the client an ECH configuration for which it holds the private key,
+      with a public name for a domain it controls and holds a valid certificate
+      for. The same forged DNS responses can direct the client to connect to the
+      attacker's own server. That server can then send a HelloRetryRequest that
+      rejects ECH followed by a ServerHello that accepts it, and the client will
+      accept its certificate as authenticating the requested server. The same
+      applies to a client-facing server in a split-mode ECH deployment, which holds
+      the ECH private key and a certificate for the public name but must not be able
+      to impersonate the backend servers.
+
+      Only TLS clients that are configured to use ECH are affected. Clients that
+      send only GREASE ECH and servers are not affected. ECH support was added in
+      OpenSSL 4.0, it must be explicitly configured by the application, and the
+      attacker must be able to forge DNS responses to the client or otherwise supply
+      it with an ECH configuration. For these reasons this issue was assessed as
+      Moderate severity.
+
+      FIPS impact: no
+      No FIPS modules are affected by this issue as the affected code is outside
+      the OpenSSL FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-295
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N
+        V3Score: 6.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120665
+    - https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2
+    - https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120665
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120665
+    PublishedDate: '2026-12-01T17:17:20.197Z'
+    LastModifiedDate: '2026-12-07T19:17:29.783Z'
   - VulnerabilityID: CVE-2026-120667
     PkgID: openssl-provider-legacy@4.0.3-1ubuntu1
     PkgName: openssl-provider-legacy
@@ -5738,6 +7666,7 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N
         V3Score: 3.6
     References:
+    - https://access.redhat.com/errata/RHSA-2025:20145
     - https://access.redhat.com/errata/RHSA-2025:20559
     - https://access.redhat.com/security/cve/CVE-2024-56433
     - https://bugzilla.redhat.com/2334165
@@ -5746,7 +7675,7 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-56433
     - https://errata.almalinux.org/9/ALSA-2025-20559.html
-    - https://errata.rockylinux.org/RLSA-2025:20559
+    - https://errata.rockylinux.org/RLSA-2025:20145
     - https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bdd81a8c2d0029b6222728cf0/etc/login.defs#L238-L241
     - https://github.com/shadow-maint/shadow/issues/1157
     - https://github.com/shadow-maint/shadow/releases/tag/4.4
@@ -7176,15 +9105,17 @@
     - https://bugzilla.redhat.com/2455360
     - https://bugzilla.redhat.com/2509735
     - https://bugzilla.redhat.com/2509843
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2379592
     - https://bugzilla.redhat.com/show_bug.cgi?id=2455360
     - https://bugzilla.redhat.com/show_bug.cgi?id=2509735
     - https://bugzilla.redhat.com/show_bug.cgi?id=2509843
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-45582
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704
     - https://errata.almalinux.org/9/ALSA-2026-61581.html
-    - https://errata.rockylinux.org/RLSA-2026:61581
+    - https://errata.rockylinux.org/RLSA-2026:70390
     - https://linux.oracle.com/cve/CVE-2026-18477.html
     - https://linux.oracle.com/errata/ELSA-2026-70390.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-18477
@@ -7239,15 +9170,17 @@
     - https://bugzilla.redhat.com/2455360
     - https://bugzilla.redhat.com/2509735
     - https://bugzilla.redhat.com/2509843
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2379592
     - https://bugzilla.redhat.com/show_bug.cgi?id=2455360
     - https://bugzilla.redhat.com/show_bug.cgi?id=2509735
     - https://bugzilla.redhat.com/show_bug.cgi?id=2509843
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-45582
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704
     - https://errata.almalinux.org/9/ALSA-2026-61581.html
-    - https://errata.rockylinux.org/RLSA-2026:61581
+    - https://errata.rockylinux.org/RLSA-2026:70390
     - https://linux.oracle.com/cve/CVE-2026-18508.html
     - https://linux.oracle.com/errata/ELSA-2026-70390.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-18508
@@ -7583,7 +9516,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -7598,6 +9531,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102592
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -7637,7 +9571,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
     - https://errata.almalinux.org/9/ALSA-2026-102586.html
-    - https://errata.rockylinux.org/RLSA-2026:102586
+    - https://errata.rockylinux.org/RLSA-2026:102592
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
@@ -7648,3 +9582,180 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
     PublishedDate: '2026-11-11T05:19:58.943Z'
     LastModifiedDate: '2026-11-16T16:17:56.29Z'
+  - VulnerabilityID: CVE-2026-97044
+    VendorIDs:
+    - GO-2026-7051
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97044
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:9c02aee8210ce656b89a0af685f9ff31f81116e9eabb5d8ff5329261d2638ac1
+    Title: Excessive CPU consumption in IDNA processing in net/http
+    Description: Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/851666
+    - https://go.dev/cl/851765
+    - https://go.dev/cl/868821
+    - https://go.dev/cl/868822
+    - https://go.dev/issue/82374
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7051
+  - VulnerabilityID: CVE-2026-97047
+    VendorIDs:
+    - GO-2026-7052
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:5c5968204aa9024ba2bce7881c8a208f1d5cc664a987da7f80b1d2af50d99211
+    Title: Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil
+    Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/862201
+    - https://go.dev/cl/868107
+    - https://go.dev/cl/868481
+    - https://go.dev/cl/868821
+    - https://go.dev/issue/82948
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7052
+  - VulnerabilityID: CVE-2026-97048
+    VendorIDs:
+    - GO-2026-7037
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97048
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:4a07def1888717a1d2598f232b51e8326eb3418957fdc581283886420613fc96
+    Title: Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart
+    Description: A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/870223
+    - https://go.dev/issue/83243
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7037
+  - VulnerabilityID: CVE-2026-97049
+    VendorIDs:
+    - GO-2026-7039
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97049
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:a840468bf081969ac8dac649516a7a39535a208b0b4be2c3bd5fe2ff691c3d7e
+    Title: Small field names can pin large Content-Disposition headers in memory in mime/multipart
+    Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/870224
+    - https://go.dev/issue/83244
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7039
+  - VulnerabilityID: CVE-2026-97050
+    VendorIDs:
+    - GO-2026-7038
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:bbe03d6405a2dc44397eeb4b69bbf663a42a211b60e610c1243ba20c6762ac08
+    Title: Excessive memory consumption from unused JSON errors in decoding in encoding/json
+    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/870225
+    - https://go.dev/cl/871243
+    - https://go.dev/issue/83251
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7038
+  - VulnerabilityID: CVE-2026-97053
+    VendorIDs:
+    - GO-2026-7049
+    PkgID: stdlib@v1.27.3
+    PkgName: stdlib
+    PkgIdentifier:
+      PURL: pkg:golang/stdlib@v1.27.3
+      UID: e374b4c8f0056732
+    InstalledVersion: v1.27.3
+    FixedVersion: 1.26.12, 1.27.5
+    Status: fixed
+    Layer:
+      Digest: sha256:d96a0cd64e812714f96f7418cba29158a81421050fe21d29c8e3ace973c9f018
+      DiffID: sha256:241304c203ac6043d7d9690348e9f462246cc6e568b4e55685ac9ddf62bb225d
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97053
+    DataSource:
+      ID: govulndb
+      Name: The Go Vulnerability Database
+      URL: https://pkg.go.dev/vuln/
+    Fingerprint: sha256:debf692b6ef92e71c13c17fb6f27b0f985fcc5d29119b261904d7ffcd7e042a9
+    Title: HTTPS proxy HTTP/2 connection pooled under target authority in net/http
+    Description: Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.
+    Severity: UNKNOWN
+    References:
+    - https://go.dev/cl/865664
+    - https://go.dev/cl/865947
+    - https://go.dev/cl/867325
+    - https://go.dev/issue/83349
+    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+    - https://pkg.go.dev/vuln/GO-2026-7049
