@@ -11,17 +11,17 @@
 │                       │      │                  ╰ UID : 3fe3d376e1792123 
 │                       │      ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4e3819d7e168daacf53994c8f2a67afb147770619bc87165b0c4e
-│                       │      │                   2733f953dce 
+│                       │      ├ Fingerprint     : sha256:0b3d39271c9f8f714d1a950000de9e48d719369b6f41aa57093c5
+│                       │      │                   0eb900ac8a2 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -120,17 +120,17 @@
 │                       │      │                  ╰ UID : 3fe3d376e1792123 
 │                       │      ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:01e3fd842c139e24624eec483ad7208e7681a96cea19c8263d492
-│                       │      │                   7c69aaf1c92 
+│                       │      ├ Fingerprint     : sha256:11663bdb59d16a5048965956b209c4a7a846e1249380c5b833c70
+│                       │      │                   0bc6b5ead75 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -221,17 +221,17 @@
 │                       │      │                  ╰ UID : 3fe3d376e1792123 
 │                       │      ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:7ccab3ae941da83e7e8e7017c957bd17d744112184f8eb80dfd1b
-│                       │      │                   0c326ae099f 
+│                       │      ├ Fingerprint     : sha256:f2ecceaa7c463cfb2a9d9219699c439edd3c57d8f65d3aeca9e32
+│                       │      │                   c658abb1505 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -274,17 +274,17 @@
 │                       │      │                  ╰ UID : 3fe3d376e1792123 
 │                       │      ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:532a1b5d27f7c6d33763a0af5e254e0015c24c1a19e79310c7402
-│                       │      │                   c3207fc6220 
+│                       │      ├ Fingerprint     : sha256:a6a3e3d6f401b0551df6da4db51a48c8c9a0193330bd51e137410
+│                       │      │                   5939a202525 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -370,17 +370,17 @@
 │                       │      │                  ╰ UID : db5312db4f972f4f 
 │                       │      ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102473 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:202ba376fcbf32fb390fc90fb91b516bdd86ba8ac7bbc25566548
-│                       │      │                   ad4464d5e16 
+│                       │      ├ Fingerprint     : sha256:d52b078744f828516c47cb8b23d7144e003808a42563cfd35e337
+│                       │      │                   4abe20433cf 
 │                       │      ├ Title           : dash: dash: Super-polynomial backtracking in pmatch when
 │                       │      │                   libc fnmatch is disabled 
 │                       │      ├ Description     : A flaw was found in dash. When built without libc fnmatch,
@@ -414,17 +414,17 @@
 │                       │      │                  ╰ UID : db5312db4f972f4f 
 │                       │      ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102474 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4ce05a5c6a6b13747ce90c92a82e4720b90be75d5b3cc4ad428df
-│                       │      │                   178db304750 
+│                       │      ├ Fingerprint     : sha256:fae2181e97f6f849abc9b715f9082982eaa316b952459942a20e8
+│                       │      │                   277b4f7fd42 
 │                       │      ├ Title           : dash: dash: Heap out-of-bounds write in conv_escape via
 │                       │      │                   undersized Unicode escape reservation 
 │                       │      ├ Description     : A flaw was found in dash. The printf builtin reserves four
@@ -458,17 +458,17 @@
 │                       │      │                  ╰ UID : 90c63644a1e4fb40 
 │                       │      ├ InstalledVersion: 2:1.02.205-2ubuntu4 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19617 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:615444537f0c76b084b7aa7ddc8d259efc4d40e0efb01f17441dd
-│                       │      │                   b19fdab6b07 
+│                       │      ├ Fingerprint     : sha256:38daea587bc24b5344f3a85c92c1366e5b2365846a6ff315af9fe
+│                       │      │                   e58083cc8cd 
 │                       │      ├ Title           : libdm: lvm2: libdm: Denial of Service via uncontrolled
 │                       │      │                   recursion in config parser 
 │                       │      ├ Description     : A flaw was found in libdm. A local attacker could craft a
@@ -505,17 +505,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d329392fd70cb265872d43cb44766d69b9e7493d0731a5cc8c6a3
-│                       │      │                   677508b34cb 
+│                       │      ├ Fingerprint     : sha256:5ca6df19ca1b15731d34cdc7ca701e304eb78bd5e50c6946f1789
+│                       │      │                   53043e54e4c 
 │                       │      ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │      │                   Service via use-after-free in binary heap erase_if 
 │                       │      ├ Description     : A flaw was found in GCC. When an application calls the
@@ -530,6 +530,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-825
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 3 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -549,6 +550,34 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111227            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111229            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111862            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112674            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112675            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112678            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112680            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112681            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112682            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112683            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112685            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112686            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112687            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112688            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112690            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112691            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112692            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112693            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112694            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112695            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112696            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112697            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112698            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112699            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112700            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112701            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112702            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112708            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112770            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112771            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112772            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:73642             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:74569             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:89830             
@@ -567,15 +596,18 @@
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-102010       
 │                       │      │                  https://bugzilla.redhat.com/2478395                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395          
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                 
 │                       │      │                                                                               
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-10201
 │                       │      │                  0                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98577.html         
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98580                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-90915.html          
+│                       │      │                                                                               
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98475                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-102010.html            
 │                       │      │                                                                               
@@ -585,7 +617,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-102010             
 │                       │      ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
-│                       │      ╰ LastModifiedDate: 2026-12-10T07:17:56.39Z 
+│                       │      ╰ LastModifiedDate: 2026-12-11T10:18:22.42Z 
 │                       ├ [8]  ╭ VulnerabilityID : CVE-2026-114690 
 │                       │      ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
 │                       │      ├ PkgName         : gcc-16-base 
@@ -594,17 +626,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:3492e64cd6db8df9659735a9a915164e7969677b37601d917878c
-│                       │      │                   a76299ac623 
+│                       │      ├ Fingerprint     : sha256:bd68368926edf1f51f13b7eb1f6c032b7fed203197b1a6c3af53d
+│                       │      │                   e55f69ddf0e 
 │                       │      ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │      │                   parallel `std 
 │                       │      ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -619,6 +651,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -649,15 +682,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -672,17 +703,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:073d46708b93ec76e201cf69a418065d0714623ac2424d3a2d6c9
-│                       │      │                   41b8819a468 
+│                       │      ├ Fingerprint     : sha256:a1bf43f9d49d0f44fa9166fc3a414438fcdf2701b2b5e7d0cdece
+│                       │      │                   850870fd096 
 │                       │      ├ Title           : gcc: Integer wrap in `std 
 │                       │      ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │      │                   attacker who can provide an excessively large element count
@@ -697,6 +728,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-190
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -727,15 +759,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -750,17 +780,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:82c204520a890a3b8c4141b0ef934b848a4a87aa5282c3b8d8091
-│                       │      │                   f45a8e70238 
+│                       │      ├ Fingerprint     : sha256:e4f566d1aa167d81d4cacb4ae499a6cb12f26f6159f9e42a60476
+│                       │      │                   0dfaf64c3ba 
 │                       │      ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │      ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │      │                   extracts data into a bitset from a wide-character stream,
@@ -774,6 +804,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -811,9 +842,9 @@
 │                       │      │                  5                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98534                
 │                       │      │                                                                               
 │                       │      │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da7
 │                       │      │                  5f18736904885674219                                          
@@ -834,17 +865,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d38b68b0fd1845b362e7b721c7dd50cfa9883444fecee5954906c
-│                       │      │                   16f503ac842 
+│                       │      ├ Fingerprint     : sha256:408e9b57a2638e221b25bb30f7c29e8066a3292f9162ca47e5467
+│                       │      │                   4a547e9fbb7 
 │                       │      ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │      ├ Description     : A flaw was found in gcc. An attacker could cause a Denial of
 │                       │      │                    Service (DoS) by passing a string that is not
@@ -857,6 +888,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 1 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 1 
 │                       │      │                  ├ rocky      : 2 
@@ -885,7 +917,6 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652          
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
@@ -896,12 +927,10 @@
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11469
 │                       │      │                  1                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
-│                       │      │                  5                                                            
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-115456.html            
 │                       │      │                                                                               
@@ -920,17 +949,17 @@
 │                       │      │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:b2e2accc9b3de4057f961e4c514e6df15566bd080f1a7a8de6fc6
-│                       │      │                   c574c213b6f 
+│                       │      ├ Fingerprint     : sha256:4a7d10eea5cb16593dd2f802123f2c7d247a52f17a3a785a5e310
+│                       │      │                   f595ede2806 
 │                       │      ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │      │                   on I/O error. 
 │                       │      ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -969,17 +998,17 @@
 │                       │      │                  ╰ UID : 31a6172182eba980 
 │                       │      ├ InstalledVersion: 1.22.1-3ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:f56c6c030809d368bd827b9693c2a6d1e364b0843befc2de38ab1
-│                       │      │                   216127124bc 
+│                       │      ├ Fingerprint     : sha256:d0e210815d3e3c505ef33b30d9ed8a2e598b3502857e5ff8fbbe2
+│                       │      │                   a15ee22c3aa 
 │                       │      ├ Title           : krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy
 │                       │      │                    requests 
 │                       │      ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -1005,6 +1034,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:99624             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:99715             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-107708       
 │                       │      │                  https://bugzilla.redhat.com/2478440                          
 │                       │      │                  https://bugzilla.redhat.com/2478445                          
@@ -1085,7 +1115,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-99624.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99624                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99715                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/krb5/krb5                                 
 │                       │      │                                                                               
@@ -1119,17 +1149,17 @@
 │                       │      │                  ╰ UID : f88d614865757e7f 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4aa797d2f0d103d493cdef252f86326c3203b74166232ca501102
-│                       │      │                   14f717b78e7 
+│                       │      ├ Fingerprint     : sha256:6c4f4dfc8d8e7acf9091ceb9ec15730a8200efeac27bebe430499
+│                       │      │                   42775d1dcf6 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -1228,17 +1258,17 @@
 │                       │      │                  ╰ UID : f88d614865757e7f 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:2f57c3056a45bc756c1eee3fce3c7497faa27b7c546968141a612
-│                       │      │                   52efc62132e 
+│                       │      ├ Fingerprint     : sha256:84a46bab39919a886c71e4390e2cc313fdb1a5e25cac670a8173a
+│                       │      │                   23b3945a3aa 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -1329,17 +1359,17 @@
 │                       │      │                  ╰ UID : f88d614865757e7f 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:56daafe427302563e11066e1f874fe562716c98025d718b512694
-│                       │      │                   2216d814caf 
+│                       │      ├ Fingerprint     : sha256:cc84e0801961c0f327ee54c32300365cbbdbf06a7a8c358847e33
+│                       │      │                   c30e139312f 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -1382,17 +1412,17 @@
 │                       │      │                  ╰ UID : f88d614865757e7f 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:6485ac9fd51a1775edbd72309fdd27c3a34e374fe0a6be66f500d
-│                       │      │                   abff23d25c7 
+│                       │      ├ Fingerprint     : sha256:7f0456e32abe0865f0a5392de5ebbc4ef29170c67ded391160a5f
+│                       │      │                   c2b0ab5a15e 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -1478,17 +1508,17 @@
 │                       │      │                  ╰ UID : b20a9287a9d48dfe 
 │                       │      ├ InstalledVersion: 2.44-1ubuntu2.2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:793e8dd009c3be5046c5183190621031c093327f8429055fbc712
-│                       │      │                   8ef922eeff9 
+│                       │      ├ Fingerprint     : sha256:bf69c8fe0b16209cf02a9b78f6c14752de957da48ee11224b237f
+│                       │      │                   c5c8df418e2 
 │                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │      │                   CP949 character conversion 
 │                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1535,17 +1565,17 @@
 │                       │      │                  ╰ UID : dddf0e6ce15cf3d8 
 │                       │      ├ InstalledVersion: 2.44-1ubuntu2.2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:460c94488103889d4ca14ebd85513c2cba8bc790f981240ec1fb4
-│                       │      │                   4c0a8f62d7a 
+│                       │      ├ Fingerprint     : sha256:8faee0eb7b3d67f322a7939e5cee189f7faf3a14e8a2fcaa78613
+│                       │      │                   270afdca5fd 
 │                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │      │                   CP949 character conversion 
 │                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1592,17 +1622,17 @@
 │                       │      │                  ╰ UID : ec7b95ec845cccdb 
 │                       │      ├ InstalledVersion: 2.44-1ubuntu2.2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:ec7bc861e5c6bf4117c606879ca3f0a24dcfe9332247f11b71220
-│                       │      │                   fbbca48365d 
+│                       │      ├ Fingerprint     : sha256:1b446562e2cd1be6a56b07c4a7458f313c9ed9c4078b29dd2df0b
+│                       │      │                   37292f4c896 
 │                       │      ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │      │                   CP949 character conversion 
 │                       │      ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1649,17 +1679,17 @@
 │                       │      │                  ╰ UID : f3c741e49cdce901 
 │                       │      ├ InstalledVersion: 2:1.02.205-2ubuntu4 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19617 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:aee16cc65acbf0f57893e8c204528b6bdbae3234180eeeb9f4c2a
-│                       │      │                   4d64baa17d1 
+│                       │      ├ Fingerprint     : sha256:183c3dec2e19218395ebf6f9df12fc37b35152de584cc2d03e652
+│                       │      │                   8872e9f5eb6 
 │                       │      ├ Title           : libdm: lvm2: libdm: Denial of Service via uncontrolled
 │                       │      │                   recursion in config parser 
 │                       │      ├ Description     : A flaw was found in libdm. A local attacker could craft a
@@ -1696,17 +1726,17 @@
 │                       │      │                  ╰ UID : cb64dfb59d8b8def 
 │                       │      ├ InstalledVersion: 2.8.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-66382 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:79f83dabd61f742e9bfe1b213ed535b3f55b99d97b58147bc7031
-│                       │      │                   7b5c316cbd4 
+│                       │      ├ Fingerprint     : sha256:996d36557dfc1dc7cddd1ef5378a456a54904caa887126341529c
+│                       │      │                   a50095a38e8 
 │                       │      ├ Title           : libexpat: libexpat: Denial of service via crafted file
 │                       │      │                   processing 
 │                       │      ├ Description     : In libexpat through 2.7.3, a crafted file with an
@@ -1753,17 +1783,17 @@
 │                       │      │                  ╰ UID : cb64dfb59d8b8def 
 │                       │      ├ InstalledVersion: 2.8.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102633 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:1a8ef94675dbf1eb2d91a14eaeec293f7184dbbe67a5c9ce42c52
-│                       │      │                   34148e1a3fb 
+│                       │      ├ Fingerprint     : sha256:c9fef5f23d8cfec1c2072990fe2680b82ef3de887745cfc582248
+│                       │      │                   5a77d52afdd 
 │                       │      ├ Title           : expat: expat: Denial of Service via integer overflow in
 │                       │      │                   expat_realloc 
 │                       │      ├ Description     : libexpat versions 2.7.2 through 2.8.5 contain an integer
@@ -1788,10 +1818,9 @@
 │                       │      │                           ╰ V3Score : 5.9 
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
-│                       │      │                  https://access.redhat.com/errata/RHSA-2026:98582             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:92323             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:98478             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-102633       
-│                       │      │                  https://bugzilla.redhat.com/2517901                          
-│                       │      │                  https://bugzilla.redhat.com/2538967                          
 │                       │      │                  https://bugzilla.redhat.com/2543288                          
 │                       │      │                  https://bugzilla.redhat.com/2547476                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2517901          
@@ -1810,9 +1839,9 @@
 │                       │      │                                                                               
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93990
 │                       │      │                                                                               
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98582.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-92323.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98582                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98478                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/libexpat/libexpat                         
 │                       │      │                                                                               
@@ -1844,17 +1873,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:58f96901ba024c53f1e125967a7e544939251a6a675f22c607911
-│                       │      │                   fc781959e5b 
+│                       │      ├ Fingerprint     : sha256:2a7fec579797f80e6e826a4d413de4e5a3c09f7af0db77990a222
+│                       │      │                   15f7202a127 
 │                       │      ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │      │                   Service via use-after-free in binary heap erase_if 
 │                       │      ├ Description     : A flaw was found in GCC. When an application calls the
@@ -1869,6 +1898,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-825
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 3 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -1888,6 +1918,34 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111227            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111229            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111862            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112674            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112675            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112678            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112680            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112681            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112682            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112683            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112685            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112686            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112687            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112688            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112690            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112691            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112692            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112693            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112694            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112695            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112696            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112697            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112698            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112699            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112700            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112701            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112702            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112708            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112770            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112771            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112772            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:73642             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:74569             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:89830             
@@ -1906,15 +1964,18 @@
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-102010       
 │                       │      │                  https://bugzilla.redhat.com/2478395                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395          
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                 
 │                       │      │                                                                               
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-10201
 │                       │      │                  0                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98577.html         
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98580                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-90915.html          
+│                       │      │                                                                               
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98475                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-102010.html            
 │                       │      │                                                                               
@@ -1924,7 +1985,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-102010             
 │                       │      ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
-│                       │      ╰ LastModifiedDate: 2026-12-10T07:17:56.39Z 
+│                       │      ╰ LastModifiedDate: 2026-12-11T10:18:22.42Z 
 │                       ├ [25] ╭ VulnerabilityID : CVE-2026-114690 
 │                       │      ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
 │                       │      ├ PkgName         : libgcc-s1 
@@ -1933,17 +1994,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:c36c6ac30d233219d90c4ad7fe5bb29358de5427ebd87e598ec5e
-│                       │      │                   186f7968b41 
+│                       │      ├ Fingerprint     : sha256:1caada99667c62cdd1a09dbcb09b00466dbf398efae342b781991
+│                       │      │                   5d3aec3379b 
 │                       │      ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │      │                   parallel `std 
 │                       │      ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -1958,6 +2019,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -1988,15 +2050,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -2011,17 +2071,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4035aff1b744c4794f627f064f6fe9b64156c66fcffbe03d5fa50
-│                       │      │                   93f507cbc7d 
+│                       │      ├ Fingerprint     : sha256:c56831da261712a842d6f6dc47af20d71beea47a99ca7d900eed5
+│                       │      │                   88c459958b0 
 │                       │      ├ Title           : gcc: Integer wrap in `std 
 │                       │      ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │      │                   attacker who can provide an excessively large element count
@@ -2036,6 +2096,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-190
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -2066,15 +2127,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -2089,17 +2148,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:a872f4a2e015ce1afe55196f98909752a8fbd083a28903a29092b
-│                       │      │                   960f15d38b9 
+│                       │      ├ Fingerprint     : sha256:de7bd20a51a97507da037d215232f2b47369f82c4847e6fed0077
+│                       │      │                   22cb207d9fc 
 │                       │      ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │      ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │      │                   extracts data into a bitset from a wide-character stream,
@@ -2113,6 +2172,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -2150,9 +2210,9 @@
 │                       │      │                  5                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98534                
 │                       │      │                                                                               
 │                       │      │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da7
 │                       │      │                  5f18736904885674219                                          
@@ -2173,17 +2233,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:da718da0f75312c2e53cb86dc0bdd8bae8411563e9c02441d0d7b
-│                       │      │                   841fefd4a83 
+│                       │      ├ Fingerprint     : sha256:40d020cc0b307fa82e8b00808a4f2d855b101fdd0339375f0ee93
+│                       │      │                   3af54392491 
 │                       │      ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │      ├ Description     : A flaw was found in gcc. An attacker could cause a Denial of
 │                       │      │                    Service (DoS) by passing a string that is not
@@ -2196,6 +2256,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 1 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 1 
 │                       │      │                  ├ rocky      : 2 
@@ -2224,7 +2285,6 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652          
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
@@ -2235,12 +2295,10 @@
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11469
 │                       │      │                  1                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
-│                       │      │                  5                                                            
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-115456.html            
 │                       │      │                                                                               
@@ -2259,17 +2317,17 @@
 │                       │      │                  ╰ UID : 53eb89382737fe28 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:885d8a273346a337ab290952d94524242424a3886d23758b20145
-│                       │      │                   e3f6d6b3391 
+│                       │      ├ Fingerprint     : sha256:17ae51e8d81514ee391c1ef0fb44db447456e12629e92cb94a184
+│                       │      │                   d43d89b8cfe 
 │                       │      ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │      │                   on I/O error. 
 │                       │      ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -2308,17 +2366,17 @@
 │                       │      │                  ╰ UID : 625cd91015628550 
 │                       │      ├ InstalledVersion: 1.22.1-3ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:caebb8e4cb012dca8e4bd7f39a412057f4f86acabe03105c9b753
-│                       │      │                   d07bdd127ea 
+│                       │      ├ Fingerprint     : sha256:e0b9bdd5f514def4eb496e1a4ca1843af59172d6ff37504906dc1
+│                       │      │                   5fcc276f2df 
 │                       │      ├ Title           : krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy
 │                       │      │                    requests 
 │                       │      ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -2344,6 +2402,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:99624             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:99715             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-107708       
 │                       │      │                  https://bugzilla.redhat.com/2478440                          
 │                       │      │                  https://bugzilla.redhat.com/2478445                          
@@ -2424,7 +2483,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-99624.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99624                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99715                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/krb5/krb5                                 
 │                       │      │                                                                               
@@ -2458,17 +2517,17 @@
 │                       │      │                  ╰ UID : 2cc20910b793dfb6 
 │                       │      ├ InstalledVersion: 1.22.1-3ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d51e2a3419478d50ac543fb96a03c6c096240fe90389233146957
-│                       │      │                   8643679259b 
+│                       │      ├ Fingerprint     : sha256:d005285651dfc470a85d51a2e3ecfa1f524100f8a8a571814eced
+│                       │      │                   f609a2e6448 
 │                       │      ├ Title           : krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy
 │                       │      │                    requests 
 │                       │      ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -2494,6 +2553,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:99624             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:99715             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-107708       
 │                       │      │                  https://bugzilla.redhat.com/2478440                          
 │                       │      │                  https://bugzilla.redhat.com/2478445                          
@@ -2574,7 +2634,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-99624.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99624                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99715                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/krb5/krb5                                 
 │                       │      │                                                                               
@@ -2608,17 +2668,17 @@
 │                       │      │                  ╰ UID : bc518f842e15da96 
 │                       │      ├ InstalledVersion: 1.22.1-3ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:29a3079dac9585607e58234b3e050a3e6f73b55d86ad8b5a9a5bf
-│                       │      │                   658ca11241c 
+│                       │      ├ Fingerprint     : sha256:6135e75ce0dcd8cf42d896698e6e62ff3fb92a79e46709a8e843f
+│                       │      │                   e465e411daf 
 │                       │      ├ Title           : krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy
 │                       │      │                    requests 
 │                       │      ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -2644,6 +2704,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:99624             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:99715             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-107708       
 │                       │      │                  https://bugzilla.redhat.com/2478440                          
 │                       │      │                  https://bugzilla.redhat.com/2478445                          
@@ -2724,7 +2785,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-99624.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99624                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99715                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/krb5/krb5                                 
 │                       │      │                                                                               
@@ -2758,17 +2819,17 @@
 │                       │      │                  ╰ UID : a9134baf349dfa79 
 │                       │      ├ InstalledVersion: 1.22.1-3ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:7bff645f7aeec6b1e7353ef5da4caa61259755d803389f81cf2f0
-│                       │      │                   15ff266f384 
+│                       │      ├ Fingerprint     : sha256:5749a704c38e494ce78ebf2ae587a5d198358fd1ec913d3ae772e
+│                       │      │                   43b5c39503b 
 │                       │      ├ Title           : krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy
 │                       │      │                    requests 
 │                       │      ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -2794,6 +2855,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:99624             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:99715             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-107708       
 │                       │      │                  https://bugzilla.redhat.com/2478440                          
 │                       │      │                  https://bugzilla.redhat.com/2478445                          
@@ -2874,7 +2936,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-99624.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99624                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:99715                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/krb5/krb5                                 
 │                       │      │                                                                               
@@ -2908,17 +2970,17 @@
 │                       │      │                  ╰ UID : 8705d58f11d2a395 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4a5c7a77910ea7ee35d99efcc364fe221dd602370dc5fde59dcdb
-│                       │      │                   42fc7be3ba5 
+│                       │      ├ Fingerprint     : sha256:0dad502e093c587c235259c290517478b1a8751bce719b4e65d7f
+│                       │      │                   0efac7dca5f 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -3017,17 +3079,17 @@
 │                       │      │                  ╰ UID : 8705d58f11d2a395 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:4413fb66af03e73e23321eaa7ab03ac45c4aeb3c37c58bd649d91
-│                       │      │                   62e08d35c96 
+│                       │      ├ Fingerprint     : sha256:723a39c704a7919a17ede395360e1e61f05989bc1a384f575d63a
+│                       │      │                   05b617bb45e 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -3118,17 +3180,17 @@
 │                       │      │                  ╰ UID : 8705d58f11d2a395 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:ff2fc1baa9ab2b9a8d2484a55ab52a986aedbf0f1a87c9ac3b4ce
-│                       │      │                   41b55746cd9 
+│                       │      ├ Fingerprint     : sha256:bf832dcd34131c5c5781e3a381573f698fbdc56ba9df3549dac79
+│                       │      │                   b59ae036753 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -3171,17 +3233,17 @@
 │                       │      │                  ╰ UID : 8705d58f11d2a395 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:5edde7c32c142e29485152aaffe39b60defbb82b211dc42232703
-│                       │      │                   03bebba3617 
+│                       │      ├ Fingerprint     : sha256:5dddee4b020a23c0c72b0c7eb331cf9c56c1c8cb89983a11c19f1
+│                       │      │                   637bcc741b4 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -3267,17 +3329,17 @@
 │                       │      │                  ╰ UID : fee1f932dd3f9466 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:07bc91b164d93b024cb572fdd06aebdb3481bbee9a28c0ada36d5
-│                       │      │                   37dcfac5b10 
+│                       │      ├ Fingerprint     : sha256:fa0dedfdc20754c107a2f951002c52993c5790e66df0b617b0b9a
+│                       │      │                   169e5e24430 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -3323,7 +3385,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -3372,84 +3434,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -3464,17 +3539,17 @@
 │                       │      │                  ╰ UID : fee1f932dd3f9466 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:5b6b1ff4124b9fb4c4d0c334e11bf43b84f865eed9a8bbc717d79
-│                       │      │                   fe5ea909a4b 
+│                       │      ├ Fingerprint     : sha256:8bea66a0bf4250d979c125f44d7588699189b79e3b3d4fe5aaf3b
+│                       │      │                   891341feff4 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -3511,17 +3586,17 @@
 │                       │      │                  ╰ UID : bc1c0903adf9c238 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:8546eb794e86b042a72dc6425864ea39ceec759e56ac45e277761
-│                       │      │                   042b938d758 
+│                       │      ├ Fingerprint     : sha256:32c40754339b568728bb9f5d1e6ff21a99d37ce17be820dfddea3
+│                       │      │                   00201b6d9c9 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -3567,7 +3642,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -3616,84 +3691,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -3708,17 +3796,17 @@
 │                       │      │                  ╰ UID : bc1c0903adf9c238 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:650ebb15919df5240a10d582b4d2b504c91cded1e1874c5f6a1e8
-│                       │      │                   b560c729f94 
+│                       │      ├ Fingerprint     : sha256:468ca0bd87306d678f67a586a005d3dd6bd259ebfce828492ff25
+│                       │      │                   766990d5e07 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -3755,17 +3843,17 @@
 │                       │      │                  ╰ UID : 3509bbf10bde9e2d 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:e00cee9c2aa5dcbec76fb8792cdaef2f44657cdb957e0d27e38ed
-│                       │      │                   f09c7638d5b 
+│                       │      ├ Fingerprint     : sha256:76c5a25bcade9b8b2daef3ed509e7310101df551af3f14e3bbcb9
+│                       │      │                   99445c6f451 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -3864,17 +3952,17 @@
 │                       │      │                  ╰ UID : 3509bbf10bde9e2d 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:ba8c03d892b06529b56781db6ebb0965aba8059ff587c99e7c28b
-│                       │      │                   8a020dd8fb7 
+│                       │      ├ Fingerprint     : sha256:b900b14727ac3b0c28b8b7c39ad7747b2e02878c5b53bacedb06b
+│                       │      │                   c5ab10cf005 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -3965,17 +4053,17 @@
 │                       │      │                  ╰ UID : 3509bbf10bde9e2d 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d8a7e965aedd48635bab43979c6bdeb948a41196aa4e4c3e60d55
-│                       │      │                   ec9c7511240 
+│                       │      ├ Fingerprint     : sha256:0b6cf2b0d26f38f32d1fb7eea7127a506610ccab4c52949425028
+│                       │      │                   07de8093c76 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -4018,17 +4106,17 @@
 │                       │      │                  ╰ UID : 3509bbf10bde9e2d 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:84b5eef410013980ad9b93658042871348667f3c2ed7c587af233
-│                       │      │                   d89043d0ffc 
+│                       │      ├ Fingerprint     : sha256:0795bc480b32fcb327d9fc54778d098673420174c18413b08499a
+│                       │      │                   c625921a708 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -4114,17 +4202,17 @@
 │                       │      │                  ╰ UID : 6645296b61544e94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d3cf179b85adbfd6e44e317373dc403db7cf13828ef5f14945f4e
-│                       │      │                   4efb9c57ec8 
+│                       │      ├ Fingerprint     : sha256:35a46a8a7bf205f06591bd6791eaf5b9702124bc24f878b57eed1
+│                       │      │                   92bcdc22136 
 │                       │      ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │      │                   certificate validation 
 │                       │      ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -4228,17 +4316,17 @@
 │                       │      │                  ╰ UID : 6645296b61544e94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:84ef82feb89cd697d60274f7d0b1789f0de968f713b701c1c19f2
-│                       │      │                   15260031e52 
+│                       │      ├ Fingerprint     : sha256:ba2b7e93d72b3de834149da3a8a3936a54ee622f6cfaee5a0ca6c
+│                       │      │                   986b977acff 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
 │                       │      │                    during ASN.1 re-encoding 
 │                       │      ├ Description     : Issue summary: An application that parses a maliciously
@@ -4320,17 +4408,17 @@
 │                       │      │                  ╰ UID : 6645296b61544e94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:d994851cda7fb7bd9ff2b59fd82e544438f49c91a92c5e7b319e3
-│                       │      │                   9b55dce697b 
+│                       │      ├ Fingerprint     : sha256:faa022c5a333094040b8a87c43b23de5ecd8128d2516500f5acec
+│                       │      │                   c4a1761d6fc 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │      │                   from repeated ClientHello messages 
 │                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -4431,17 +4519,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:34fe835a26b74562735671e7e1cc82e039cc56f9bb9f9a2ccf5eb
-│                       │      │                   c0c5d95a605 
+│                       │      ├ Fingerprint     : sha256:1c44663222eb14ffd2e99793f7e0fe2d43f41c8c1112cdf780904
+│                       │      │                   2e8c46ec91d 
 │                       │      ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │      │                   Service via use-after-free in binary heap erase_if 
 │                       │      ├ Description     : A flaw was found in GCC. When an application calls the
@@ -4456,6 +4544,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-825
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 3 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -4475,6 +4564,34 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111227            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111229            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:111862            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112674            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112675            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112678            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112680            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112681            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112682            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112683            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112685            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112686            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112687            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112688            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112690            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112691            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112692            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112693            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112694            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112695            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112696            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112697            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112698            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112699            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112700            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112701            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112702            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112708            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112770            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112771            
+│                       │      │                  https://access.redhat.com/errata/RHSA-2026:112772            
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:73642             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:74569             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:89830             
@@ -4493,15 +4610,18 @@
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-102010       
 │                       │      │                  https://bugzilla.redhat.com/2478395                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395          
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                 
 │                       │      │                                                                               
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-10201
 │                       │      │                  0                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98577.html         
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98580                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-90915.html          
+│                       │      │                                                                               
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98475                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-102010.html            
 │                       │      │                                                                               
@@ -4511,7 +4631,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-102010             
 │                       │      ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
-│                       │      ╰ LastModifiedDate: 2026-12-10T07:17:56.39Z 
+│                       │      ╰ LastModifiedDate: 2026-12-11T10:18:22.42Z 
 │                       ├ [50] ╭ VulnerabilityID : CVE-2026-114690 
 │                       │      ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
 │                       │      ├ PkgName         : libstdc++6 
@@ -4520,17 +4640,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:845cdec95c864fbc1765fefa3a85465457ae5e9f3377850a6e9d5
-│                       │      │                   a101b212676 
+│                       │      ├ Fingerprint     : sha256:f6a958407797a1586128d810dc89ec86f7cf49dd61997c011667e
+│                       │      │                   c5d66e953a1 
 │                       │      ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │      │                   parallel `std 
 │                       │      ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -4545,6 +4665,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -4575,15 +4696,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -4598,17 +4717,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:1976ec24c2b537fc31cfc84a8aba5e7c38d40bf5924d2706ae8a9
-│                       │      │                   336a6c0a5cf 
+│                       │      ├ Fingerprint     : sha256:c50d5d817e1bfff4b37f5801e59fdce976c7708060e054d363f18
+│                       │      │                   e6b9221e0bd 
 │                       │      ├ Title           : gcc: Integer wrap in `std 
 │                       │      ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │      │                   attacker who can provide an excessively large element count
@@ -4623,6 +4742,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-190
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -4653,15 +4773,13 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html           
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -4676,17 +4794,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:e8680a6d2b5fe5d3c5af7c11c1c7f1f27f83d7beb87ba98a8909a
-│                       │      │                   5bf3e02cded 
+│                       │      ├ Fingerprint     : sha256:87500076469b82e80482c0de3ab6a0a56e009c8afc58ef8326f95
+│                       │      │                   d4159d7814c 
 │                       │      ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │      ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │      │                   extracts data into a bitset from a wide-character stream,
@@ -4700,6 +4818,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-787
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 2 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 2 
 │                       │      │                  ├ rocky      : 2 
@@ -4737,9 +4856,9 @@
 │                       │      │                  5                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98534                
 │                       │      │                                                                               
 │                       │      │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da7
 │                       │      │                  5f18736904885674219                                          
@@ -4760,17 +4879,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:f74013a07c1b042618eeb1f5e900c1e6926a2bebd1ea88ddcba12
-│                       │      │                   1078dce0036 
+│                       │      ├ Fingerprint     : sha256:fbc9638b2cb539ca777f26dc17f2371f1a6fd2ca162906eb7a968
+│                       │      │                   cee4c266549 
 │                       │      ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │      ├ Description     : A flaw was found in gcc. An attacker could cause a Denial of
 │                       │      │                    Service (DoS) by passing a string that is not
@@ -4783,6 +4902,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ alma       : 2 
+│                       │      │                  ├ azure      : 1 
 │                       │      │                  ├ oracle-oval: 2 
 │                       │      │                  ├ redhat     : 1 
 │                       │      │                  ├ rocky      : 2 
@@ -4811,7 +4931,6 @@
 │                       │      │                  https://bugzilla.redhat.com/2563044                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652          
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044          
 │                       │      │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.h
 │                       │      │                  tml                                                          
@@ -4822,12 +4941,10 @@
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11469
 │                       │      │                  1                                                            
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
-│                       │      │                  5                                                            
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11545
 │                       │      │                  6                                                            
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-98648.html         
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-99632.html          
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98648                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:98524                
 │                       │      │                                                                               
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-115456.html            
 │                       │      │                                                                               
@@ -4846,17 +4963,17 @@
 │                       │      │                  ╰ UID : a442da2a19666f4d 
 │                       │      ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:12c5b1281d8b9a835a6745cfd8691652c681009f7f4d92f980f85
-│                       │      │                   997d1971047 
+│                       │      ├ Fingerprint     : sha256:56a8eed3fe42f0f469666245fbc43d28b96c5c27d31732a047304
+│                       │      │                   7f0900e675f 
 │                       │      ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │      │                   on I/O error. 
 │                       │      ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -4895,17 +5012,17 @@
 │                       │      │                  ╰ UID : d14c48c15cef677 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:344799b4d09b8fcb625bba43774f7d8af7e5838c4942e05ab4e04
-│                       │      │                   c1953f5196d 
+│                       │      ├ Fingerprint     : sha256:f3ed60fed660bd1564ec7fb508a63054b0dae2c9a3b9882bd7db9
+│                       │      │                   903002eb792 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -4951,7 +5068,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -5000,84 +5117,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -5092,17 +5222,17 @@
 │                       │      │                  ╰ UID : d14c48c15cef677 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:b13f6b8aba4ce77c63d6ad8193333f672d6f499efd856d0c04e5b
-│                       │      │                   6142d711ea8 
+│                       │      ├ Fingerprint     : sha256:f323e0a871b269fa67e5416df9c49d01c160932a00226054734ab
+│                       │      │                   39316409d1b 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -5139,17 +5269,17 @@
 │                       │      │                  ╰ UID : 955671817bb9f4aa 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:89cf46c7c41ea1f3e8ee6062bcef053fc6fb9916545ba5cd0f9bf
-│                       │      │                   46b95fde465 
+│                       │      ├ Fingerprint     : sha256:520512b5e1027a8903e67ac4a90cec53f607e7004430c779fd060
+│                       │      │                   3162b2417a3 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -5195,7 +5325,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -5244,84 +5374,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -5336,17 +5479,17 @@
 │                       │      │                  ╰ UID : 955671817bb9f4aa 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:6bee134c85727a37b4deabee1af775c68df74710dcf21e2fbbe99
-│                       │      │                   104a20e9f0c 
+│                       │      ├ Fingerprint     : sha256:c978125687b7757dae8ca77a29a84504ea0ee1da01706102407cd
+│                       │      │                   733d46a9fbf 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -5383,17 +5526,17 @@
 │                       │      │                  ╰ UID : de95c40081c053d6 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:c9eb527754f0edccbfa4d593af690cf4a1f3e0c2f851b0edfff9d
-│                       │      │                   4610eee6690 
+│                       │      ├ Fingerprint     : sha256:f38eecd0faa16f01a32540164cb8734f67badf0b365a2f193b821
+│                       │      │                   f3da3159839 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -5439,7 +5582,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -5488,84 +5631,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -5580,17 +5736,17 @@
 │                       │      │                  ╰ UID : de95c40081c053d6 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:68faf671b761f4ce32f62734e6303ccad4cd415afece8b39e8571
-│                       │      │                   f3557f82eb9 
+│                       │      ├ Fingerprint     : sha256:059b654137612030528e1ad0353cc672429de87f0f708aeb0d895
+│                       │      │                   eb93a5c8c47 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -5627,17 +5783,17 @@
 │                       │      │                  ╰ UID : 15ed64c7f1a8cc17 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:692f7f145712a48891c87c04ba0a1d4d7c7a094a2fd20fa0679d0
-│                       │      │                   2002ff2a882 
+│                       │      ├ Fingerprint     : sha256:894d2c40b4409928af724ad6c819d4d9d57b87c0c88aed93f054c
+│                       │      │                   734bf347405 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -5736,17 +5892,17 @@
 │                       │      │                  ╰ UID : 15ed64c7f1a8cc17 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:cf35cd0ab43c1072274d2919436bf46dd9365d6366dd63623202e
-│                       │      │                   cde0b98aa34 
+│                       │      ├ Fingerprint     : sha256:ac821daf77c4fd65595907d8a0180a55bb6ec5d2226732f50dd01
+│                       │      │                   82404a597a9 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -5837,17 +5993,17 @@
 │                       │      │                  ╰ UID : 15ed64c7f1a8cc17 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:0e793af85b230b7d2408da561e35e0af739d8b43e3c3dcd354457
-│                       │      │                   c630979a97a 
+│                       │      ├ Fingerprint     : sha256:d0b07091a00bdd6c3977922ef9b20468b6602386509315744a19c
+│                       │      │                   73d44784929 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -5890,17 +6046,17 @@
 │                       │      │                  ╰ UID : 15ed64c7f1a8cc17 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:3e5165a9d454d4240335b35ac1ee493796cf8c06febf8bd2b6b47
-│                       │      │                   1efe5c62d1b 
+│                       │      ├ Fingerprint     : sha256:927768f622dbb383882e58d76f54caa4586916ec1de04bb252b0c
+│                       │      │                   c171b1a2911 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -5986,17 +6142,17 @@
 │                       │      │                  ╰ UID : aaef2763036c99 
 │                       │      ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:ddb47fe75fcfc4ee8f8b99eb48d1b10e839de77b737c042b32762
-│                       │      │                   a8e36e08efb 
+│                       │      ├ Fingerprint     : sha256:9977a9dcadd6a28002f18505a080da3abe37cb68f9d996225772d
+│                       │      │                   1cb42dacc37 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -6095,17 +6251,17 @@
 │                       │      │                  ╰ UID : aaef2763036c99 
 │                       │      ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:431e46d59e0a6e81fb165f9723585ac1745a1fc0f856c12a46bc0
-│                       │      │                   3a149141172 
+│                       │      ├ Fingerprint     : sha256:8b6149938aa1db46d9d2c92ccb19080bfc0e03dd8f4ae9c513a3e
+│                       │      │                   7367fd13b8d 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -6196,17 +6352,17 @@
 │                       │      │                  ╰ UID : aaef2763036c99 
 │                       │      ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:fba06a104f1a7975d495cec8d5dd77c1960a7d9aff5e103edcec0
-│                       │      │                   b0ca9b2282a 
+│                       │      ├ Fingerprint     : sha256:9a18a7e654138b0f2dac140b5fd4f78386812f0aadf41d3ff2cff
+│                       │      │                   28affe231f6 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -6249,17 +6405,17 @@
 │                       │      │                  ╰ UID : aaef2763036c99 
 │                       │      ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:2a2a6cdb7e62f46e1b31c36ea9a8e2357827e380077bf304f4a0e
-│                       │      │                   a8e7e0638ef 
+│                       │      ├ Fingerprint     : sha256:8bec225bf5403339c93dc20a31aaf393d13971a5968e4364e2b4e
+│                       │      │                   71121f86836 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -6345,17 +6501,17 @@
 │                       │      │                  ╰ UID : 474621555a7e577c 
 │                       │      ├ InstalledVersion: 1:4.19.3-2ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-56433 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:1b9720bc5411094ee05ca8b7766b4087faadb6502ad50d3af1c19
-│                       │      │                   09ee41fe234 
+│                       │      ├ Fingerprint     : sha256:cfa2fcf70a8df62247775aab4d24766421ebf6ab99c1ac8f5c201
+│                       │      │                   0a9432b54a3 
 │                       │      ├ Title           : shadow-utils: Default subordinate ID configuration in
 │                       │      │                   /etc/login.defs could lead to compromise 
 │                       │      ├ Description     : shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a
@@ -6385,6 +6541,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2025:20145             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2025:20559             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2024-56433        
 │                       │      │                  https://bugzilla.redhat.com/2334165                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2334165          
@@ -6396,7 +6553,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2025-20145.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20145                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20559                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bd
 │                       │      │                  d81a8c2d0029b6222728cf0/etc/login.defs#L238-L241             
@@ -6421,17 +6578,17 @@
 │                       │      │                  ╰ UID : f1ef8643e2787f11 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:a534ab8a8420707997178eaf4ea2531a2d9ed37e0899bdf2929fe
-│                       │      │                   f1e2b00b247 
+│                       │      ├ Fingerprint     : sha256:59bc3fd8d4f73e615d06e4983c8b60d3a1365619df26b82e974b3
+│                       │      │                   22141adc564 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -6530,17 +6687,17 @@
 │                       │      │                  ╰ UID : f1ef8643e2787f11 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:a33ea1f477f47b578241b83334c3be6a1cd850de89beae273bbfb
-│                       │      │                   8ff66fb85e8 
+│                       │      ├ Fingerprint     : sha256:e06635dbaabc133b555b294febd262340824cc436977fb5f862d8
+│                       │      │                   a172ee7a31e 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -6631,17 +6788,17 @@
 │                       │      │                  ╰ UID : f1ef8643e2787f11 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:f532d5bcc2943dc3bd7be844050f21bcb48c9e37f5e9298b77204
-│                       │      │                   f0c432b8456 
+│                       │      ├ Fingerprint     : sha256:772bc800dd6d1aa23729d270aafbfd25c2fc2233473d7587b99c5
+│                       │      │                   95fda3ce96c 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -6684,17 +6841,17 @@
 │                       │      │                  ╰ UID : f1ef8643e2787f11 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:e10667d58d003da0fc7aed04e802b8a28feb4e7f1702dd1d3041b
-│                       │      │                   28cb5ed8dcf 
+│                       │      ├ Fingerprint     : sha256:518e3a2d2eeb674f81c93d03e6301cecb86f8514c3afe4a900e31
+│                       │      │                   84ad36173bb 
 │                       │      ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │      │                   the source, allowing X-mount.owner/group/mode redirection 
 │                       │      ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -6780,17 +6937,17 @@
 │                       │      │                  ╰ UID : d7d0699bfce0478a 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:72bfa2347c051e1bf6b7dafde99c803a846ebbfa2fa55a6b45863
-│                       │      │                   d5020e5b092 
+│                       │      ├ Fingerprint     : sha256:87b3aef359c3463649d6c72e8207d101388c2bea9e8f6adcd1d42
+│                       │      │                   3c570f8e4ca 
 │                       │      ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │      │                   certificate validation 
 │                       │      ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -6894,17 +7051,17 @@
 │                       │      │                  ╰ UID : d7d0699bfce0478a 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:59a11e318b80163a00ab8d6d6f693092ca26eb9834939e4cdd2ff
-│                       │      │                   aeaadb32177 
+│                       │      ├ Fingerprint     : sha256:67576d46b202a134ab3d29341aae848f65c7f0bc6ea5c3e89309f
+│                       │      │                   558001af423 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
 │                       │      │                    during ASN.1 re-encoding 
 │                       │      ├ Description     : Issue summary: An application that parses a maliciously
@@ -6986,17 +7143,17 @@
 │                       │      │                  ╰ UID : d7d0699bfce0478a 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:90bb7aaf884bdf43bd1009d3afc8cc78920a85df16002fd1cbef8
-│                       │      │                   58fee520a1b 
+│                       │      ├ Fingerprint     : sha256:b7e593502c78a0f79254d1920282c69ffd8801faf28674894045b
+│                       │      │                   eba6ba3d507 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │      │                   from repeated ClientHello messages 
 │                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -7097,17 +7254,17 @@
 │                       │      │                  ╰ UID : ff7c8f9f15dfff94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:85a9fd33971c32b9c1c5e70d1149597f0b48cb8735326b81365dc
-│                       │      │                   ad66bbc9481 
+│                       │      ├ Fingerprint     : sha256:2fb0b8bf235fcae81ada2d63206d9cca0d10d2f21e15900337062
+│                       │      │                   e2fc009db21 
 │                       │      ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │      │                   certificate validation 
 │                       │      ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -7211,17 +7368,17 @@
 │                       │      │                  ╰ UID : ff7c8f9f15dfff94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:aa8e1c163249025bee87c0e229ac0dc4f2998f63596da8c83295c
-│                       │      │                   6ee58de613b 
+│                       │      ├ Fingerprint     : sha256:eb9eff03a4b8ddfd0226deb9b556a8853f0caf7444f5871049689
+│                       │      │                   c75ae9f9f44 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer overflow
 │                       │      │                    during ASN.1 re-encoding 
 │                       │      ├ Description     : Issue summary: An application that parses a maliciously
@@ -7303,17 +7460,17 @@
 │                       │      │                  ╰ UID : ff7c8f9f15dfff94 
 │                       │      ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:f68d4a60969439082ce5ce14e360ec40b407889bcaaab546466b7
-│                       │      │                   fcdc8e4e9d7 
+│                       │      ├ Fingerprint     : sha256:8aaeeb92f50f04ae2555c8da3d1c098605ebee93e41fd43d3d3d6
+│                       │      │                   857a916e4a7 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │      │                   from repeated ClientHello messages 
 │                       │      ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -7414,17 +7571,17 @@
 │                       │      │                  ╰ UID : 27cc25ec250ff701 
 │                       │      ├ InstalledVersion: 1:4.19.3-2ubuntu2.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-56433 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:66f0b48079576b16b85bec9d9fa8a525a2f40c5870dab32c6a732
-│                       │      │                   56356191b55 
+│                       │      ├ Fingerprint     : sha256:c191caec1d18d3b7bdd96f1f6ac5c4feb40bbf20fde55f196d285
+│                       │      │                   3e2003247c6 
 │                       │      ├ Title           : shadow-utils: Default subordinate ID configuration in
 │                       │      │                   /etc/login.defs could lead to compromise 
 │                       │      ├ Description     : shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a
@@ -7454,6 +7611,7 @@
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
 │                       │      │                  https://access.redhat.com/errata/RHSA-2025:20145             
+│                       │      │                  https://access.redhat.com/errata/RHSA-2025:20559             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2024-56433        
 │                       │      │                  https://bugzilla.redhat.com/2334165                          
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2334165          
@@ -7465,7 +7623,7 @@
 │                       │      │                                                                               
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2025-20145.html         
 │                       │      │                                                                               
-│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20145                
+│                       │      │                  https://errata.rockylinux.org/RLSA-2025:20559                
 │                       │      │                                                                               
 │                       │      │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44bd
 │                       │      │                  d81a8c2d0029b6222728cf0/etc/login.defs#L238-L241             
@@ -7490,17 +7648,17 @@
 │                       │      │                  ╰ UID : ab266d41469c41a7 
 │                       │      ├ InstalledVersion: 5.42.3-1ubuntu0.1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15534 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:c3e0a79e167a14f695144eb0c1ae0cfb783a8f235ea6eb57f263b
-│                       │      │                   d91d091c1b9 
+│                       │      ├ Fingerprint     : sha256:f55a77a6b45ffca71a2ad37b6b603fff558999dcdf73f6ca36564
+│                       │      │                   0e01fa66f39 
 │                       │      ├ Title           : perl: Perl: Arbitrary code execution via out-of-bounds
 │                       │      │                   memory access in regular expression engine. 
 │                       │      ├ Description     : Perl versions through 5.45.1 have out-of-bounds heap reads
@@ -7560,17 +7718,17 @@
 │                       │      │                  ╰ UID : a89cf99ad37d0661 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:66706d8b94b1374944a19cb511cc0320a075c74bd780819d76988
-│                       │      │                   b5fce919cea 
+│                       │      ├ Fingerprint     : sha256:e723509fd9016849819c0244af77f870292873e640279ae259c60
+│                       │      │                   7eb2899067b 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -7616,7 +7774,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -7665,84 +7823,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -7757,17 +7928,17 @@
 │                       │      │                  ╰ UID : a89cf99ad37d0661 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:bac8520d1fa236974b0eaacd45d4382e42ed815897a19e9604ed1
-│                       │      │                   2c3be7869a1 
+│                       │      ├ Fingerprint     : sha256:4434ab0b6f9bbb443d392b635cc1c408f71cad819d653dff04a51
+│                       │      │                   ce2f7a8531f 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -7804,17 +7975,17 @@
 │                       │      │                  ╰ UID : 92df076c475ee1dd 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:76bf606012b23ac74639aeb2449e9554eb7c1aec52c9ec549e840
-│                       │      │                   bcd6625ad9c 
+│                       │      ├ Fingerprint     : sha256:55cd2e132923215f774e46b28d2306979ca2210c40340374d3406
+│                       │      │                   86c1f791895 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -7860,7 +8031,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -7909,84 +8080,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -8001,17 +8185,17 @@
 │                       │      │                  ╰ UID : 92df076c475ee1dd 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:17dd924cd351335b0f06d57dfef474f75e76f0d4b29c26742546e
-│                       │      │                   1bcc836835d 
+│                       │      ├ Fingerprint     : sha256:3ebe93ec9db3000de5df676943d3e425ee99558f068a8ef0f0316
+│                       │      │                   b48da6acef1 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -8048,17 +8232,17 @@
 │                       │      │                  ╰ UID : bd574202e5500e3c 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:664ebafaf61f86bdeb2dde6ecd32c7689e4985c19658ffab91e3f
-│                       │      │                   664debfdd50 
+│                       │      ├ Fingerprint     : sha256:0394b7d307ef4b86478ecb64133962fc484e7f0f44bdc99ecf763
+│                       │      │                   a727d621f9a 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -8104,7 +8288,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -8153,84 +8337,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -8245,17 +8442,17 @@
 │                       │      │                  ╰ UID : bd574202e5500e3c 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:53894250956201698df4db0fd566ae8b576e43d26cfdcfc2ce05e
-│                       │      │                   78e8d6677b1 
+│                       │      ├ Fingerprint     : sha256:6b602028a1a5216614f4b4b0e2c60f5dc8677a4e7334fa82ea54a
+│                       │      │                   60d425735ff 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -8292,17 +8489,17 @@
 │                       │      │                  ╰ UID : fc38e9e705f3b713 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:cfc4a911d3443fc188b7f54f3f18ce2893399517db64891fd763d
-│                       │      │                   04814a059b2 
+│                       │      ├ Fingerprint     : sha256:e02745e274fd27ffc2e54e56af93951c7c157a378a7da9b2678ef
+│                       │      │                   5b1c290e792 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -8348,7 +8545,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -8397,84 +8594,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -8489,17 +8699,17 @@
 │                       │      │                  ╰ UID : fc38e9e705f3b713 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:1cc89aafd6675397341294a41577d19fe6c29eeeee382f561e8dd
-│                       │      │                   e78d3c3836f 
+│                       │      ├ Fingerprint     : sha256:eadd9bdf71bc97c534f26a7ff6b15e4a30d66c26ca66ab7b7ca54
+│                       │      │                   02726612c87 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -8536,17 +8746,17 @@
 │                       │      │                  ╰ UID : cb6c5fc6bfa09331 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:3f71a3f5922048c9d29eda23e0aaaad477b2a0856995e7ef9eb5e
-│                       │      │                   52d4e9b9e3e 
+│                       │      ├ Fingerprint     : sha256:892450abe8fef2066c9e10d3a4fea32985d1d415d923965009ce2
+│                       │      │                   a81fff09191 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -8592,7 +8802,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -8641,84 +8851,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -8733,17 +8956,17 @@
 │                       │      │                  ╰ UID : cb6c5fc6bfa09331 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:08d07f62393b058caf4567272a6e735a2598f71cd32244cb76abb
-│                       │      │                   3fa001ed4ae 
+│                       │      ├ Fingerprint     : sha256:050e886985bc173219677e673081658da452e04fc2b2672ce761c
+│                       │      │                   7d9f62e3b0e 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -8780,17 +9003,17 @@
 │                       │      │                  ╰ UID : e9550519f35f70c1 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121876 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:8318e830934de55802ee3585e2bc72cf44726dc78e61c4369463b
-│                       │      │                   efe3505934c 
+│                       │      ├ Fingerprint     : sha256:36d6b0efbb1a5747d75ab2d465afd337eca39a19c07b1fa4b7b65
+│                       │      │                   a408e7fc71b 
 │                       │      ├ Title           : sandboxed-containers: kernel: systemd-gpt-auto-generator:
 │                       │      │                   Guest Data Leakage in Confidential Computing (Sandboxed
 │                       │      │                   Containers) 
@@ -8836,7 +9059,7 @@
 │                       │      ├ VendorSeverity   ╭ alma       : 3 
 │                       │      │                  ├ oracle-oval: 4 
 │                       │      │                  ├ redhat     : 3 
-│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ├ rocky      : 4 
 │                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H
 │                       │      │                           │           /A:N 
@@ -8885,84 +9108,97 @@
 │                       │      │                  https://bugzilla.redhat.com/2562676                           
 │                       │      │                  https://bugzilla.redhat.com/2565278                           
 │                       │      │                  https://bugzilla.redhat.com/2570103                           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507051           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507085           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422665           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2422812           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2482621           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492337           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492355           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2492709           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507086           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507093           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507186           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507795           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513211           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516250           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516417           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516430           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516437           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516869           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516878           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516915           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521501           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532164           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532446           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532454           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532459           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536267           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536280           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536295           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536521           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540179           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540228           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540337           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540363           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540411           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540491           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2540541           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541010           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546355           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546490           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2555002           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2507746           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513163           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513197           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513385           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2513428           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516276           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516561           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2516623           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2524511           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525427           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2525861           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2527878           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2532101           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535202           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535212           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535215           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535219           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2535372           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536143           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536327           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536568           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2536769           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2541018           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546376           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2546414           
 │                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2558210           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2559696           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562676           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565278           
-│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2570103           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2565285           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2568632           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576800           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2576937           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2577577           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586354           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2586988           
+│                       │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2587230           
 │                       │      │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68192 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68284 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121876
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64313 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64458 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-138867
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139281
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139348
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-46119 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52956 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-53236 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64487 
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64491 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68148 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72053 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72084 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72220 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72242 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72499 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72500 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74316 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74637 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89545 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89700 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89708 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89713 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90102 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90255 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90347 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-92495 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93221 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93224 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93250 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93283 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93800 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93813 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97415 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97528 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98232 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98281 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98549 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99064 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99167 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99227 
-│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64526 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-64551 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68125 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68136 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68158 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68160 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-68397 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72029 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80561 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80710 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80725 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-80755 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89652 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89922 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89932 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89957 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-89960 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90049 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90371 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90380 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90398 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90399 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98050 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98197 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98282 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99235 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99272 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99419 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99424 
+│                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99659 
 │                       │      │                  https://errata.almalinux.org/10/ALSA-2026-102168.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:102168                
-│                       │      │                  https://issues.redhat.com/browse/RHEL-307271                  
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:109533                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-121876.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-109533.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121876              
@@ -8977,17 +9213,17 @@
 │                       │      │                  ╰ UID : e9550519f35f70c1 
 │                       │      ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:7ea095050ca89c31913b1247b6e419dc491be1cf85237962aff79
-│                       │      │                   7cb2c0d9964 
+│                       │      ├ Fingerprint     : sha256:f745f418268066d5a0dc6a7953c174c5ed8647edc4c15182f0ead
+│                       │      │                   d7000e9c10f 
 │                       │      ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │      │                   terminals via logger command 
 │                       │      ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -9024,17 +9260,17 @@
 │                       │      │                  ╰ UID : 44fb156c8aa724a2 
 │                       │      ├ InstalledVersion: 1.35+dfsg-5ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18477 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:b76642ee76c387d03d97f73205ef95bdaa12845a8092487bfb7e1
-│                       │      │                   5c9ce9c1281 
+│                       │      ├ Fingerprint     : sha256:1551a24125f47ebe13ce38a25dbf881e3a64332c35eeba617bb0c
+│                       │      │                   33ca2c34872 
 │                       │      ├ Title           : tar: tar: TOCTOU in incremental dumpdir 'X' rename handling
 │                       │      │                   allows restore path escape 
 │                       │      ├ Description     : A TOCTOU (Time-of-Check Time-of-Use) vulnerability in GNU
@@ -9075,6 +9311,7 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-18477        
+│                       │      │                  https://bugzilla.redhat.com/2379592                          
 │                       │      │                  https://bugzilla.redhat.com/2455360                          
 │                       │      │                  https://bugzilla.redhat.com/2509735                          
 │                       │      │                  https://bugzilla.redhat.com/2509843                          
@@ -9085,8 +9322,8 @@
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-61586.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:61586                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-18477.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18477              
@@ -9102,17 +9339,17 @@
 │                       │      │                  ╰ UID : 44fb156c8aa724a2 
 │                       │      ├ InstalledVersion: 1.35+dfsg-5ubuntu1 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18508 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:6d17abb08570517ebfd8d51e7c38da0b5f970bb276c97d6b59fb2
-│                       │      │                   04fca9f9ab4 
+│                       │      ├ Fingerprint     : sha256:f7c1e19c12b7e2eb30e35c488e192dc735d63c2c9d4b26d7a3298
+│                       │      │                   7f72425d19d 
 │                       │      ├ Title           : tar: tar: --one-top-level hardlink targets not confined to
 │                       │      │                   top-level directory enabling arbitrary file overwrite 
 │                       │      ├ Description     : A flaw was found in GNU tar. When extracting an archive with
@@ -9148,6 +9385,7 @@
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:66018             
 │                       │      │                  https://access.redhat.com/errata/RHSA-2026:70390             
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-18508        
+│                       │      │                  https://bugzilla.redhat.com/2379592                          
 │                       │      │                  https://bugzilla.redhat.com/2455360                          
 │                       │      │                  https://bugzilla.redhat.com/2509735                          
 │                       │      │                  https://bugzilla.redhat.com/2509843                          
@@ -9158,8 +9396,8 @@
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │      │                  https://errata.almalinux.org/10/ALSA-2026-61586.html         
-│                       │      │                  https://errata.rockylinux.org/RLSA-2026:61586                
+│                       │      │                  https://errata.almalinux.org/8/ALSA-2026-70390.html          
+│                       │      │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │      │                  https://linux.oracle.com/cve/CVE-2026-18508.html             
 │                       │      │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18508              
@@ -9175,17 +9413,17 @@
 │                       │      │                  ╰ UID : 8fc50731715a0b29 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:638e4bb77302ca1dfb192a12ad21c2f8cfcfaa3271a590a8b41a0
-│                       │      │                   5b8837db621 
+│                       │      ├ Fingerprint     : sha256:e157f6074c636560dbf4a1295c4f6619e24478ab3a0dcb53a6071
+│                       │      │                   3ccad6cdd52 
 │                       │      ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │      │                   runs privileged X-mount post-hooks 
 │                       │      ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -9284,17 +9522,17 @@
 │                       │      │                  ╰ UID : 8fc50731715a0b29 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:55f9ce55def3a758431c0fb606db9c1670f4be6a3c8a66650d4e6
-│                       │      │                   43d7fa4969f 
+│                       │      ├ Fingerprint     : sha256:37ab59e0893c409434c57a90b656d7cdd423faa93f6b1987be3bb
+│                       │      │                   24a4f033589 
 │                       │      ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │      │                   cgroup migration authority 
 │                       │      ├ Description     : The nsenter --join-cgroup option opens the target
@@ -9385,17 +9623,17 @@
 │                       │      │                  ╰ UID : 8fc50731715a0b29 
 │                       │      ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │      ├ Status          : affected 
-│                       │      ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                       │      │                  │         9f0f5229da3be6712de8 
-│                       │      │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                       │      │                            ea50add5e9c590b0ac1d 
+│                       │      ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                       │      │                  │         83581f77a1c2f22b88ce 
+│                       │      │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                       │      │                            65a37ab1f1438405515b 
 │                       │      ├ SeveritySource  : ubuntu 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │      ├ DataSource       ╭ ID  : ubuntu 
 │                       │      │                  ├ Name: Ubuntu CVE Tracker 
 │                       │      │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │      ├ Fingerprint     : sha256:37b6de93bbb04b69bca58f5b7d5d7d879beb48f1f2e98a17d871b
-│                       │      │                   4fee1f5a7d0 
+│                       │      ├ Fingerprint     : sha256:da7985a4906f897ce9814c5d88a4df38671edb6e0ed2169a5c7a1
+│                       │      │                   7926f0c4ace 
 │                       │      ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │      │                   resolution can escape via intermediate symlinks 
 │                       │      ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -9438,17 +9676,17 @@
 │                              │                  ╰ UID : 8fc50731715a0b29 
 │                              ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                              ├ Status          : affected 
-│                              ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f334
-│                              │                  │         9f0f5229da3be6712de8 
-│                              │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568
-│                              │                            ea50add5e9c590b0ac1d 
+│                              ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f70
+│                              │                  │         83581f77a1c2f22b88ce 
+│                              │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f
+│                              │                            65a37ab1f1438405515b 
 │                              ├ SeveritySource  : ubuntu 
 │                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                              ├ DataSource       ╭ ID  : ubuntu 
 │                              │                  ├ Name: Ubuntu CVE Tracker 
 │                              │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                              ├ Fingerprint     : sha256:897f5b71f9a6f55fa74be9ab6d48b6daf9ca1d57a54628d02085e
-│                              │                   f8dd76a1d3a 
+│                              ├ Fingerprint     : sha256:ce518880a3e957993dfcd1c92cc77789e2bd877f04a67c67d42c5
+│                              │                   4d4daa32cca 
 │                              ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                              │                   the source, allowing X-mount.owner/group/mode redirection 
 │                              ├ Description     : A flaw was found in util-linux. Restricted bind mounts take
@@ -9545,16 +9783,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.11, 1.27.4 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:6e4acc253515636e7adf24d3f04fd4d01cb7b63b5b5ed361e5659a
-                        │     │                   ed950267c6 
+                        │     ├ Fingerprint     : sha256:5d53a4f2f1a093e49edfb87aeab775543b0bd7c674d11ac7312c0f
+                        │     │                   d9a24fdd97 
                         │     ├ Title           : net/http: golang: net/http: Denial of Service via race
                         │     │                   condition when handling oversized HTTP/1 requests 
                         │     ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
@@ -9584,7 +9822,8 @@
                         │     │                            ╰ V3Score : 5.9 
                         │     ├ References                                                                    
                         │     │                  ─────────────────────────────────────────────────────────────
-                        │     │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                        │     │                  https://access.redhat.com/errata/RHSA-2026:102586            
+                        │     │                  https://access.redhat.com/errata/RHSA-2026:102592            
                         │     │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                         │     │                  https://bugzilla.redhat.com/2571442                          
                         │     │                  https://bugzilla.redhat.com/2571443                          
@@ -9623,8 +9862,8 @@
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                        │     │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
-                        │     │                  https://errata.rockylinux.org/RLSA-2026:102587               
+                        │     │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
+                        │     │                  https://errata.rockylinux.org/RLSA-2026:102586               
                         │     │                  https://go.dev/cl/862185                                     
                         │     │                  https://go.dev/issue/82563                                   
                         │     │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
@@ -9646,34 +9885,36 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:fb70ea1dda5671c52cc539050204d563f60b7cf0d89255f67bf102
-                        │     │                   afb6908d43 
-                        │     ├ Title           : [x/net/idna, net/http: excessive CPU consumption in IDNA
-                        │     │                   processing] 
+                        │     ├ Fingerprint     : sha256:dc1514c760397ece9d3590201ab7dab2d5b3e42cca4d6dc2d09156
+                        │     │                   1fa0991db8 
+                        │     ├ Title           : Conversion of Unicode hostnames to ASCII did not limit the
+                        │     │                   maximum siz ... 
                         │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
                         │     │                   maximum size of DNS labels, resulting in potential excessive
                         │     │                   CPU consumption while processing a long, invalid hostname.
                         │     │                   IDNA processing now checks the length of labels for validity
                         │     │                   before conversion. 
                         │     ├ Severity        : UNKNOWN 
-                        │     ╰ References                                                                
-                        │                        ─────────────────────────────────────────────────────────
-                        │                        https://advisory.echohq.com/cve/CVE-2026-97044           
-                        │                        https://go.dev/cl/851666                                 
-                        │                        https://go.dev/cl/851765                                 
-                        │                        https://go.dev/cl/868821                                 
-                        │                        https://go.dev/cl/868822                                 
-                        │                        https://go.dev/issue/82374                               
-                        │                        https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │                        https://pkg.go.dev/vuln/GO-2026-7051                     
+                        │     ├ References                                                                
+                        │     │                  ─────────────────────────────────────────────────────────
+                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97044           
+                        │     │                  https://go.dev/cl/851666                                 
+                        │     │                  https://go.dev/cl/851765                                 
+                        │     │                  https://go.dev/cl/868821                                 
+                        │     │                  https://go.dev/cl/868822                                 
+                        │     │                  https://go.dev/issue/82374                               
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
+                        │     ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
+                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.41Z 
                         ├ [2] ╭ VulnerabilityID : CVE-2026-97047 
                         │     ├ VendorIDs                    
                         │     │                  ────────────
@@ -9685,33 +9926,36 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:230f2014f0c562c2eded042a62f66a45674855e403daf567f27fb6
-                        │     │                   66384d25f6 
-                        │     ├ Title           : [http2: avoid O(N^2) in trailer deduplication] 
+                        │     ├ Fingerprint     : sha256:be28d05485a12ca0a8769d6546e886de7a81b051bf51153ce01ffb
+                        │     │                   f7e1ef8a9d 
+                        │     ├ Title           : A malicious backend returning a very large number of trailers
+                        │     │                    could ca ... 
                         │     ├ Description     : A malicious backend returning a very large number of trailers
                         │     │                    could cause excessive consumption in ReverseProxy, due to
                         │     │                   inefficient trailer deduplication in the net/http server. The
                         │     │                    server now handles deduplication of large numbers of
                         │     │                   trailers more efficiently. 
                         │     ├ Severity        : UNKNOWN 
-                        │     ╰ References                                                                
-                        │                        ─────────────────────────────────────────────────────────
-                        │                        https://advisory.echohq.com/cve/CVE-2026-97047           
-                        │                        https://go.dev/cl/862201                                 
-                        │                        https://go.dev/cl/868107                                 
-                        │                        https://go.dev/cl/868481                                 
-                        │                        https://go.dev/cl/868821                                 
-                        │                        https://go.dev/issue/82948                               
-                        │                        https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │                        https://pkg.go.dev/vuln/GO-2026-7052                     
+                        │     ├ References                                                                
+                        │     │                  ─────────────────────────────────────────────────────────
+                        │     │                  https://advisory.echohq.com/cve/CVE-2026-97047           
+                        │     │                  https://go.dev/cl/862201                                 
+                        │     │                  https://go.dev/cl/868107                                 
+                        │     │                  https://go.dev/cl/868481                                 
+                        │     │                  https://go.dev/cl/868821                                 
+                        │     │                  https://go.dev/issue/82948                               
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
+                        │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
+                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.54Z 
                         ├ [3] ╭ VulnerabilityID : CVE-2026-97048 
                         │     ├ VendorIDs                    
                         │     │                  ────────────
@@ -9723,29 +9967,32 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:a48803152fee0ce371a75f7a7b06d5e1e163183fc462bdf1952771
-                        │     │                   69293071b7 
-                        │     ├ Title           : [all: avoid excessive allocations in MIME media type decoding] 
+                        │     ├ Fingerprint     : sha256:93598a9c85098632d7f0c47ab358fb240978dfcf3ccc6b4d648984
+                        │     │                   be4ab9ed75 
+                        │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
+                        │     │                   header could ... 
                         │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
                         │     │                   header could cause excessive allocations in parsing, by
                         │     │                   including large numbers of unused RFC 2231 continuation
                         │     │                   parameters. This affects net/http.Request form parsing,
                         │     │                   net/http/httputil.ReverseProxy, and mime/multipart.Reader. 
                         │     ├ Severity        : UNKNOWN 
-                        │     ╰ References                                                                
-                        │                        ─────────────────────────────────────────────────────────
-                        │                        https://go.dev/cl/870223                                 
-                        │                        https://go.dev/issue/83243                               
-                        │                        https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │                        https://pkg.go.dev/vuln/GO-2026-7037                     
+                        │     ├ References                                                                
+                        │     │                  ─────────────────────────────────────────────────────────
+                        │     │                  https://go.dev/cl/870223                                 
+                        │     │                  https://go.dev/issue/83243                               
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+                        │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
+                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.653Z 
                         ├ [4] ╭ VulnerabilityID : CVE-2026-97049 
                         │     ├ VendorIDs                    
                         │     │                  ────────────
@@ -9757,28 +10004,31 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:46014f1076b8251e51bb5421e744a36529e1c74682d7aa79de279b
-                        │     │                   fa9b12074c 
-                        │     ├ Title           : [mime/multipart: don't pin a large content-disposition header] 
+                        │     ├ Fingerprint     : sha256:1abb9b9da8afe59c30cb007b896d69a67d7dc82da4c799a264a89a
+                        │     │                   618fb289a4 
+                        │     ├ Title           : A Content-Disposition header containing a small field and/or
+                        │     │                   file name ... 
                         │     ├ Description     : A Content-Disposition header containing a small field and/or
                         │     │                   file name in a long header value (filled with spaces or other
                         │     │                    parameters) pinned the entire header in memory while only
                         │     │                   counting the field and file name against parsing limits. 
                         │     ├ Severity        : UNKNOWN 
-                        │     ╰ References                                                                
-                        │                        ─────────────────────────────────────────────────────────
-                        │                        https://go.dev/cl/870224                                 
-                        │                        https://go.dev/issue/83244                               
-                        │                        https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │                        https://pkg.go.dev/vuln/GO-2026-7039                     
+                        │     ├ References                                                                
+                        │     │                  ─────────────────────────────────────────────────────────
+                        │     │                  https://go.dev/cl/870224                                 
+                        │     │                  https://go.dev/issue/83244                               
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
+                        │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
+                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.75Z 
                         ├ [5] ╭ VulnerabilityID : CVE-2026-97050 
                         │     ├ VendorIDs                    
                         │     │                  ────────────
@@ -9790,18 +10040,18 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                        │     │                  │         f0f5229da3be6712de8 
-                        │     │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                        │     │                            a50add5e9c590b0ac1d 
+                        │     ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                        │     │                  │         3581f77a1c2f22b88ce 
+                        │     │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                        │     │                            5a37ab1f1438405515b 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:9a66a19ee77fcd37a532c01a9ed0ae8a7819b684622446ce0cf7e4
-                        │     │                   9b296a7416 
-                        │     ├ Title           : Excessive memory consumption from unused JSON errors in
-                        │     │                   decoding in encoding/json 
+                        │     ├ Fingerprint     : sha256:de1b554e71da19b95547de2deafe08a1c328302f10fcfdc9919b26
+                        │     │                   e46cf355e5 
+                        │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
+                        │     │                   (always se ... 
                         │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
                         │     │                   (always set by encoding/json, off by default in
                         │     │                   encoding/json/v2), a malicious input could cause decoding to
@@ -9809,13 +10059,15 @@
                         │     │                   and/or memory consumption disproportionate to the input
                         │     │                   size. 
                         │     ├ Severity        : UNKNOWN 
-                        │     ╰ References                                                                
-                        │                        ─────────────────────────────────────────────────────────
-                        │                        https://go.dev/cl/870225                                 
-                        │                        https://go.dev/cl/871243                                 
-                        │                        https://go.dev/issue/83251                               
-                        │                        https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │                        https://pkg.go.dev/vuln/GO-2026-7038                     
+                        │     ├ References                                                                
+                        │     │                  ─────────────────────────────────────────────────────────
+                        │     │                  https://go.dev/cl/870225                                 
+                        │     │                  https://go.dev/cl/871243                                 
+                        │     │                  https://go.dev/issue/83251                               
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
+                        │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
+                        │     ╰ LastModifiedDate: 2026-12-10T22:21:08.867Z 
                         ╰ [6] ╭ VulnerabilityID : CVE-2026-97053 
                               ├ VendorIDs                    
                               │                  ────────────
@@ -9827,17 +10079,18 @@
                               ├ InstalledVersion: v1.27.3 
                               ├ FixedVersion    : 1.26.12, 1.27.5 
                               ├ Status          : fixed 
-                              ├ Layer            ╭ Digest: sha256:df96293a80cbb86643e6090261280b47207fb297f3349
-                              │                  │         f0f5229da3be6712de8 
-                              │                  ╰ DiffID: sha256:dc75db39f938c064dbd522810fe9cd3ca2576860c568e
-                              │                            a50add5e9c590b0ac1d 
+                              ├ Layer            ╭ Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f708
+                              │                  │         3581f77a1c2f22b88ce 
+                              │                  ╰ DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f6
+                              │                            5a37ab1f1438405515b 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
                               ├ DataSource       ╭ ID  : govulndb 
                               │                  ├ Name: The Go Vulnerability Database 
                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                              ├ Fingerprint     : sha256:b435631ebd96672301cbe105755be3956e8f9af98343deb3fe5d92
-                              │                   2d107111fc 
-                              ├ Title           : [net/http: avoid using HTTP/2 for proxy connections] 
+                              ├ Fingerprint     : sha256:1abf8ed5d3be98bf553b3aec1a6e30cad887bc13776f09dc2c9f1b
+                              │                   526b1cfc00 
+                              ├ Title           : Under certain circumstances, an HTTPS proxy could observe the
+                              │                    content  ... 
                               ├ Description     : Under certain circumstances, an HTTPS proxy could observe the
                               │                    content of HTTPS requests sent by a net/http client. If the
                               │                   client is configured to use an https:// proxy, and the client
@@ -9848,12 +10101,14 @@
                               │                   request to that target would then be sent directly to the
                               │                   proxy. 
                               ├ Severity        : UNKNOWN 
-                              ╰ References                                                                
-                                                 ─────────────────────────────────────────────────────────
-                                                 https://go.dev/cl/865664                                 
-                                                 https://go.dev/cl/865947                                 
-                                                 https://go.dev/cl/867325                                 
-                                                 https://go.dev/issue/83349                               
-                                                 https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                                                 https://pkg.go.dev/vuln/GO-2026-7049                     
+                              ├ References                                                                
+                              │                  ─────────────────────────────────────────────────────────
+                              │                  https://go.dev/cl/865664                                 
+                              │                  https://go.dev/cl/865947                                 
+                              │                  https://go.dev/cl/867325                                 
+                              │                  https://go.dev/issue/83349                               
+                              │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
+                              │                  https://pkg.go.dev/vuln/GO-2026-7049                     
+                              ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
+                              ╰ LastModifiedDate: 2026-12-10T22:21:08.98Z 
 ```
