@@ -71,6 +71,16 @@ Invoke-Case 'batch needs a goal, passes spaces intact, no TTY' {
   $r1 = Run @('batch'); $r2 = Run @('batch', 'goal=two words')
   $r1.Code -eq 1 -and (Has $r2 'goal=two words') -and -not (Has $r2 '-ti') -and -not (Has $r2 '-i')
 }
+Invoke-Case 'decide uses -i without a TTY and needs a token unless OAF_DECIDE_MODEL is another provider' {
+  $r1 = Run @('decide')
+  $env:GH_TOKEN = 'tok'; $env:MINI_A_DEC_MODEL = 'gpt-6-luna-decisions'; $r2 = Run @('decide', '--raw', 'req.yaml')
+  Remove-Item env:GH_TOKEN, env:MINI_A_DEC_MODEL
+  $env:OAF_DECIDE_MODEL = "(type: ollama, model: clef:cloud)"; $r3 = Run @('decide')
+  $r1.Code -eq 1 -and $r1.Out -like '*No GitHub token*' -and
+    (Has $r2 '-i') -and -not (Has $r2 '-ti') -and (Pair $r2 '-e' 'OAF_DECIDE_MODEL') -and
+    ($r2.Log[-4..-1] -join ' ') -eq 'nmaguiar/mini-a-ghc decide --raw req.yaml' -and
+    $r3.Code -eq 0 -and -not (Has $r3 'GH_TOKEN')
+}
 Invoke-Case 'mcp-config prints a snippet' {
   $r = Run @('mcp-config', 'wiki=proj', '--safe'); $r.Out -like '*"mini-a-wiki-safe-proj"*' -and $r.Out -like '*"mcp-safe", "wikiroot=/data/wikis/proj"*'
 }

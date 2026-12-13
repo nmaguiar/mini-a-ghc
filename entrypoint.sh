@@ -2,6 +2,11 @@
 
 set -euo pipefail
 
+# Compose passes unset variables as empty strings, which OpenAF (oafp, Mini-A) treats as set
+for v in OAF_MODEL OAF_LC_MODEL OAF_VAL_MODEL OAF_DECIDE_MODEL OAFP_MODEL; do
+  [ -n "${!v-x}" ] || unset "$v"
+done
+
 if [ -n "${OJOB:-}" ]; then
   exec /bin/bash "${OPENAF_ENTRYPOINT:-/openaf/.docker/entrypoint.sh}" "$@"
 fi
@@ -28,9 +33,10 @@ if [ "${1:-}" = "help" ] || [ "${1:-}" = "help-wiki" ]; then
     batch|agent)                        file="$HELP_DIR/batch.md.gz" ;;
     models|model|providers|copilot)     file="$HELP_DIR/models.md.gz" ;;
     reference|commands|env|variables)   file="$HELP_DIR/reference.md.gz" ;;
+    decide|decisions|llmdecide)         file="$HELP_DIR/decide.md.gz" ;;
     *)
       echo "Unknown help topic: $topic" >&2
-      echo "Topics: wiki (or help-wiki), web, mcp, batch, models, reference" >&2
+      echo "Topics: wiki (or help-wiki), web, mcp, batch, decide, models, reference" >&2
       exit 1 ;;
   esac
   if [ -t 0 ] && [ -t 1 ]; then
@@ -57,11 +63,12 @@ run_init_script() {
 }
 
 # ghcopilot model definition: ghc_model_def MODEL TOKEN [decide]
-# Decision configs also need a top-level "model" (Mini-A validates it there).
+# Decision configs also need a top-level "model" (Mini-A validates it there) and
+# options.decisionModel, so Copilot decisions (decisions.ask) use that model.
 ghc_model_def() {
-  local top=""
-  [ "${3:-}" = "decide" ] && top="model: $1, "
-  printf "(type: ghcopilot, %soptions: (model: %s, timeout: 900000, token: '%s'))" "$top" "$1" "$2"
+  local top="" dec=""
+  [ "${3:-}" = "decide" ] && top="model: $1, " && dec="decisionModel: $1, "
+  printf "(type: ghcopilot, %soptions: (model: %s, %stimeout: 900000, token: '%s'))" "$top" "$1" "$dec" "$2"
 }
 
 # MINI_A_LC_MODEL/MINI_A_VAL_MODEL/MINI_A_DEC_MODEL -> OAF_LC_MODEL/OAF_VAL_MODEL/OAF_DECIDE_MODEL

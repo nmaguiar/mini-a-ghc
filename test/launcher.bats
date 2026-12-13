@@ -178,6 +178,29 @@ has_pair() { grep -A1 -xF -- "$1" "$STUB_LOG_DIR/docker.log" | grep -qxF -- "$2"
   ! has batch
 }
 
+@test "decide passes stdin without a TTY and needs a Copilot token" {
+  run "$LAUNCHER" decide < /dev/null
+  [ "$status" -eq 1 ]
+  [[ "$output" == *"No GitHub token"* ]]
+
+  export GH_TOKEN=tok MINI_A_DEC_MODEL=gpt-6-luna-decisions
+  run "$LAUNCHER" decide --raw req.yaml < /dev/null
+  [ "$status" -eq 0 ]
+  has -i
+  ! has -ti
+  has_pair -e OAF_DECIDE_MODEL
+  has_pair -v "$MINI_A_DIR:/work"
+  [ "$(tail -4 "$STUB_LOG_DIR/docker.log" | tr '\n' ' ')" = "nmaguiar/mini-a-ghc decide --raw req.yaml " ]
+}
+
+@test "decide with a non-Copilot OAF_DECIDE_MODEL needs no GitHub token" {
+  export OAF_DECIDE_MODEL="(type: ollama, model: clef:cloud, url: 'http://host.docker.internal:11434')"
+  run "$LAUNCHER" decide < /dev/null
+  [ "$status" -eq 0 ]
+  has_pair -e OAF_DECIDE_MODEL
+  ! has GH_TOKEN
+}
+
 @test "MINI_A_* extra models become OAF_* models" {
   export GH_TOKEN=tok MINI_A_LC_MODEL=gpt-5-mini MINI_A_DEC_MODEL=gpt-4.1
   run "$LAUNCHER"

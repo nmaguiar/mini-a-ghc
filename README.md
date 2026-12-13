@@ -21,7 +21,8 @@ Compared to the base `openaf/mini-a:deb-t8` image, this image:
 3. Installs the OpenAF `ghcopilot` opack.
 4. Installs `colorFormats.yaml` and shell aliases for common OpenAF helpers.
 5. Sets `OAF_MINI_A_LIBS="@ghcopilot/ghcopilot.js"` so the provider is loaded automatically.
-6. Uses a custom entrypoint that:
+6. Adds a `decide` command for GitHub Copilot decision models (or any `OAF_DECIDE_MODEL`) on top of `oafp in=llmdecide`.
+7. Uses a custom entrypoint that:
    - conditionally extracts a token from `OAF_MODEL` with `oafp`,
    - logs `gh` in non-interactively when `OAF_MODEL` uses `ghcopilot`,
    - removes the temporary token file,
@@ -64,7 +65,7 @@ Mount your `gh` config folder and the container configures Copilot for you (no `
 docker run --rm -ti -v ~/.config/gh:/gh:ro -e GH_CONFIG_DIR=/gh -v "$(pwd)":/work -w /work nmaguiar/mini-a-ghc
 ```
 
-Requires `gh auth login` on the host. If the container reports no token found, `gh` is keeping it in the macOS Keychain, which a container cannot read: run `gh auth login --insecure-storage` once. Set `-e MINI_A_MODEL=claude-sonnet-5.5` to change the model (default `gpt-6-luna`). Optionally set `-e MINI_A_LC_MODEL=...`, `-e MINI_A_VAL_MODEL=...` and `-e MINI_A_DEC_MODEL=...` to use Copilot models for the low-cost, validation and decision roles (`OAF_LC_MODEL`, `OAF_VAL_MODEL`, `OAF_DECIDE_MODEL`); each is skipped if that `OAF_*` variable is already set.
+Requires `gh auth login` on the host. If the container reports no token found, `gh` is keeping it in the macOS Keychain, which a container cannot read: run `gh auth login --insecure-storage` once. Set `-e MINI_A_MODEL=claude-sonnet-5.5` to change the model (default `gpt-6-luna`). Optionally set `-e MINI_A_LC_MODEL=...`, `-e MINI_A_VAL_MODEL=...` and `-e MINI_A_DEC_MODEL=...` (for example `gpt-6-luna-decisions`) to use Copilot models for the low-cost, validation and decision roles (`OAF_LC_MODEL`, `OAF_VAL_MODEL`, `OAF_DECIDE_MODEL`); each is skipped if that `OAF_*` variable is already set.
 
 ## Important `OAF_MODEL` notes
 
@@ -94,6 +95,7 @@ The image ships short guides, rendered in the terminal. None of them needs a tok
 | `mini-a-ghc help web` | Console, simple web and Advanced web UIs |
 | `mini-a-ghc help mcp` | MCP servers and client configuration |
 | `mini-a-ghc help batch` | Agent batch mode, tools, presets and agent files |
+| `mini-a-ghc help decide` | Decision models: `decide`, `oafp in=llmdecide`, `OAF_DECIDE_MODEL` |
 | `mini-a-ghc help models` | Model setup: GitHub Copilot, AWS Bedrock, OpenAI (and compatible APIs), Anthropic, Microsoft Foundry, Gemini, Ollama |
 | `mini-a-ghc help reference` | Commands, folders and environment variables |
 
@@ -139,6 +141,7 @@ Wikis live in `~/mini-a/wikis` (set `MINI_A_DATA` to move it; Wiki Studio keeps 
 | Safe wiki MCP server, STDIO | `mini-a-ghc mcp-safe wiki=myproject` | |
 | Wiki MCP server, HTTP | `mini-a-ghc mcp wiki=myproject --http` (`mcp-safe`: port 12348) | <http://localhost:12347/mcp> |
 | Agent batch run | `mini-a-ghc batch goal="Summarize this repo" outfile=/work/summary.md` | |
+| Decision (yes/no, choice, score) | `mini-a-ghc decide < request.json` | |
 | Shell in the container | `mini-a-ghc bash` | |
 
 Run `mini-a-ghc commands` for the full list. The browser opens once the server is ready (`MINI_A_NO_BROWSER=1` turns that off). Every `onport=N` is published on `127.0.0.1:N` only. If a port is taken, the launcher says so; pass `onport=<other>`. Plain Mini-A arguments still work: `mini-a-ghc goal="fix the failing tests" useshell=true`.
@@ -148,6 +151,7 @@ Notes on each mode:
 - **Console, web and batch with `wiki=`:** the launcher adds `mode=wiki`, Mini-A's read-only wiki Q&A preset (or `usewiki=true` when you pass your own `mode=`). Add `wikiaccess=rw` to let the agent write to the wiki.
 - **Advanced web:** the launcher generates a `webtoken` and prints the URL with the token.
 - **MCP over STDIO:** the launcher runs `docker run -i` with no TTY, mounts the data folder read-only (except `mcp-ops`). MCP servers never mount `/work`.
+- **Decide:** runs `docker run -i` with no TTY. The request comes on stdin, or as a file in the current folder (`mini-a-ghc decide request.yaml`), and only the answer is printed. See [Decisions](#decisions-decide-and-oafp-inllmdecide).
 - **Batch:** runs without a TTY, so the output can be piped. Mini-A exits 0 even when it gives up on a goal (for example, when the model is unavailable), so scripts should check the `outfile` rather than the exit code.
 
 ### Connect an MCP client (Claude Desktop, VS Code, ...)
@@ -191,6 +195,7 @@ docker compose up mcp             # http://localhost:12347/mcp (mcp-safe: 12348)
 docker compose run --rm console
 docker compose run --rm wiki hydrate source=/work wikiroot=/data/wikis/myproject
 docker compose run --rm batch goal="Summarize /work" useutils=true shellbatch=true outfile=/work/summary.md
+docker compose run --rm -T decide < request.json
 ```
 
 Wikis are kept in `./data/wikis` next to the compose file (`MINI_A_DATA` in `.env`). Every service is in a profile, so always name one, and stop a detached one with `docker compose --profile studio down`. Do not commit `.env`.
@@ -281,6 +286,41 @@ Wiki Studio only accepts `/data` or a subfolder as an allowed root, so mount wik
 
 On Linux hosts, add `--user "$(id -u):$(id -g)"` to commands that write wikis (hydrate, ingest, absorb, dream) so the container can write to the mounted folder.
 
+## Decisions (`decide` and `oafp in=llmdecide`)
+
+[GitHub Copilot decision models](https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) (public preview, for example `gpt-6-luna-decisions` and `microsoft-decision-1-1`) answer `boolean`, `choice` and `score` questions about a shared state in one pass, with a probability for every answer. The image's `ghcopilot` provider implements OpenAF's decision contract, so they work with `oafp in=llmdecide`, Mini-A's decision features and the bundled `decide` command.
+
+`decide` reads a `{state, questions, options?}` request (JSON or YAML) from stdin or a file. With one question it prints the bare answer, with several a compact `{name: value}` map. Use `--raw` to get the probabilities too.
+
+```bash
+cat > request.json <<'JSON'
+{"state": {"ticket": "The customer was charged twice."},
+ "questions": {"route": {"type": "choice", "instructions": "Select the responsible team.",
+   "criteria": {"billing": "Charges, payments, and refunds", "technical": "Software errors and outages"}}}}
+JSON
+mini-a-ghc decide < request.json                                      # billing
+docker run --rm -i -e GH_TOKEN="$(gh auth token)" nmaguiar/mini-a-ghc decide < request.json
+docker run --rm -i -e GH_TOKEN="$(gh auth token)" nmaguiar/mini-a-ghc \
+  oafp libs=@ghcopilot/ghcopilot.js in=llmdecide out=ctree < request.json
+```
+
+`decide` uses the first model that is set:
+
+1. `OAFP_MODEL`
+2. `OAF_DECIDE_MODEL` (or `MINI_A_DEC_MODEL=gpt-6-luna-decisions`, which builds it for Copilot)
+3. `OAF_MODEL`, when it is not Copilot
+4. The Copilot default decision model from `GH_TOKEN`, `GITHUB_TOKEN` or the `gh` login
+
+A non-Copilot `OAF_DECIDE_MODEL`, such as Ollama on `host.docker.internal`, needs no GitHub token. Setting `OAF_DECIDE_MODEL` or `MINI_A_DEC_MODEL` also turns on Mini-A's decision-assisted features. The default used by `decide` alone does not.
+
+Requests written for an Ollama `/v1/systemone` adapter work unchanged:
+
+- A top-level `model` becomes `options.model`.
+- `options.providerOptions` (for example `keepAlive`) is dropped for Copilot, with a note.
+- `boolean` questions need no `noul` rewrite.
+
+Errors go to stderr, with exit code 1. Details: `mini-a-ghc help decide` ([`help/decide.md`](help/decide.md)).
+
 ## Passing extra Mini-A configuration
 
 Because this image ultimately executes `mini-a`, you can pass the same parameters described in `openaf/mini-a` docs, for example:
@@ -315,6 +355,7 @@ The image also adds a few shell conveniences:
 
 - `mini-a` as an alias for `/openaf/opack exec mini-a`
 - `list` as a shortcut to print available LLM models
+- `decide [--raw] [FILE]` to ask a decision model, and `oafp-decide` as `oafp libs=@ghcopilot/ghcopilot.js in=llmdecide` (see [Decisions](#decisions-decide-and-oafp-inllmdecide))
 - `help [topic]` and `help-wiki` to show the built-in guides (see [Built-in help](#built-in-help))
 - `wiki <command>` for the bundled wiki oJobs (see [Wiki commands](#wiki-commands))
 - `oafptab`, `oaf-light-theme`, and `oaf-dark-theme` for OpenAF output formatting

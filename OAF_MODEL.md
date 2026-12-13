@@ -38,7 +38,7 @@ docker run --rm -ti -v ~/.config/gh:/gh:ro -e GH_CONFIG_DIR=/gh \
   -e MINI_A_MODEL=claude-sonnet-5.5 \
   -e MINI_A_LC_MODEL=gpt-5.6-luna \
   -e MINI_A_VAL_MODEL=claude-sonnet-5.5 \
-  -e MINI_A_DEC_MODEL=gpt-6-luna \
+  -e MINI_A_DEC_MODEL=gpt-6-luna-decisions \
   nmaguiar/mini-a-ghc
 ```
 
@@ -48,11 +48,41 @@ docker run --rm -ti -v ~/.config/gh:/gh:ro -e GH_CONFIG_DIR=/gh \
 | `MINI_A_VAL_MODEL` | `OAF_VAL_MODEL` | `modelval=` |
 | `MINI_A_DEC_MODEL` | `OAF_DECIDE_MODEL` | `modeldec=` |
 
-None has a default, and each is ignored when its `OAF_*` variable is already set. The decision definition also has a top-level `model`, which Mini-A's decision client requires:
+None has a default, and each is ignored when its `OAF_*` variable is already set. The decision definition also has a top-level `model`, which Mini-A's decision client requires. It also has `options.decisionModel`, which makes Copilot decision requests (`decisions.ask`) use that model:
 
 ```
-(type: ghcopilot, model: gpt-6-luna, options: (model: gpt-6-luna, timeout: 900000, token: '...'))
+(type: ghcopilot, model: gpt-6-luna-decisions, options: (model: gpt-6-luna-decisions, decisionModel: gpt-6-luna-decisions, timeout: 900000, token: '...'))
 ```
+
+Use a Copilot [decision model](https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) such as `gpt-6-luna-decisions` or `microsoft-decision-1-1`. These do not appear in interactive model pickers. With a chat model name, or `decisionModel: default`, Copilot uses the account's default decision model.
+
+## Decisions with `oafp` and `decide`
+
+`oafp in=llmdecide` takes its model from `OAFP_MODEL`, then `OAF_DECIDE_MODEL`, then `OAF_MODEL`. In this image, load the Copilot provider with `libs=`:
+
+```bash
+docker run --rm -i -e GH_TOKEN="$(gh auth token)" -e MINI_A_DEC_MODEL=gpt-6-luna-decisions nmaguiar/mini-a-ghc \
+  oafp libs=@ghcopilot/ghcopilot.js in=llmdecide out=json < request.json
+```
+
+The bundled `decide` command wraps it:
+
+- It accepts JSON or YAML.
+- It prints only the answers: the bare value for a single question, otherwise a `{name: value}` map. `--raw` prints the full result.
+- It exits 1 on decision errors.
+- It falls back to the Copilot default decision model when no decision model is set.
+
+Any provider works through `OAF_DECIDE_MODEL`:
+
+```bash
+# Mini-A also needs the top-level model; decide and oafp only need options.decisionModel
+export OAF_DECIDE_MODEL="(type: ghcopilot, model: microsoft-decision-1-1, options: (model: microsoft-decision-1-1, decisionModel: microsoft-decision-1-1, token: '$GH_TOKEN', timeout: 900000))"
+# or, for Ollama on the host:
+export OAF_DECIDE_MODEL="(type: ollama, url: 'http://host.docker.internal:11434', model: 'clef:cloud', timeout: 900000, temperature: 0)"
+docker run --rm -i -e OAF_DECIDE_MODEL nmaguiar/mini-a-ghc decide < request.json
+```
+
+See `help decide` in the container for the request format and the Copilot limits.
 
 ## JSON-like reference representation
 

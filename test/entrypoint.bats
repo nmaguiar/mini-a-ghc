@@ -339,7 +339,7 @@ EOS
   [ "$status" -eq 0 ]
   grep -qx "OAF_LC_MODEL=(type: ghcopilot, options: (model: gpt-5-mini, timeout: 900000, token: 'host-token'))" "$STUB_LOG_DIR/env.log"
   grep -qx "OAF_VAL_MODEL=(type: ghcopilot, options: (model: gpt-4.1, timeout: 900000, token: 'host-token'))" "$STUB_LOG_DIR/env.log"
-  grep -qx "OAF_DECIDE_MODEL=(type: ghcopilot, model: gpt-4o, options: (model: gpt-4o, timeout: 900000, token: 'host-token'))" "$STUB_LOG_DIR/env.log"
+  grep -qx "OAF_DECIDE_MODEL=(type: ghcopilot, model: gpt-4o, options: (model: gpt-4o, decisionModel: gpt-4o, timeout: 900000, token: 'host-token'))" "$STUB_LOG_DIR/env.log"
   [ "$(grep -c 'auth token' "$STUB_LOG_DIR/gh.log")" -eq 1 ]
 }
 
@@ -435,6 +435,8 @@ batch batch
 models models
 reference reference
 commands reference
+decide decide
+llmdecide decide
 MAP
   [ ! -f "$STUB_LOG_DIR/opack.log" ]
 }
@@ -444,5 +446,34 @@ MAP
   [ "$status" -eq 1 ]
   [[ "$output" == *"Unknown help topic: nope"* ]]
   [[ "$output" == *"help-wiki"* ]]
+  [[ "$output" == *"decide"* ]]
   [ ! -f "$STUB_LOG_DIR/oafp.log" ]
+}
+
+@test "empty OAF_* model variables (as compose passes them) are unset" {
+  mkdir -p "$BATS_TEST_TMPDIR/bin"
+  printf '#!/usr/bin/env bash\nfor v in OAF_LC_MODEL OAF_VAL_MODEL OAF_DECIDE_MODEL OAFP_MODEL; do echo "$v=${!v-unset}"; done > "$STUB_LOG_DIR/vars.log"\n' > "$BATS_TEST_TMPDIR/bin/showvars"
+  chmod +x "$BATS_TEST_TMPDIR/bin/showvars"
+  export PATH="$BATS_TEST_TMPDIR/bin:$PATH"
+  export GH_TOKEN=env-token OAF_LC_MODEL= OAF_VAL_MODEL= OAF_DECIDE_MODEL= OAFP_MODEL=
+
+  run "$ENTRYPOINT" showvars
+
+  [ "$status" -eq 0 ]
+  [ "$(grep -c '=unset$' "$STUB_LOG_DIR/vars.log")" -eq 4 ]
+}
+
+@test "'decide' runs the decide command after token setup, without INIT_SCRIPT or mini-a" {
+  mkdir -p "$BATS_TEST_TMPDIR/bin"
+  printf '#!/usr/bin/env bash\necho "decide $* model=${OAF_DECIDE_MODEL:-}" >> "$STUB_LOG_DIR/decide.log"\n' > "$BATS_TEST_TMPDIR/bin/decide"
+  chmod +x "$BATS_TEST_TMPDIR/bin/decide"
+  export PATH="$BATS_TEST_TMPDIR/bin:$PATH"
+  export GH_TOKEN=env-token MINI_A_DEC_MODEL=gpt-6-luna-decisions
+  export INIT_SCRIPT="$BATS_TEST_TMPDIR/does-not-exist.sh"
+
+  run "$ENTRYPOINT" decide --raw
+
+  [ "$status" -eq 0 ]
+  grep -qF "decide --raw model=(type: ghcopilot, model: gpt-6-luna-decisions, options: (model: gpt-6-luna-decisions, decisionModel: gpt-6-luna-decisions, timeout: 900000, token: 'env-token'))" "$STUB_LOG_DIR/decide.log"
+  [ ! -f "$STUB_LOG_DIR/opack.log" ]
 }

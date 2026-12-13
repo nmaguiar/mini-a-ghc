@@ -9,7 +9,7 @@ RUN apt-get update -y\
  && rm -rf /tmp/*\
  && rm -rf /var/tmp/*\
  && /openaf/opack install ghcopilot tika\
- && /openaf/opack update AWS Jsoup lucene Mermaid mini-a oJob-common S3 -force\
+ && /openaf/opack update AWS ghcopilot Jsoup lucene Mermaid mini-a oJob-common S3 -force\
  && mkdir -p /openaf/ojobs\
  && curl -s https://ojob.io/oaf/colorFormats.yaml > /openaf/ojobs/colorFormats.yaml\
  && /openaf/oaf --sb /openaf/ojobs/colorFormats.yaml\
@@ -27,6 +27,7 @@ RUN printf '%s\n' \
   "alias oaf-dark-theme='colorFormats.yaml op=set theme=thin-intense-bold'" \
   "alias list='/openaf/oafp libs=\"@AWS/aws.js,@ghcopilot/ghcopilot.js\" in=llmmodels data=\"()\"'" \
   "alias mini-a='/openaf/opack exec mini-a'" \
+  "alias oafp-decide='/openaf/oafp libs=@ghcopilot/ghcopilot.js in=llmdecide'" \
   "alias help='/usr/local/bin/mini-a-ghc-entrypoint.sh help'" \
   "alias help-wiki='/usr/local/bin/mini-a-ghc-entrypoint.sh help-wiki'" \
   'export PATH="$PATH:/openaf:/openaf/ojobs"' \
@@ -37,9 +38,10 @@ COPY USAGE.md /openaf/USAGE.md
 COPY help/ /openaf/help/
 COPY entrypoint.sh /usr/local/bin/mini-a-ghc-entrypoint.sh
 COPY wiki.sh /usr/local/bin/wiki
+COPY decide.sh /usr/local/bin/decide
 RUN gzip -9 /openaf/USAGE.md /openaf/help/*.md\
  && chmod 644 /openaf/USAGE.md.gz /openaf/help/*.md.gz\
- && chmod 755 /usr/local/bin/mini-a-ghc-entrypoint.sh /usr/local/bin/wiki
+ && chmod 755 /usr/local/bin/mini-a-ghc-entrypoint.sh /usr/local/bin/wiki /usr/local/bin/decide
 
 # -------------------
 FROM scratch AS final

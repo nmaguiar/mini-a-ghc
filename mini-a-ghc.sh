@@ -53,10 +53,11 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
+  decide [--raw] [FILE] < request.json|yaml     ask a decision model typed questions (help decide)
 
 Other:
   doctor                            check Docker, image, token, folders and ports
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, models, reference (no token needed)
+  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, models, reference (no token needed)
   bash | <command> ...              run a command in the container
   key=value ...                     plain Mini-A arguments (as before)
 
@@ -116,11 +117,12 @@ port_in_use() {
 }
 
 # ghcopilot model definition: ghc_model_def MODEL TOKEN [decide]
-# Decision configs also need a top-level "model" (Mini-A validates it there).
+# Decision configs also need a top-level "model" (Mini-A validates it there) and
+# options.decisionModel, so Copilot decisions (decisions.ask) use that model.
 ghc_model_def() {
-  local top=""
-  [ "${3:-}" = "decide" ] && top="model: $1, "
-  printf "(type: ghcopilot, %soptions: (model: %s, timeout: 900000, token: '%s'))" "$top" "$1" "$2"
+  local top="" dec=""
+  [ "${3:-}" = "decide" ] && top="model: $1, " && dec="decisionModel: $1, "
+  printf "(type: ghcopilot, %soptions: (model: %s, %stimeout: 900000, token: '%s'))" "$top" "$1" "$dec" "$2"
 }
 
 find_token() {
@@ -356,6 +358,13 @@ case "$cmd" in
     has_arg shellbatch "$@" || set -- "$@" shellbatch=true
     tty=none
     new=("$@") ;;
+  decide)
+    # the request comes on stdin (or a file under /work): no TTY, output stays clean
+    shift
+    # a non-Copilot OAF_DECIDE_MODEL needs no GitHub token
+    if [ -n "${OAF_DECIDE_MODEL:-}" ] && [[ "$OAF_DECIDE_MODEL" != *ghcopilot* ]]; then needs_model=0; fi
+    tty=stdin
+    new=(decide "$@") ;;
   ""|*=*)
     # plain Mini-A arguments (or nothing: interactive console)
     expand_wiki "$@"

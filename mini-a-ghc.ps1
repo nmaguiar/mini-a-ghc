@@ -39,9 +39,10 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
+  decide [--raw] [FILE]   (request on stdin)    ask a decision model typed questions (help decide)
 
 Other:
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, models, reference (no token needed)
+  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, models, reference (no token needed)
   doctor | bash | <command> ... | key=value ...
 
 The current folder is mounted at /work (-NoMount to skip). wiki=NAME means
@@ -70,9 +71,11 @@ function New-Token { -join ((1..32) | ForEach-Object { '{0:x}' -f (Get-Random -M
 # Docker wants C:/Users/me style paths
 function ConvertTo-DockerPath([string]$Path) { $Path -replace '\\', '/' }
 
+# Decision configs also need a top-level "model" and options.decisionModel
 function Get-GhModelDef([string]$Model, [string]$Token, [switch]$Decide) {
   $top = if ($Decide) { "model: $Model, " } else { '' }
-  "(type: ghcopilot, ${top}options: (model: $Model, timeout: 900000, token: '$Token'))"
+  $dec = if ($Decide) { "decisionModel: $Model, " } else { '' }
+  "(type: ghcopilot, ${top}options: (model: $Model, ${dec}timeout: 900000, token: '$Token'))"
 }
 
 function Find-Token {
@@ -267,6 +270,11 @@ switch ($cmd) {
     if (-not (Test-Arg shellbatch $l)) { $l += 'shellbatch=true' }   # nobody can answer approval prompts
     $tty = 'none'; $new = $l
   }
+  'decide' {
+    # the request comes on stdin (or a file under /work): no TTY, output stays clean
+    if ($env:OAF_DECIDE_MODEL -and $env:OAF_DECIDE_MODEL -notlike '*ghcopilot*') { $needsModel = $false }
+    $tty = 'stdin'; $new = @('decide') + $rest
+  }
   default {
     if ($cmd -eq '' -or $cmd -like '*=*') {
       $e = Expand-Wiki $argv; $l = @($e.Args)
@@ -331,5 +339,7 @@ $a += $new
 # (including Windows PowerShell 5.1) drop them unless they are escaped
 if ($PSVersionTable.PSVersion -ge [version]'7.3') { $PSNativeCommandArgumentPassing = 'Standard' }
 else { $a = @($a | ForEach-Object { $_ -replace '"', '\"' }) }
-& $DockerBin @a
+# Get-Content req.json | mini-a-ghc decide: a script does not hand its pipeline to native commands
+if ($cmd -eq 'decide' -and $MyInvocation.ExpectingInput) { $input | & $DockerBin @a }
+else { & $DockerBin @a }
 exit $LASTEXITCODE

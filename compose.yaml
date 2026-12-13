@@ -9,6 +9,7 @@
 #   docker compose run --rm console
 #   docker compose run --rm batch goal="Summarize /work" useutils=true shellbatch=true outfile=/work/summary.md
 #   docker compose run --rm wiki hydrate source=/work wikiroot=/data/wikis/myproject
+#   docker compose run --rm -T decide < request.json      # decision model answers (help decide)
 #
 # Every service is in a profile, so always name the one you want. Stop a service
 # started with -d by naming its profile: docker compose --profile studio down
@@ -23,6 +24,9 @@ x-base: &base
     MINI_A_LC_MODEL: ${MINI_A_LC_MODEL:-}
     MINI_A_VAL_MODEL: ${MINI_A_VAL_MODEL:-}
     MINI_A_DEC_MODEL: ${MINI_A_DEC_MODEL:-}
+    OAF_LC_MODEL: ${OAF_LC_MODEL:-}
+    OAF_VAL_MODEL: ${OAF_VAL_MODEL:-}
+    OAF_DECIDE_MODEL: ${OAF_DECIDE_MODEL:-}
     STUDIO_TOKEN: ${STUDIO_TOKEN:-}
   # wikis/ and studio/ are mounted separately so Docker creates both on first run
   volumes:
@@ -89,3 +93,11 @@ services:
     profiles: [wiki]
     entrypoint: ["/usr/local/bin/mini-a-ghc-entrypoint.sh", "wiki"]
     # arguments after "wiki" are a wiki command: hydrate, ingest, query, graph, ...
+
+  decide:
+    <<: *base
+    profiles: [decide]
+    stdin_open: true
+    tty: false
+    entrypoint: ["/usr/local/bin/mini-a-ghc-entrypoint.sh", "decide"]
+    # request on stdin (use run -T) or a file under /work: decide [--raw] [/work/request.yaml]

@@ -27,6 +27,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | Serve a wiki to Claude / VS Code / Copilot over MCP | `mini-a-ghc mcp wiki=NAME` | `help mcp` |
 | The same for untrusted clients | `mini-a-ghc mcp-safe wiki=NAME` | `help mcp` |
 | Run an agent goal without interaction | `mini-a-ghc batch goal="..." outfile=/work/out.md` | `help batch` |
+| Ask a decision model typed questions (yes/no, choice, score) | `mini-a-ghc decide < request.json` | `help decide` |
 | Use another model provider | set `OAF_MODEL` | `help models` |
 | See every command and variable | `mini-a-ghc commands` | `help reference` |
 
@@ -39,6 +40,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | `help web` | Console, simple web and Advanced web UIs |
 | `help mcp` | MCP servers (normal, safe, ops) and client configuration |
 | `help batch` | Agent batch mode, goals, agent files, presets and output files |
+| `help decide` | Decision models: `decide`, `oafp in=llmdecide`, `OAF_DECIDE_MODEL` |
 | `help models` | Model setup: GitHub Copilot, AWS Bedrock, OpenAI, Anthropic, Microsoft Foundry, Gemini, Ollama |
 | `help reference` | Container commands, environment variables and folders |
 

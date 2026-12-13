@@ -230,4 +230,14 @@ docker run --rm mini-a-ghc:local help wiki
 docker run --rm mini-a-ghc:local wiki ingest -jobhelp
 ```
 
+Ask a decision model typed questions (the GitHub Copilot default decision model, or `OAF_DECIDE_MODEL`). See `help decide`.
+
+```bash
+docker run --rm -i -e GH_TOKEN="$(gh auth token)" mini-a-ghc:local decide < request.json
+```
+
+```powershell
+Get-Content request.json | docker run --rm -i -e GH_TOKEN="$(gh auth token)" mini-a-ghc:local decide
+```
+
 [Laptop launcher](README.md#quick-start-laptop-launcher-macos-windows-linux) · [Docker Compose](README.md#quick-start-docker-compose) · [Running a custom oJob](README.md#running-an-ojob) · [Wiki lint, reindex and graph export](help/wiki.md)

@@ -17,7 +17,8 @@ Needs a GitHub account with Copilot access and `gh auth login` on your laptop.
 | Plain Docker with a mounted `gh` login | `docker run --rm -ti -v ~/.config/gh:/gh:ro -e GH_CONFIG_DIR=/gh nmaguiar/mini-a-ghc` |
 
 * **Choose the model** with `MINI_A_MODEL` (default `gpt-6-luna`). `mini-a-ghc list` (or `docker run ... list`) shows the models your Copilot plan allows. Model ids are lowercase, for example `gpt-6-luna`, `claude-sonnet-5.5` or `auto`.
-* **Models for Mini-A's other roles (optional):** `MINI_A_LC_MODEL` (low-cost, sets `OAF_LC_MODEL`), `MINI_A_VAL_MODEL` (validation, sets `OAF_VAL_MODEL`) and `MINI_A_DEC_MODEL` (decisions, sets `OAF_DECIDE_MODEL`). They have no default, and each is ignored when its `OAF_*` variable is already set.
+* **Models for Mini-A's other roles (optional):** `MINI_A_LC_MODEL` (low-cost, sets `OAF_LC_MODEL`), `MINI_A_VAL_MODEL` (validation, sets `OAF_VAL_MODEL`) and `MINI_A_DEC_MODEL` (decisions, sets `OAF_DECIDE_MODEL`, for example `gpt-6-luna-decisions`). They have no default, and each is ignored when its `OAF_*` variable is already set. The decision definition also sets `options.decisionModel`, so Copilot decision requests use that model.
+* **Decision models:** Copilot decision models such as `gpt-6-luna-decisions` and `microsoft-decision-1-1` answer typed questions with probabilities. Use them with `mini-a-ghc decide < request.json` or `oafp in=llmdecide` (`help decide`).
 * **Mounted `gh` login reports no token:** `gh` keeps it in the macOS Keychain, which a container cannot read. Use the launcher or `GH_TOKEN` instead, or run `gh auth login --insecure-storage` once.
 * **Token without `gh`:** create one in GitHub Settings → Developer settings → Personal access tokens and export it as `GH_TOKEN`.
 
