@@ -40,6 +40,7 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
   decision-api [onport=$DecisionPort]              Copilot decision HTTP server (help decision-api)
+  decision.sh > decision.sh                     save the standalone Bash client (no token needed)
   decide [--raw] [FILE]   (request on stdin)    ask a decision model typed questions (help decide)
 
 Other:
@@ -190,7 +191,7 @@ $rest = @($argv | Select-Object -Skip 1)
 $interactive = -not [Console]::IsInputRedirected -and -not [Console]::IsOutputRedirected
 
 switch ($cmd) {
-  { $_ -in 'help', 'help-wiki', 'cheatsheet' } {
+  { $_ -in 'help', 'help-wiki', 'cheatsheet', 'decision.sh' } {
     $a = @('run', '--rm'); if ($interactive) { $a += '-ti' }
     & $DockerBin @a $Image $cmd @rest; exit $LASTEXITCODE
   }

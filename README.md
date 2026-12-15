@@ -302,6 +302,29 @@ Send JSON to `POST /v1/systemone` (Ollama) or `POST /v1/decisions` (OpenAI). Use
 
 Use `default` or a specific Copilot decision model. A ghcopilot `OAF_DECIDE_MODEL` takes precedence over `MINI_A_DEC_MODEL`. See [requests, limits and client compatibility](help/decision-api.md) or run `mini-a-ghc help decision-api`.
 
+### Standalone Bash client
+
+Save the standalone client from the image in Bash or Zsh. No GitHub token is needed to export it.
+
+```bash
+docker run --rm nmaguiar/mini-a-ghc decision.sh > decision.sh && chmod +x decision.sh
+```
+
+With the launcher, use `mini-a-ghc decision.sh > decision.sh && chmod +x decision.sh`. You can also copy `decision.sh` from the repository root. Running the client requires only Bash, curl and jq 1.6 or later. With the server running, pipe text into the client.
+
+```bash
+echo "What is the supported PostgreSQL version?" |
+  ./decision.sh -p "Is this a bug report?" --decision boolean
+
+echo "What is the supported PostgreSQL version?" |
+  ./decision.sh -p "Classify this issue" --decision choice \
+    --choice bug --choice feature --choice information-query
+```
+
+For this question you might get `false` and `information-query`, depending on the model. Both are successful results. Add `--raw` for the full JSON response.
+
+The client uses `DECISION_API_URL` (default `http://127.0.0.1:12349`) and `DECISION_API_MODEL` (default `microsoft-decision-1-1`). Override them with `--url` and `--model`. If the server requires authentication, export the matching `DECISION_API_TOKEN` on the client. See [client options and exit codes](help/decision-api.md#standalone-bash-client).
+
 ## Decisions (`decide` and `oafp in=llmdecide`)
 
 [GitHub Copilot decision models](https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) (public preview, for example `gpt-6-luna-decisions` and `microsoft-decision-1-1`) answer `boolean`, `choice` and `score` questions about a shared state in one pass, with a probability for every answer. The image's `ghcopilot` provider implements OpenAF's decision contract, so they work with `oafp in=llmdecide`, Mini-A's decision features and the bundled `decide` command.

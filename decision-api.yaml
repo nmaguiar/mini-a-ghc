@@ -39,7 +39,14 @@ jobs:
       if (isUnDef(cfg.options)) cfg.options = {}
       var opts = cfg.options
       if (!d.map(opts)) throw new Error()
-      if (!opts.token && !opts.githubToken) opts.token = getEnv("GH_TOKEN") || getEnv("GITHUB_TOKEN")
+      if (!opts.token && !opts.githubToken) opts.token = getEnv("GH_TOKEN") || getEnv("GITHUB_TOKEN") 
+      if (!opts.token && !opts.githubToken) {
+        var gh = $sh("gh auth status --show-token").get(0)
+        if (gh.exitCode === 0) {
+          var m = /^Token: +([^\s]+)$/m.exec(gh.stdout)
+          if (m) opts.token = m[1]
+        }
+      }
       if (!opts.token && !opts.githubToken && !opts.useLoggedInUser) throw new Error()
       // Avoid treating an explicit per-request ID as the oPack's chat model.
       opts.model = opts.decisionModel || cfg.model || opts.model || "default"

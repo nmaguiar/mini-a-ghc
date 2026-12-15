@@ -46,6 +46,7 @@ COPY CHEATSHEET.md /openaf/help/cheatsheet.md
 COPY entrypoint.sh /usr/local/bin/mini-a-ghc-entrypoint.sh
 COPY wiki.sh /usr/local/bin/wiki
 COPY decide.sh /usr/local/bin/decide
+COPY --chmod=755 decision.sh /usr/local/bin/decision.sh
 RUN gzip -9 /openaf/USAGE.md /openaf/help/*.md\
  && chmod 644 /openaf/USAGE.md.gz /openaf/help/*.md.gz\
  && chmod 755 /usr/local/bin/mini-a-ghc-entrypoint.sh /usr/local/bin/wiki /usr/local/bin/decide

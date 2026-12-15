@@ -55,6 +55,7 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
   decision-api [onport=$DECISION_PORT]              Copilot decision HTTP server (help decision-api)
+  decision.sh > decision.sh                     save the standalone Bash client (no token needed)
   decide [--raw] [FILE] < request.json|yaml     ask a decision model typed questions (help decide)
 
 Other:
@@ -226,7 +227,7 @@ fi
 
 cmd="${1:-}"
 case "$cmd" in
-  help|help-wiki|cheatsheet)
+  help|help-wiki|cheatsheet|decision.sh)
     shift
     args=("$DOCKER_BIN" run --rm)
     if [ -t 0 ] && [ -t 1 ]; then args+=(-ti); fi

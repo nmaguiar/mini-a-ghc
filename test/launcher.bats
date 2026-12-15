@@ -227,6 +227,14 @@ has_pair() { grep -A1 -xF -- "$1" "$STUB_LOG_DIR/docker.log" | grep -qxF -- "$2"
   ! has OAF_MODEL
 }
 
+@test "decision.sh needs no token or mounts" {
+  run "$LAUNCHER" decision.sh
+  [ "$status" -eq 0 ]
+  [ "$(tail -2 "$STUB_LOG_DIR/docker.log" | tr '\n' ' ')" = "nmaguiar/mini-a-ghc decision.sh " ]
+  ! has -v
+  ! has -e
+}
+
 @test "cheatsheet needs no token or mounts" {
   run "$LAUNCHER" cheatsheet
   [ "$status" -eq 0 ]

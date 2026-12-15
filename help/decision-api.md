@@ -28,6 +28,47 @@ With Compose, set `GH_TOKEN` in the environment or your private `.env` and run `
 * Use a listed model ID or `default`. The latter uses `OAF_DECIDE_MODEL` (a ghcopilot JSON or SLON definition), then `MINI_A_DEC_MODEL`, then Copilot's default. Unset a non-Copilot `OAF_DECIDE_MODEL` before starting this server. The separate `decide` command still supports other providers.
 * Each request uses one native Copilot decision call. Calls share a client and run one at a time. Send up to 32 questions and 64 KiB of JSON per request. Individual models can impose lower limits.
 
+## Standalone Bash client
+
+Save the standalone client from the image in Bash or Zsh. No GitHub token is needed to export it.
+
+```bash
+docker run --rm nmaguiar/mini-a-ghc decision.sh > decision.sh && chmod +x decision.sh
+```
+
+With the launcher, use `mini-a-ghc decision.sh > decision.sh && chmod +x decision.sh`. You can also copy `decision.sh` from the repository root. Running the client requires only Bash, curl and jq 1.6 or later. With the server running, pipe text into the client.
+
+```bash
+echo "What is the supported PostgreSQL version?" |
+  ./decision.sh -p "Is this a bug report?" --decision boolean
+
+echo "What is the supported PostgreSQL version?" |
+  ./decision.sh -p "Classify this issue" --decision choice \
+    --choice bug --choice feature --choice information-query
+```
+
+Use `-p` or `--prompt` for instructions. The script sends all of stdin as plain text in `state`, preserving line breaks. Both inputs must contain non-whitespace text. Each invocation sends one question to `POST /v1/systemone`.
+
+* `--decision boolean` prints `true` when the System One `noul` probability is at least 0.5 and `false` otherwise.
+* `--decision choice` requires at least two distinct `--choice` values. Each value serves as both label and description. Quote labels containing spaces. The script prints the selected label.
+* `--raw` prints the full validated JSON response, including the probability or choice confidence. Use `-h` or `--help` for usage.
+
+| Environment variable | Default | Command-line override |
+|---|---|---|
+| `DECISION_API_URL` | `http://127.0.0.1:12349` | `--url` (base URL without the endpoint) |
+| `DECISION_API_MODEL` | `microsoft-decision-1-1` | `--model` |
+| `DECISION_API_TOKEN` | Unset | Environment only, use the server's bearer secret |
+
+For example, inspect the probability for a multiline ticket using the server’s configured model.
+
+```bash
+./decision.sh --url http://127.0.0.1:12349 --model default \
+  -p "Is this urgent?" --decision boolean --raw < ticket.txt |
+  jq '.answers.decision.noul'
+```
+
+Exit status `0` means a valid answer, including `false`. Read stdout to distinguish true from false. Status `1` indicates a connection, authentication, server or response error. Status `2` indicates invalid arguments, empty input or a missing dependency. Diagnostics go to stderr.
+
 ## Try both protocols
 
 Run these examples in Bash or Zsh in a second terminal. If authentication is enabled, add `-H "Authorization: Bearer $DECISION_API_TOKEN"` to each curl command.

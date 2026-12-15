@@ -93,6 +93,11 @@ Invoke-Case 'mcp-config prints a snippet' {
   $r = Run @('mcp-config', 'wiki=proj', '--safe'); $r.Out -like '*"mini-a-wiki-safe-proj"*' -and $r.Out -like '*"mcp-safe", "wikiroot=/data/wikis/proj"*'
 }
 
+Invoke-Case 'decision.sh needs no token or mounts' {
+  $r = Run @('decision.sh')
+  $r.Code -eq 0 -and $r.Log[-1] -eq 'decision.sh' -and -not (Has $r '-v') -and -not (Has $r '-e')
+}
+
 Invoke-Case 'cheatsheet needs no token or mounts' {
   $r = Run @('cheatsheet')
   $r.Code -eq 0 -and $r.Log[-1] -eq 'cheatsheet' -and -not (Has $r '-v') -and -not (Has $r '-e')

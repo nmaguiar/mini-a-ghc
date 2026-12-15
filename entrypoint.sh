@@ -11,6 +11,11 @@ if [ -n "${OJOB:-}" ]; then
   exec /bin/bash "${OPENAF_ENTRYPOINT:-/openaf/.docker/entrypoint.sh}" "$@"
 fi
 
+# Emit the standalone client verbatim, without authentication or terminal formatting.
+if [ "${1:-}" = decision.sh ]; then
+  exec cat "$(dirname "${BASH_SOURCE[0]}")/decision.sh"
+fi
+
 OAFP_BIN="${OAFP_BIN:-/openaf/oafp}"
 GH_BIN="${GH_BIN:-/usr/bin/gh}"
 OPACK_BIN="${OPACK_BIN:-/openaf/opack}"

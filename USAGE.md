@@ -32,6 +32,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | The same for untrusted clients | `mini-a-ghc mcp-safe wiki=NAME` | `help mcp` |
 | Run an agent goal without interaction | `mini-a-ghc batch goal="..." outfile=/work/out.md` | `help batch` |
 | Ask a decision model typed questions (yes/no, choice, score) | `mini-a-ghc decide request.json` | `help decide` |
+| Save the standalone Bash client | `mini-a-ghc decision.sh > decision.sh` | `help decision-api` |
 | Serve Copilot decisions over HTTP | `mini-a-ghc decision-api` | `help decision-api` |
 | Use another model provider | set `OAF_MODEL` | `help models` |
 | See every command and variable | `mini-a-ghc commands` | `help reference` |

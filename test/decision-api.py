@@ -39,7 +39,28 @@ class Client:
             return data
 
 
+def verify_shell(client, env):
+    def run(*args, state='Ticket', status=0, **overrides):
+        result = subprocess.run([HERE.parent / 'decision.sh', '-p', 'Classify', '--decision', *args],
+                                input=state, capture_output=True, text=True, timeout=10,
+                                env={**env, 'DECISION_API_URL': client.base_url,
+                                     'DECISION_API_MODEL': 'default', **overrides})
+        assert result.returncode == status, result
+        if status:
+            assert not result.stdout and result.stderr, result
+        return result.stdout
+
+    assert run('boolean') == 'true\n'
+    assert run('choice', '--choice', 'billing', '--choice', 'technical') == 'billing\n'
+    raw = json.loads(run('boolean', '--raw', '--model', 'other'))
+    assert raw['model'] == 'other' and raw['answers']['decision']['noul'] == 0.5
+    run('boolean', status=1, DECISION_API_TOKEN='wrong')
+    run('boolean', status=1, state='fail')
+    print('Standalone decision.sh client passed')
+
+
 def verify(client, env):
+    verify_shell(client, env)
     call = client.call
     system, ai = '/v1/systemone', '/v1/decisions'
     for path in [system, ai, '/v1/models', '/healthz']:
