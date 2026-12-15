@@ -9812,7 +9812,7 @@
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97035
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97036
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97037
-                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97038
+                        │     │                  https://errata.almalinux.org/10/ALSA-2026-93461.html         
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97039
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97040
                         │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97041
