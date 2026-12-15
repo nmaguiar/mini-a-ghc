@@ -9908,7 +9908,7 @@
                         │     │                  https://go.dev/cl/868107                                 
                         │     │                  https://go.dev/cl/868481                                 
                         │     │                  https://go.dev/cl/868821                                 
-                        │     │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522497      
+                        │     │                  https://go.dev/issue/82948                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7052                     
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
