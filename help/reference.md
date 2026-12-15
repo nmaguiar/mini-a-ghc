@@ -12,6 +12,7 @@
 | `mcp-config wiki=NAME [--safe]` | Prints an MCP client snippet |
 | `batch goal="..."` | Non-interactive agent run (`help batch`) |
 | `decide [--raw] [FILE] < request` | Ask a decision model typed questions (`help decide`) |
+| `decision-api [onport=12349]` | Serve Copilot decisions on localhost without folder mounts (`help decision-api`) |
 | `doctor` | Checks Docker, the image, the token, folders and ports |
 | `help [topic]`, `help-wiki` | This help (no token needed) |
 | `commands` | Short launcher usage |
@@ -30,6 +31,7 @@ Launcher options: `--no-mount` (macOS/Linux) or `-NoMount` (PowerShell) skips mo
 | `list` | Lists the models available to the configured `OAF_MODEL` |
 | `wiki COMMAND` | Runs a bundled wiki oJob |
 | `decide [--raw] [FILE]` | Answers a decision request from stdin or FILE; run with `docker run -i` (`help decide`) |
+| `decision-api [onport=12349]` | Container entrypoint for the decision API (`help decision-api`) |
 | `oafp libs=@ghcopilot/ghcopilot.js in=llmdecide` | The raw oafp decision input (`help decide`) |
 | `goal="..." useshell=true` | Runs a one-shot goal (any Mini-A parameter works) |
 | `onport=12345` | Starts the Mini-A web UI (publish it with `-p 127.0.0.1:12345:12345`) |
@@ -58,6 +60,7 @@ Container shell extras: `mini-a` (alias for `opack exec mini-a`), `oafp-decide` 
 | `GH_CONFIG_DIR` | Folder with a mounted `gh` login |
 | `MINI_A_MODEL` | Copilot model for the automatic setup (default `gpt-6-luna`) |
 | `MINI_A_LC_MODEL`, `MINI_A_VAL_MODEL`, `MINI_A_DEC_MODEL` | Copilot model names for the optional roles (decisions: for example `gpt-6-luna-decisions`) |
+| `DECISION_API_TOKEN` | Optional bearer secret for all decision API routes |
 | `OAFP_MODEL` | Model for `oafp` and `decide` only; takes precedence over `OAF_DECIDE_MODEL` |
 | `INIT_SCRIPT` | Script to run before Mini-A starts (for example to install extra tools) |
 | `OJOB` | Run an oJob instead of Mini-A |

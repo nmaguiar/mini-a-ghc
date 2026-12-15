@@ -220,6 +220,28 @@ docker run --rm -it "${mini_a_user[@]}" -e GH_TOKEN -e OAF_MODEL -p 127.0.0.1:12
 docker run --rm -it -e GH_TOKEN -e OAF_MODEL -p 127.0.0.1:12345:12345 -v "$miniAData/wikis:/data/wikis:ro" $miniAImage mode=wiki "wikiroot=$miniAWiki" onport=12345
 ```
 
+## Copilot decision API
+
+Start the local server in Bash, Zsh or PowerShell. Use a second terminal for the client.
+
+```text
+docker run --rm -e GH_TOKEN="$(gh auth token)" -p 127.0.0.1:12349:12349 mini-a-ghc:local decision-api
+```
+
+In Bash or Zsh
+
+```bash
+curl -sS http://127.0.0.1:12349/v1/systemone -H 'Content-Type: application/json' -d '{"model":"default","state":"Customer charged twice","questions":{"urgent":{"type":"noul","instructions":"Urgent?"}}}'
+```
+
+In PowerShell
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:12349/v1/decisions -Method Post -ContentType application/json -Body '{"model":"default","input":"Customer charged twice","questions":[{"name":"urgent","type":"predicate","instructions":"Urgent?"}]}'
+```
+
+Use `/v1/models` to list decision models. See [help decision-api](help/decision-api.md) for bearer authentication with `DECISION_API_TOKEN`, model selection and both request formats.
+
 ## More commands
 
 These commands work as written in Bash, Zsh and PowerShell. Replace `ingest` with `hydrate`, `dream`, `studio`, `mcp`, `ops` or `graph` to see options for that wiki job.

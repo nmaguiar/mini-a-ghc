@@ -16,7 +16,7 @@ $Image     = if ($env:MINI_A_IMAGE) { $env:MINI_A_IMAGE } else { 'nmaguiar/mini-
 $DataDir   = if ($env:MINI_A_DATA) { $env:MINI_A_DATA } else { Join-Path $HOME 'mini-a' }
 $WorkDir   = if ($env:MINI_A_DIR) { $env:MINI_A_DIR } else { (Get-Location).Path }
 
-$StudioPort = 8890; $WebPort = 12345; $WebAdvPort = 12346; $McpPort = 12347; $McpSafePort = 12348
+$StudioPort = 8890; $WebPort = 12345; $WebAdvPort = 12346; $McpPort = 12347; $McpSafePort = 12348; $DecisionPort = 12349
 
 function Show-Usage {
 @"
@@ -39,10 +39,11 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
+  decision-api [onport=$DecisionPort]              Copilot decision HTTP server (help decision-api)
   decide [--raw] [FILE]   (request on stdin)    ask a decision model typed questions (help decide)
 
 Other:
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, models, reference (no token needed)
+  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
   doctor | bash | <command> ... | key=value ...
 
 The current folder is mounted at /work (-NoMount to skip). wiki=NAME means
@@ -145,7 +146,7 @@ function Invoke-Doctor {
   }
   Say OK "work folder $WorkDir -> /work"
   if (Test-Path $DataDir) { Say OK "data folder $DataDir -> /data" } else { Say INFO "data folder $DataDir will be created on first use" }
-  foreach ($p in @(@($StudioPort, 'studio'), @($WebPort, 'web'), @($WebAdvPort, 'web-adv'), @($McpPort, 'mcp --http'), @($McpSafePort, 'mcp-safe --http'))) {
+  foreach ($p in @(@($StudioPort, 'studio'), @($WebPort, 'web'), @($WebAdvPort, 'web-adv'), @($McpPort, 'mcp --http'), @($McpSafePort, 'mcp-safe --http'), @($DecisionPort, 'decision-api'))) {
     if (Test-PortInUse $p[0]) { Say WARN "port $($p[0]) ($($p[1])) is in use; pass onport=<other>" }
     else { Say OK "port $($p[0]) ($($p[1])) is free" }
   }
@@ -270,6 +271,11 @@ switch ($cmd) {
     if (-not (Test-Arg shellbatch $l)) { $l += 'shellbatch=true' }   # nobody can answer approval prompts
     $tty = 'none'; $new = $l
   }
+  'decision-api' {
+    $mount = $false; $tty = 'none'
+    if (-not (Test-Arg onport $rest)) { $rest += "onport=$DecisionPort" }
+    $new = @('decision-api') + $rest
+  }
   'decide' {
     # the request comes on stdin (or a file under /work): no TTY, output stays clean
     if ($env:OAF_DECIDE_MODEL -and $env:OAF_DECIDE_MODEL -notlike '*ghcopilot*') { $needsModel = $false }
@@ -289,12 +295,17 @@ switch ($cmd) {
 # --- model and token ---------------------------------------------------------
 
 Find-Token
-if ((Test-UsesCopilot) -and -not $env:GH_TOKEN -and $needsModel) {
+if ($cmd -eq 'decision-api') {
+  if (-not $env:GH_TOKEN -and -not $env:OAF_DECIDE_MODEL) {
+    [Console]::Error.WriteLine("No GitHub token: run 'gh auth login' or set GH_TOKEN.")
+    exit 1
+  }
+} elseif ((Test-UsesCopilot) -and -not $env:GH_TOKEN -and $needsModel) {
   [Console]::Error.WriteLine("No GitHub token: run 'gh auth login' or set `$env:GH_TOKEN.")
   [Console]::Error.WriteLine('Using another provider? Set OAF_MODEL (see: mini-a-ghc help). Check your setup: mini-a-ghc doctor')
   exit 1
 }
-if ($env:GH_TOKEN) {
+if ($cmd -ne 'decision-api' -and $env:GH_TOKEN) {
   $model = if ($env:MINI_A_MODEL) { $env:MINI_A_MODEL } else { 'gpt-6-luna' }
   if (-not $env:OAF_MODEL) { $env:OAF_MODEL = Get-GhModelDef $model $env:GH_TOKEN }
   if ($env:MINI_A_LC_MODEL -and -not $env:OAF_LC_MODEL) { $env:OAF_LC_MODEL = Get-GhModelDef $env:MINI_A_LC_MODEL $env:GH_TOKEN }
@@ -308,8 +319,13 @@ $a = @('run', '--rm')
 if ($tty -eq 'auto' -and $interactive) { $a += '-ti' }
 elseif ($tty -eq 'stdin') { $a += '-i' }
 
-foreach ($v in 'OAF_MODEL', 'GH_TOKEN', 'OAF_LC_MODEL', 'OAF_VAL_MODEL', 'OAF_DECIDE_MODEL', 'OAF_MINI_A_LIBS', 'OAF_MINI_A_MODE', 'STUDIO_TOKEN',
-               'AWS_ACCESS_KEY_ID', 'AWS_SECRET_ACCESS_KEY', 'AWS_SESSION_TOKEN', 'AWS_REGION', 'AWS_DEFAULT_REGION', 'AWS_PROFILE') {
+$vars = if ($cmd -eq 'decision-api') {
+  'GH_TOKEN', 'OAF_DECIDE_MODEL', 'MINI_A_DEC_MODEL', 'DECISION_API_TOKEN'
+} else {
+  'OAF_MODEL', 'GH_TOKEN', 'OAF_LC_MODEL', 'OAF_VAL_MODEL', 'OAF_DECIDE_MODEL', 'OAF_MINI_A_LIBS', 'OAF_MINI_A_MODE', 'STUDIO_TOKEN',
+               'AWS_ACCESS_KEY_ID', 'AWS_SECRET_ACCESS_KEY', 'AWS_SESSION_TOKEN', 'AWS_REGION', 'AWS_DEFAULT_REGION', 'AWS_PROFILE'
+}
+foreach ($v in $vars) {
   if ([Environment]::GetEnvironmentVariable($v)) { $a += @('-e', $v) }
 }
 if ($mount) { $a += @('-v', "$(ConvertTo-DockerPath $WorkDir):/work", '-w', '/work') }

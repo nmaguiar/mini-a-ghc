@@ -10,6 +10,8 @@ mini-a-ghc decide < request.json
 
 ---
 
+For multiple HTTP clients, run `mini-a-ghc decision-api`. See `help decision-api` for the System One and OpenAI Decisions request formats.
+
 ## 📝 The request
 
 JSON or YAML, with `state`, `questions` and optional `options`:

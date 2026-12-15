@@ -34,6 +34,11 @@ RUN printf '%s\n' \
   > /etc/profile.d/openaf-mini-a.sh \
  && printf '%s\n' '. /etc/profile.d/openaf-mini-a.sh' >> /etc/bash.bashrc
 
+# Keep the oJob runtime flags and let Docker signal the JVM directly for this daemon.
+RUN sed 's|^"$JAVA_HOME"/bin/java |exec "$JAVA_HOME"/bin/java |' /openaf/ojob > /openaf/ojob-decision-api\
+ && grep -q '^exec .*bin/java ' /openaf/ojob-decision-api\
+ && chmod 755 /openaf/ojob-decision-api
+COPY decision-api.yaml /openaf/ojobs/decision-api.yaml
 COPY USAGE.md /openaf/USAGE.md
 COPY help/ /openaf/help/
 COPY entrypoint.sh /usr/local/bin/mini-a-ghc-entrypoint.sh

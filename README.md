@@ -96,6 +96,7 @@ The image ships short guides, rendered in the terminal. None of them needs a tok
 | `mini-a-ghc help mcp` | MCP servers and client configuration |
 | `mini-a-ghc help batch` | Agent batch mode, tools, presets and agent files |
 | `mini-a-ghc help decide` | Decision models: `decide`, `oafp in=llmdecide`, `OAF_DECIDE_MODEL` |
+| `mini-a-ghc help decision-api` | Local HTTP server for Ollama System One and OpenAI Decisions clients |
 | `mini-a-ghc help models` | Model setup: GitHub Copilot, AWS Bedrock, OpenAI (and compatible APIs), Anthropic, Microsoft Foundry, Gemini, Ollama |
 | `mini-a-ghc help reference` | Commands, folders and environment variables |
 
@@ -141,6 +142,7 @@ Wikis live in `~/mini-a/wikis` (set `MINI_A_DATA` to move it; Wiki Studio keeps 
 | Safe wiki MCP server, STDIO | `mini-a-ghc mcp-safe wiki=myproject` | |
 | Wiki MCP server, HTTP | `mini-a-ghc mcp wiki=myproject --http` (`mcp-safe`: port 12348) | <http://localhost:12347/mcp> |
 | Agent batch run | `mini-a-ghc batch goal="Summarize this repo" outfile=/work/summary.md` | |
+| Copilot decision API | `mini-a-ghc decision-api` | <http://localhost:12349/healthz> |
 | Decision (yes/no, choice, score) | `mini-a-ghc decide < request.json` | |
 | Shell in the container | `mini-a-ghc bash` | |
 
@@ -195,6 +197,7 @@ docker compose up mcp             # http://localhost:12347/mcp (mcp-safe: 12348)
 docker compose run --rm console
 docker compose run --rm wiki hydrate source=/work wikiroot=/data/wikis/myproject
 docker compose run --rm batch goal="Summarize /work" useutils=true shellbatch=true outfile=/work/summary.md
+docker compose up decision-api    # http://localhost:12349
 docker compose run --rm -T decide < request.json
 ```
 
@@ -285,6 +288,18 @@ docker run --rm -d -p 12346:12346 -v "$HOME/wikis":/data/wikis:ro \
 Wiki Studio only accepts `/data` or a subfolder as an allowed root, so mount wikis under `/data`.
 
 On Linux hosts, add `--user "$(id -u):$(id -g)"` to commands that write wikis (hydrate, ingest, absorb, dream) so the container can write to the mounted folder.
+
+## Copilot decision HTTP server
+
+Run `mini-a-ghc decision-api` or `docker compose up decision-api` to serve multiple decision clients on localhost. With plain Docker use
+
+```bash
+docker run --rm -e GH_TOKEN="$(gh auth token)" -p 127.0.0.1:12349:12349 nmaguiar/mini-a-ghc decision-api
+```
+
+Send JSON to `POST /v1/systemone` (Ollama) or `POST /v1/decisions` (OpenAI). Use `GET /v1/models` for decision model IDs and `GET /healthz` for liveness. The optional `DECISION_API_TOKEN` requires a separate bearer secret on all four routes. Only the server needs GitHub credentials. The launcher and Compose skip work and wiki mounts for this command.
+
+Use `default` or a specific Copilot decision model. A ghcopilot `OAF_DECIDE_MODEL` takes precedence over `MINI_A_DEC_MODEL`. See [requests, limits and client compatibility](help/decision-api.md) or run `mini-a-ghc help decision-api`.
 
 ## Decisions (`decide` and `oafp in=llmdecide`)
 

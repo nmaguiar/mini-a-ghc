@@ -15,7 +15,7 @@ $failed = 0; $passed = 0
 
 function Reset-Env {
   foreach ($v in 'GH_TOKEN', 'GITHUB_TOKEN', 'OAF_MODEL', 'MINI_A_MODEL', 'MINI_A_LC_MODEL', 'MINI_A_VAL_MODEL', 'MINI_A_DEC_MODEL',
-                 'OAF_LC_MODEL', 'OAF_VAL_MODEL', 'OAF_DECIDE_MODEL', 'MINI_A_IMAGE') { Remove-Item "env:$v" -ErrorAction SilentlyContinue }
+                 'OAF_LC_MODEL', 'OAF_VAL_MODEL', 'OAF_DECIDE_MODEL', 'MINI_A_IMAGE', 'DECISION_API_TOKEN') { Remove-Item "env:$v" -ErrorAction SilentlyContinue }
   $env:DOCKER_BIN = $Stub; $env:MINI_A_DATA = Join-Path $Tmp 'data'; $env:MINI_A_DIR = $Tmp
   $env:MINI_A_NO_BROWSER = '1'; $env:MINI_A_PORT_CHECK = '0'
   $env:PATH = (Join-Path $Tmp 'bin')   # no host gh
@@ -80,6 +80,14 @@ Invoke-Case 'decide uses -i without a TTY and needs a token unless OAF_DECIDE_MO
     (Has $r2 '-i') -and -not (Has $r2 '-ti') -and (Pair $r2 '-e' 'OAF_DECIDE_MODEL') -and
     ($r2.Log[-4..-1] -join ' ') -eq 'nmaguiar/mini-a-ghc decide --raw req.yaml' -and
     $r3.Code -eq 0 -and -not (Has $r3 'GH_TOKEN')
+}
+Invoke-Case 'decision-api uses localhost, no mounts and only decision settings' {
+  $env:GH_TOKEN = 'tok'; $env:DECISION_API_TOKEN = 'secret'; $env:MINI_A_DEC_MODEL = 'fixture'
+  $r = Run @('decision-api'); $custom = Run @('decision-api', 'onport=12399')
+  $r.Code -eq 0 -and (Pair $r '-p' '127.0.0.1:12349:12349') -and (Pair $r '-e' 'DECISION_API_TOKEN') -and
+    (Pair $r '-e' 'MINI_A_DEC_MODEL') -and (Pair $r '-e' 'GH_TOKEN') -and -not (Has $r 'OAF_MODEL') -and
+    -not (Has $r '-v') -and -not (Has $r 'secret') -and ($r.Log[-2..-1] -join ' ') -eq 'decision-api onport=12349' -and
+    (Pair $custom '-p' '127.0.0.1:12399:12399') -and -not (Has $custom 'onport=12349')
 }
 Invoke-Case 'mcp-config prints a snippet' {
   $r = Run @('mcp-config', 'wiki=proj', '--safe'); $r.Out -like '*"mini-a-wiki-safe-proj"*' -and $r.Out -like '*"mcp-safe", "wikiroot=/data/wikis/proj"*'

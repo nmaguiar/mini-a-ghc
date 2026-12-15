@@ -6,6 +6,7 @@
 #   docker compose up web-adv     # Advanced web UI   -> URL with token in the log
 #   docker compose up mcp         # wiki MCP (HTTP)   -> http://localhost:12347/mcp
 #   docker compose up mcp-safe    # safe MCP (HTTP)   -> http://localhost:12348/mcp
+#   docker compose up decision-api # decision HTTP API -> http://localhost:12349
 #   docker compose run --rm console
 #   docker compose run --rm batch goal="Summarize /work" useutils=true shellbatch=true outfile=/work/summary.md
 #   docker compose run --rm wiki hydrate source=/work wikiroot=/data/wikis/myproject
@@ -93,6 +94,17 @@ services:
     profiles: [wiki]
     entrypoint: ["/usr/local/bin/mini-a-ghc-entrypoint.sh", "wiki"]
     # arguments after "wiki" are a wiki command: hydrate, ingest, query, graph, ...
+
+  decision-api:
+    image: ${MINI_A_IMAGE:-nmaguiar/mini-a-ghc}
+    profiles: [decision-api]
+    command: ["decision-api"]
+    environment:
+      GH_TOKEN: ${GH_TOKEN:-${GITHUB_TOKEN:-}}
+      MINI_A_DEC_MODEL: ${MINI_A_DEC_MODEL:-}
+      OAF_DECIDE_MODEL: ${OAF_DECIDE_MODEL:-}
+      DECISION_API_TOKEN: ${DECISION_API_TOKEN:-}
+    ports: ["127.0.0.1:12349:12349"]
 
   decide:
     <<: *base

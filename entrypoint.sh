@@ -33,16 +33,32 @@ if [ "${1:-}" = "help" ] || [ "${1:-}" = "help-wiki" ]; then
     batch|agent)                        file="$HELP_DIR/batch.md.gz" ;;
     models|model|providers|copilot)     file="$HELP_DIR/models.md.gz" ;;
     reference|commands|env|variables)   file="$HELP_DIR/reference.md.gz" ;;
+    decision-api)                       file="$HELP_DIR/decision-api.md.gz" ;;
     decide|decisions|llmdecide)         file="$HELP_DIR/decide.md.gz" ;;
     *)
       echo "Unknown help topic: $topic" >&2
-      echo "Topics: wiki (or help-wiki), web, mcp, batch, decide, models, reference" >&2
+      echo "Topics: wiki (or help-wiki), web, mcp, batch, decide, decision-api, models, reference" >&2
       exit 1 ;;
   esac
   if [ -t 0 ] && [ -t 1 ]; then
     exec "$OAFP_BIN" "$file" in=md mdtemplate=true -p
   fi
   exec "$OAFP_BIN" "$file" in=md mdtemplate=true
+fi
+
+# The API uses its own decision provider. Skip chat setup, login writes and Mini-A hooks.
+if [ "${1:-}" = decision-api ]; then
+  shift
+  port_arg="${1-onport=12349}"
+  if [ "$#" -gt 1 ] || [[ ! "$port_arg" =~ ^onport=[1-9][0-9]{0,4}$ ]] || [ "${port_arg#onport=}" -gt 65535 ]; then
+    echo "Usage: decision-api [onport=12349]" >&2
+    exit 2
+  fi
+  if [ -z "${GH_TOKEN:-${GITHUB_TOKEN:-}}" ]; then
+    GH_TOKEN="$("$GH_BIN" auth token 2>/dev/null || true)"
+    export GH_TOKEN
+  fi
+  exec "${OJOB_BIN:-/openaf/ojob-decision-api}" /openaf/ojobs/decision-api.yaml "$@"
 fi
 
 cleanup() {

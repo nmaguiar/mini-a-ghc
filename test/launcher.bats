@@ -233,3 +233,32 @@ has_pair() { grep -A1 -xF -- "$1" "$STUB_LOG_DIR/docker.log" | grep -qxF -- "$2"
   [[ "$output" == *"web-adv"* ]]
   [[ "$output" == *"mcp-config"* ]]
 }
+
+@test "decision-api uses only decision settings and a localhost port with no mounts" {
+  export GH_TOKEN=tok MINI_A_DEC_MODEL=fixture DECISION_API_TOKEN=secret OAF_MODEL='(type: ollama)'
+  run "$LAUNCHER" decision-api
+  [ "$status" -eq 0 ]
+  has_pair -p 127.0.0.1:12349:12349
+  has_pair -e GH_TOKEN
+  has_pair -e MINI_A_DEC_MODEL
+  has_pair -e DECISION_API_TOKEN
+  ! has secret
+  ! has OAF_MODEL
+  ! has -v
+  ! has -ti
+  [ "$(tail -2 "$STUB_LOG_DIR/docker.log")" = $'decision-api\nonport=12349' ]
+  run "$LAUNCHER" decide
+  ! has DECISION_API_TOKEN
+}
+
+@test "decision-api accepts a custom port and a self-contained OAF_DECIDE_MODEL" {
+  export OAF_MODEL='(type: ollama)'
+  run "$LAUNCHER" decision-api
+  [ "$status" -eq 1 ]
+  export OAF_DECIDE_MODEL="(type: ghcopilot, options: (token: 'example'))"
+  run "$LAUNCHER" decision-api onport=12399
+  [ "$status" -eq 0 ]
+  has_pair -p 127.0.0.1:12399:12399
+  ! has onport=12349
+  has_pair -e OAF_DECIDE_MODEL
+}

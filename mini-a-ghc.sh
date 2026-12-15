@@ -31,6 +31,7 @@ WEB_PORT=12345
 WEBADV_PORT=12346
 MCP_PORT=12347
 MCP_SAFE_PORT=12348
+DECISION_PORT=12349
 
 usage() {
   cat <<EOF
@@ -53,11 +54,12 @@ MCP servers (STDIO for desktop clients; add --http [PORT] for HTTP):
 
 Agent:
   batch goal="..." [outfile=/work/out.md] ...   non-interactive run (no TTY), answer in outfile
+  decision-api [onport=$DECISION_PORT]              Copilot decision HTTP server (help decision-api)
   decide [--raw] [FILE] < request.json|yaml     ask a decision model typed questions (help decide)
 
 Other:
   doctor                            check Docker, image, token, folders and ports
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, models, reference (no token needed)
+  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
   bash | <command> ...              run a command in the container
   key=value ...                     plain Mini-A arguments (as before)
 
@@ -173,7 +175,7 @@ doctor() {
   if [ -d "$DATA_DIR" ]; then say OK "data folder $DATA_DIR -> /data"
   else say INFO "data folder $DATA_DIR will be created on first use"; fi
 
-  for p in "$STUDIO_PORT:studio" "$WEB_PORT:web" "$WEBADV_PORT:web-adv" "$MCP_PORT:mcp --http" "$MCP_SAFE_PORT:mcp-safe --http"; do
+  for p in "$STUDIO_PORT:studio" "$WEB_PORT:web" "$WEBADV_PORT:web-adv" "$MCP_PORT:mcp --http" "$MCP_SAFE_PORT:mcp-safe --http" "$DECISION_PORT:decision-api"; do
     if port_in_use "${p%%:*}"; then say WARN "port ${p%%:*} (${p#*:}) is in use; pass onport=<other>"
     else say OK "port ${p%%:*} (${p#*:}) is free"; fi
   done
@@ -358,6 +360,11 @@ case "$cmd" in
     has_arg shellbatch "$@" || set -- "$@" shellbatch=true
     tty=none
     new=("$@") ;;
+  decision-api)
+    shift
+    mount=0; tty=none
+    has_arg onport "$@" || set -- "$@" "onport=$DECISION_PORT"
+    new=(decision-api "$@") ;;
   decide)
     # the request comes on stdin (or a file under /work): no TTY, output stays clean
     shift
@@ -386,7 +393,12 @@ esac
 # --- model and token ---------------------------------------------------------
 
 find_token
-if uses_copilot && [ -z "${GH_TOKEN:-}" ]; then
+if [ "$cmd" = decision-api ]; then
+  if [ -z "${GH_TOKEN:-}" ] && [ -z "${OAF_DECIDE_MODEL:-}" ]; then
+    echo "No GitHub token: run 'gh auth login' or set GH_TOKEN." >&2
+    exit 1
+  fi
+elif uses_copilot && [ -z "${GH_TOKEN:-}" ]; then
   if [ "$needs_model" -eq 1 ]; then
     echo "No GitHub token: run 'gh auth login' on the host or set GH_TOKEN." >&2
     echo "Using another provider? Set OAF_MODEL (see: mini-a-ghc help). Check your setup: mini-a-ghc doctor" >&2
@@ -394,7 +406,7 @@ if uses_copilot && [ -z "${GH_TOKEN:-}" ]; then
   fi
 fi
 
-if [ -n "${GH_TOKEN:-}" ]; then
+if [ "$cmd" != decision-api ] && [ -n "${GH_TOKEN:-}" ]; then
   export GH_TOKEN
   if [ -z "${OAF_MODEL:-}" ]; then
     OAF_MODEL="$(ghc_model_def "${MINI_A_MODEL:-gpt-6-luna}" "$GH_TOKEN")"
@@ -412,8 +424,13 @@ case "$tty" in
   stdin) args+=(-i) ;;
 esac
 
-for var in OAF_MODEL GH_TOKEN OAF_LC_MODEL OAF_VAL_MODEL OAF_DECIDE_MODEL OAF_MINI_A_LIBS OAF_MINI_A_MODE STUDIO_TOKEN \
-           AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN AWS_REGION AWS_DEFAULT_REGION AWS_PROFILE; do
+if [ "$cmd" = decision-api ]; then
+  vars=(GH_TOKEN OAF_DECIDE_MODEL MINI_A_DEC_MODEL DECISION_API_TOKEN)
+else
+  vars=(OAF_MODEL GH_TOKEN OAF_LC_MODEL OAF_VAL_MODEL OAF_DECIDE_MODEL OAF_MINI_A_LIBS OAF_MINI_A_MODE STUDIO_TOKEN
+        AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN AWS_REGION AWS_DEFAULT_REGION AWS_PROFILE)
+fi
+for var in "${vars[@]}"; do
   if [ -n "${!var:-}" ]; then
     export "${var?}"
     args+=(-e "$var")

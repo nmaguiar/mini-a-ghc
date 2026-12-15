@@ -437,6 +437,7 @@ reference reference
 commands reference
 decide decide
 llmdecide decide
+decision-api decision-api
 MAP
   [ ! -f "$STUB_LOG_DIR/opack.log" ]
 }
@@ -476,4 +477,27 @@ MAP
   [ "$status" -eq 0 ]
   grep -qF "decide --raw model=(type: ghcopilot, model: gpt-6-luna-decisions, options: (model: gpt-6-luna-decisions, decisionModel: gpt-6-luna-decisions, timeout: 900000, token: 'env-token'))" "$STUB_LOG_DIR/decide.log"
   [ ! -f "$STUB_LOG_DIR/opack.log" ]
+}
+
+@test "decision-api runs only the server job with the supplied port and skips chat setup" {
+  export GH_TOKEN=env-token OJOB_BIN="$STUBS/ojob" INIT_SCRIPT=/missing
+  run "$ENTRYPOINT" decision-api onport=12440
+  [ "$status" -eq 0 ]
+  [ "$(cat "$STUB_LOG_DIR/ojob.log")" = $'/openaf/ojobs/decision-api.yaml\nonport=12440' ]
+  [ ! -e "$STUB_LOG_DIR/opack.log" ]
+  [ ! -e "$STUB_LOG_DIR/gh.log" ]
+  [ ! -e "$STUB_LOG_DIR/oafp.log" ]
+}
+
+@test "decision-api uses a mounted login and rejects invalid ports and extra job arguments" {
+  export STUB_GH_TOKEN=mounted OJOB_BIN="$STUBS/ojob"
+  for arg in onport=0 onport=65536 onport=abc foo=bar; do
+    run "$ENTRYPOINT" decision-api "$arg"
+    [ "$status" -eq 2 ]
+  done
+  [ ! -e "$STUB_LOG_DIR/ojob.log" ]
+  run "$ENTRYPOINT" decision-api
+  [ "$status" -eq 0 ]
+  grep -q 'gh auth token' "$STUB_LOG_DIR/gh.log"
+  [ "$(cat "$STUB_LOG_DIR/ojob.log")" = /openaf/ojobs/decision-api.yaml ]
 }

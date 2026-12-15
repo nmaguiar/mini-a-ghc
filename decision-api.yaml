@@ -1,0 +1,298 @@
+# Opt-in Copilot decision server. Keep one client for the lifetime of the job.
+include:
+- oJobHTTPd.yaml
+
+ojob:
+  daemon: true
+  catch: |
+    printErr("decision-api failed to start. Check the HTTP port and required oPacks.")
+    exit(1)
+  opacks:
+  - oJob-common
+  - ghcopilot
+
+todo:
+- Initialize decisions
+- (httpdStart): "${onport:-12349}"
+- (httpdService): "${onport:-12349}"
+  ((uri)): /
+  ((audit)): false
+  ((execURI)): |
+    return global.decisionAPI(request)
+- (httpdStop): "${onport:-12349}"
+
+jobs:
+- name: Initialize decisions
+  exec: | #js
+    loadLib("ghcopilot.js")
+    // The NanoHTTPD status table lacks 502 and 504. Use OpenAF's Java HTTP backend.
+    __flags.HTTPD_DEFAULT_IMPL = "java"
+    var d = ow.ai.__decision
+    var token = getEnv("DECISION_API_TOKEN")
+    var lock = new java.util.concurrent.locks.ReentrantLock(true)
+    var stopping = new java.util.concurrent.atomic.AtomicBoolean(false)
+
+    function createClient() {
+      var def = getEnv("OAF_DECIDE_MODEL")
+      var cfg = def ? af.fromJSSLON(def) : { type: "ghcopilot", options: { decisionModel: getEnv("MINI_A_DEC_MODEL") || "default" } }
+      if (!d.map(cfg) || cfg.type !== "ghcopilot") throw new Error()
+      if (isUnDef(cfg.options)) cfg.options = {}
+      var opts = cfg.options
+      if (!d.map(opts)) throw new Error()
+      if (!opts.token && !opts.githubToken) opts.token = getEnv("GH_TOKEN") || getEnv("GITHUB_TOKEN")
+      if (!opts.token && !opts.githubToken && !opts.useLoggedInUser) throw new Error()
+      // Avoid treating an explicit per-request ID as the oPack's chat model.
+      opts.model = opts.decisionModel || cfg.model || opts.model || "default"
+      if (opts.model === "default") opts.decisionModel = "default"
+      return $llm(cfg)
+    }
+
+    try {
+      var llm = createClient()
+      var provider = llm.getGPT().model
+      if (!isFunction(provider.getDecisionModels) || !isFunction(provider.rawDecide)) throw new Error()
+    } catch (e) {
+      printErr("decision-api requires the ghcopilot decision provider and a GitHub token. Check OAF_DECIDE_MODEL and GH_TOKEN.")
+      exit(1)
+    }
+
+    function serialized(fn) {
+      lock.lock()
+      try {
+        if (stopping.get()) throw { code: "LLM_DECISION_UNSUPPORTED" }
+        return fn()
+      } finally { lock.unlock() }
+    }
+
+    addOnOpenAFShutdown(function() {
+      stopping.set(true)
+      lock.lock()
+      try { provider.close() } finally { lock.unlock() }
+    })
+
+    // Check duplicate keys before JSON.parse loses them (including System One names).
+    var jackson = Packages.com.fasterxml.jackson
+    var mapper = new jackson.databind.ObjectMapper()
+    mapper.configure(jackson.core.JsonParser.Feature.STRICT_DUPLICATE_DETECTION, true)
+    mapper.configure(jackson.databind.DeserializationFeature.FAIL_ON_TRAILING_TOKENS, true)
+
+    function parseBody(raw) {
+      try {
+        mapper.readTree(raw)
+        return JSON.parse(raw)
+      } catch (e) { d.invalid() }
+    }
+
+    function checkCount(count) {
+      if (count < 1 || count > 32) d.invalid()
+    }
+
+    function systemRequest(body) {
+      d.only(body, ["model", "state", "questions", "keep_alive"])
+      if (d.has(body, "keep_alive") && !d.text(body.keep_alive) && !Number.isFinite(body.keep_alive)) d.invalid()
+      if (!d.map(body.questions)) d.invalid()
+      var names = Object.keys(body.questions)
+      checkCount(names.length)
+      names.forEach(name => {
+        var q = body.questions[name]
+        if (!d.map(q) || ["noul", "choice", "score"].indexOf(q.type) < 0) d.invalid()
+        if (q.type === "noul") q.type = "boolean"
+      })
+      // OpenAF validates state, instructions and all criteria before decisions.ask.
+      return { state: body.state, questions: body.questions }
+    }
+
+    function inputText(input) {
+      if (d.text(input)) return input
+      if (!Array.isArray(input) || !input.length) d.invalid()
+      function part(p) {
+        if (d.map(p) && ["input_text", "text"].indexOf(p.type) < 0) throw { code: "unsupported_media" }
+        d.only(p, ["type", "text"])
+        if (!d.text(p.text)) d.invalid()
+        return p.text
+      }
+      return input.map(item => {
+        if (!d.map(item) || !d.has(item, "content")) return part(item)
+        d.only(item, ["type", "role", "content"])
+        if (d.has(item, "type") && item.type !== "message") d.invalid()
+        if (["user", "assistant", "system", "developer"].indexOf(item.role) < 0) d.invalid()
+        if (d.text(item.content)) return item.content
+        if (!Array.isArray(item.content) || !item.content.length) d.invalid()
+        return item.content.map(part).join("\n")
+      }).join("\n")
+    }
+
+    function openAIRequest(body) {
+      d.only(body, ["model", "input", "questions", "safety_identifier"])
+      if (d.has(body, "safety_identifier") && (typeof body.safety_identifier !== "string" || body.safety_identifier.length > 128)) d.invalid()
+      if (!Array.isArray(body.questions)) d.invalid()
+      checkCount(body.questions.length)
+      var questions = {}, order = []
+      body.questions.forEach(q => {
+        if (!d.map(q) || !d.text(q.name) || d.has(questions, q.name)) d.invalid()
+        var keys = ["name", "type", "instructions"]
+        var internal = { type: q.type, instructions: q.instructions }
+        var meta = { name: q.name, type: q.type }
+        if (q.type === "predicate") {
+          internal.type = "boolean"
+        } else if (q.type === "choice") {
+          keys.push("choices")
+          if (!Array.isArray(q.choices)) d.invalid()
+          internal.criteria = {}
+          var seen = new Set()
+          // Use one namespace for the entire question to avoid collisions.
+          var encode = q.choices.some(c => !d.map(c) || typeof c.value !== "string" || !/^[A-Za-z0-9._:\/@-]{1,64}$/.test(c.value))
+          meta.choices = q.choices.map((c, i) => {
+            d.only(c, ["value", "description"])
+            if (!(d.text(c.value) || typeof c.value === "boolean" || Number.isFinite(c.value)) || seen.has(c.value)) d.invalid()
+            seen.add(c.value)
+            var key = encode ? "option_" + i : c.value
+            d.put(internal.criteria, key, c.description)
+            return { key: key, value: c.value }
+          })
+        } else if (q.type === "score") {
+          keys.push("levels")
+          if (!Array.isArray(q.levels)) d.invalid()
+          var labels = new Set()
+          meta.levels = q.levels
+          internal.criteria = q.levels.map(l => {
+            d.only(l, ["label", "description"])
+            if (!d.text(l.label) || labels.has(l.label)) d.invalid()
+            labels.add(l.label)
+            return l.description
+          })
+        } else d.invalid()
+        d.only(q, keys)
+        d.put(questions, q.name, internal)
+        order.push(meta)
+      })
+      return { state: inputText(body.input), questions: questions, order: order }
+    }
+
+    function systemAnswers(req, answers) {
+      var out = {}
+      Object.keys(req.questions).forEach(name => {
+        var a = answers[name], r = { type: a.type, confidence: a.providerConfidence }
+        if (a.type === "boolean") r = { type: "noul", noul: a.probabilityTrue }
+        if (a.type === "choice") {
+          r.choice = a.value
+          r.probabilities = a.probabilities
+        }
+        if (a.type === "score") {
+          r.score = a.expectedScore
+          r.legend = {}
+          r.probabilities = {}
+          a.probabilities.forEach((p, i) => {
+            r.legend[i] = req.questions[name].criteria[i]
+            r.probabilities[i] = p
+          })
+        }
+        d.put(out, name, r)
+      })
+      return out
+    }
+
+    function openAIAnswers(req, answers) {
+      return req.order.map(q => {
+        var a = answers[q.name], r = { name: q.name, type: q.type }
+        if (q.type === "predicate") r.probability = a.probabilityTrue
+        else {
+          r.confidence = a.providerConfidence
+          if (q.type === "choice") {
+            r.probabilities = q.choices.map(c => {
+              if (c.key === a.value) r.choice = c.value
+              return { value: c.value, probability: a.probabilities[c.key] }
+            })
+          } else {
+            r.score = a.expectedScore
+            r.probabilities = q.levels.map((l, i) => ({ value: i, label: l.label, probability: a.probabilities[i] }))
+          }
+        }
+        return r
+      })
+    }
+
+    function usage(tokens, system) {
+      if (!tokens) return
+      var u = { input_tokens: tokens.prompt, output_tokens: tokens.completion }
+      if (!system) {
+        u.total_tokens = tokens.total
+        if (isDef(tokens.cacheRead) || isDef(tokens.cacheCreation))
+          u.input_tokens_details = { cached_tokens: tokens.cacheRead, cache_write_tokens: tokens.cacheCreation }
+        if (isDef(tokens.reasoning)) u.output_tokens_details = { reasoning_tokens: tokens.reasoning }
+      }
+      return u
+    }
+
+    function decide(body, system) {
+      var req = system ? systemRequest(body) : openAIRequest(body)
+      var model = d.has(body, "model") ? body.model : "default"
+      if (typeof model !== "string" || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(model)) d.invalid()
+      var opts = { strategy: "native", requireProbabilities: true }
+      if (model !== "default") opts.model = model
+      var result = serialized(() => llm.decideWithStats(req.state, req.questions, opts))
+      var answers = result.response.answers
+      return {
+        // The Ollama client validates an exact match, including the default alias.
+        model: system ? model : result.response.model,
+        answers: system ? systemAnswers(req, answers) : openAIAnswers(req, answers),
+        usage: usage(result.stats.tokens, system)
+      }
+    }
+
+    function models() {
+      var list = serialized(() => provider.getDecisionModels())
+      return { object: "list", data: list.filter(m => d.map(m) && d.text(m.id)).map(m =>
+        ({ id: m.id, object: "model", created: 0, owned_by: "github-copilot" })) }
+    }
+
+    global.decisionAPI = function(request) {
+      var path = String(request.uri), system = path === "/v1/systemone"
+      var headers = { "Cache-Control": "no-store" }
+      function reply(status, obj) {
+        return ow.server.httpd.reply(JSON.stringify(obj), status, "application/json", headers)
+      }
+      function error(status, code, message) {
+        var type = status === 401 ? "authentication_error" : status === 429 ? "rate_limit_error" :
+          status >= 500 ? "server_error" : "invalid_request_error"
+        return reply(status, { error: system ? message : { message: message, type: type, param: null, code: code } })
+      }
+      try {
+        var h = request.header || {}
+        if (token) {
+          var auth = /^Bearer +([^\s]+)$/i.exec(String(h.authorization || ""))
+          if (!auth || !java.security.MessageDigest.isEqual(af.fromString2Bytes(auth[1]), af.fromString2Bytes(token))) {
+            headers["WWW-Authenticate"] = "Bearer"
+            return error(401, "invalid_api_key", "A valid bearer token is required.")
+          }
+        }
+        if (!system && ["/v1/decisions", "/v1/models", "/healthz"].indexOf(path) < 0)
+          return error(404, "not_found", "Unknown endpoint.")
+        var method = system || path === "/v1/decisions" ? "POST" : "GET"
+        if (request.method != method) {
+          headers.Allow = method
+          return error(405, "method_not_allowed", "Use " + method + ".")
+        }
+        if (path === "/healthz") return reply(200, { status: "ok" })
+        if (path === "/v1/models") return reply(200, models())
+        var raw = String(request.data || request.bdata || "")
+        if (Number(h["content-length"]) > 65536 || af.fromString2Bytes(raw, "UTF-8").length > 65536)
+          return error(413, "request_too_large", "Request exceeds 64 KiB.")
+        if (!/^application\/json(?:\s*;|$)/i.test(h["content-type"] || ""))
+          return error(415, "unsupported_media_type", "Send application/json.")
+        var body = parseBody(raw)
+        if (d.map(body) && (d.has(body, "images") || d.has(body, "assets"))) throw { code: "unsupported_media" }
+        return reply(200, decide(body, system))
+      } catch (e) {
+        // Never expose provider messages, request data, metadata or credentials.
+        if (e.code === "unsupported_media") return error(400, "unsupported_media", "Only text and JSON evidence are supported. Remove media inputs.")
+        if (e.decisionErrorKind === "tooLarge") return error(413, "request_too_large", "Request exceeds model limits.")
+        if (e.code === "LLM_DECISION_INVALID_REQUEST")
+          return error(400, "invalid_request", "Invalid decision request. Check text or JSON state, text-only input and 1-32 typed questions.")
+        if (e.code === "LLM_DECISION_UNSUPPORTED") return error(503, "unavailable", "Copilot decisions are unavailable.")
+        if (e.status === 429) return error(429, "rate_limit_exceeded", "Copilot rate limit exceeded.")
+        if (e.status === 504 || e.decisionErrorKind === "timeout" || /^Copilot decision request timed out/.test(e.providerMessage))
+          return error(504, "timeout", "Copilot timed out.")
+        return error(502, "provider_error", "Copilot decision failed.")
+      }
+    }
