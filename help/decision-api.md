@@ -80,12 +80,37 @@ echo "Checkout is down" |
     --level Low --level Medium --level High
 ```
 
-Use `-p` or `--prompt` for instructions. The script sends all of stdin as plain text in `state`, preserving line breaks. Both inputs must contain non-whitespace text. Each invocation sends one question to `POST /v1/systemone`.
+Use `-p` or `--prompt` for instructions. The script sends all of stdin as plain text in `state`, preserving line breaks. Both inputs must contain non-whitespace text. In text mode the client sends one question to `POST /v1/systemone`.
 
 * `--decision boolean` prints `true` when the System One `noul` probability is at least 0.5 and `false` otherwise.
 * `--decision choice` requires at least two distinct `--choice` values. Each value serves as both label and description. Quote labels containing spaces. The script prints the selected label.
-* `--decision score` requires at least two `--level` descriptions, ordered from lowest to highest. The first level has index 0. The script prints the expected index, which can be fractional. On the three-level scale above, a score of `1.1` falls between Medium and High.
+* `--decision score` requires at least two `--level` descriptions, ordered from lowest to highest. By default it prints a JSON object keyed by distinct level descriptions, for example `{"Low":0.1,"Medium":0.7,"High":0.2}`.
+* `--best` prints the most probable level (`Medium` here). Ties go to the first level listed.
+* `--value` preserves the previous numeric output. The weighted average of the zero-based indices in this example is `0 × 0.1 + 1 × 0.7 + 2 × 0.2 = 1.1`.
 * `--raw` prints the full validated JSON response. For scores this includes the level legend, confidence and probabilities. Use `-h` or `--help` for usage.
+
+Use `--sample` to print an editable System One request offline. The default `all` combines three questions about one ticket. Choose `boolean`, `choice` or `score` for a single question.
+
+```bash
+./decision.sh --sample > request.json
+./decision.sh --json < request.json
+./decision.sh --sample choice | ./decision.sh --json --raw
+./decision.sh --json '{"state":"Checkout is down","questions":{"urgent":{"type":"noul","instructions":"Is this urgent?"}}}'
+```
+
+To reuse questions across different inputs, save a sample and pipe text to `--json-file`. The file needs a `questions` object and may include `model` and `keep_alive`. Stdin replaces any sample `state` without changing the file. Line breaks are preserved.
+
+```bash
+./decision.sh --sample score > questions.json
+echo "Checkout is down" | ./decision.sh --json-file questions.json --best
+./decision.sh --json-file questions.json < ticket.txt
+```
+
+`--json` accepts one request inline or from stdin. One question prints its answer directly and multiple questions print a JSON object keyed by question name. Add `--raw` for the full validated response.
+
+Choose at most one of `--best`, `--value` and `--raw`. In mixed requests, `--best` and `--value` apply only to score answers.
+
+The request uses `POST /v1/systemone` fields. Supply `state` (text, object or array) and `questions` (1–32 named questions). System One uses `noul` for boolean questions. The optional fields are `model` and `keep_alive`. An explicit `--model` overrides the request model, which takes precedence over `DECISION_API_MODEL` and the client default. Use `--json -` to explicitly read stdin. Omit `--prompt`, `--decision`, `--choice` and `--level` in JSON and sample modes.
 
 | Environment variable | Default | Command-line override |
 |---|---|---|

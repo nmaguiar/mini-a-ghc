@@ -327,7 +327,26 @@ echo "Checkout is down" |
     --level Low --level Medium --level High
 ```
 
-The first two examples might return `false` and `information-query`. The third prints a numeric score from 0 (Low) to 2 (High), including fractional values. Add `--raw` for the full JSON response.
+The first two examples might return `false` and `information-query`. The third prints a probability for each level, for example `{"Low":0.1,"Medium":0.7,"High":0.2}`. Use `--best` for `Medium` or `--value` for the weighted index `1.1`. Add `--raw` for the full JSON response.
+
+Use `--sample` to print an editable System One request offline. The default `all` combines three questions about one ticket. Choose `boolean`, `choice` or `score` for a single question.
+
+```bash
+./decision.sh --sample > request.json
+./decision.sh --json < request.json
+./decision.sh --sample choice | ./decision.sh --json --raw
+./decision.sh --json '{"state":"Checkout is down","questions":{"urgent":{"type":"noul","instructions":"Is this urgent?"}}}'
+```
+
+To reuse questions across different inputs, save a sample and pipe text to `--json-file`. The file needs a `questions` object and may include `model` and `keep_alive`. Stdin replaces any sample `state` without changing the file. Line breaks are preserved.
+
+```bash
+./decision.sh --sample score > questions.json
+echo "Checkout is down" | ./decision.sh --json-file questions.json --best
+./decision.sh --json-file questions.json < ticket.txt
+```
+
+`--json` accepts one request inline or from stdin. One question prints its answer directly and multiple questions print a JSON object keyed by question name. Add `--raw` for the full validated response.
 
 The client uses `DECISION_API_URL` (default `http://127.0.0.1:12349`) and `DECISION_API_MODEL` (default `microsoft-decision-1-1`). Override them with `--url` and `--model`. If the server requires authentication, export the matching `DECISION_API_TOKEN` on the client. See [client options and exit codes](help/decision-api.md#standalone-bash-client).
 

@@ -54,7 +54,9 @@ def verify_shell(client, env):
     assert run('boolean') == 'true\n'
     assert run('choice', '--choice', 'billing', '--choice', 'technical') == 'billing\n'
     scale = ('score', '--level', 'Low', '--level', 'Medium', '--level', 'High')
-    assert run(*scale) == '1.1\n'
+    assert json.loads(run(*scale)) == {'Low': 0.1, 'Medium': 0.7, 'High': 0.2}
+    assert run(*scale, '--best') == 'Medium\n'
+    assert run(*scale, '--value') == '1.1\n'
     score = json.loads(run(*scale, '--raw'))['answers']['decision']
     assert score['legend'] == {'0': 'Low', '1': 'Medium', '2': 'High'}
     assert score['probabilities'] == {'0': 0.1, '1': 0.7, '2': 0.2}
