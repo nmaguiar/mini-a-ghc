@@ -227,11 +227,20 @@ has_pair() { grep -A1 -xF -- "$1" "$STUB_LOG_DIR/docker.log" | grep -qxF -- "$2"
   ! has OAF_MODEL
 }
 
+@test "cheatsheet needs no token or mounts" {
+  run "$LAUNCHER" cheatsheet
+  [ "$status" -eq 0 ]
+  [ "$(tail -2 "$STUB_LOG_DIR/docker.log" | tr '\n' ' ')" = "nmaguiar/mini-a-ghc cheatsheet " ]
+  ! has -v
+  ! has -e
+}
+
 @test "commands lists the launcher commands" {
   run "$LAUNCHER" commands
   [ "$status" -eq 0 ]
   [[ "$output" == *"web-adv"* ]]
   [[ "$output" == *"mcp-config"* ]]
+  [[ "$output" == *"cheatsheet"* ]]
 }
 
 @test "decision-api uses only decision settings and a localhost port with no mounts" {

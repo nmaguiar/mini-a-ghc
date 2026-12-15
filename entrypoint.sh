@@ -22,11 +22,13 @@ HELP_DIR="${HELP_DIR:-/openaf/help}"
 token_file="$TOKEN_FILE"
 
 # help needs no model or token, so it runs before any authentication
-if [ "${1:-}" = "help" ] || [ "${1:-}" = "help-wiki" ]; then
+if [[ "${1:-}" == help || "${1:-}" == help-wiki || "${1:-}" == cheatsheet ]]; then
   topic="${2:-}"
   [ "$1" = "help-wiki" ] && topic=wiki
+  [ "$1" = "cheatsheet" ] && topic=cheatsheet
   case "$topic" in
     "")                                 file="$HELP_FILE" ;;
+    cheatsheet)                         file="$HELP_DIR/cheatsheet.md.gz" ;;
     wiki|wikis|studio)                  file="$HELP_DIR/wiki.md.gz" ;;
     web|console|web-adv)                file="$HELP_DIR/web.md.gz" ;;
     mcp|mcp-safe|mcp-ops)               file="$HELP_DIR/mcp.md.gz" ;;
@@ -37,7 +39,7 @@ if [ "${1:-}" = "help" ] || [ "${1:-}" = "help-wiki" ]; then
     decide|decisions|llmdecide)         file="$HELP_DIR/decide.md.gz" ;;
     *)
       echo "Unknown help topic: $topic" >&2
-      echo "Topics: wiki (or help-wiki), web, mcp, batch, decide, decision-api, models, reference" >&2
+      echo "Topics: cheatsheet, wiki (or help-wiki), web, mcp, batch, decide, decision-api, models, reference" >&2
       exit 1 ;;
   esac
   if [ -t 0 ] && [ -t 1 ]; then

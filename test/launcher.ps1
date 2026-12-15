@@ -93,6 +93,10 @@ Invoke-Case 'mcp-config prints a snippet' {
   $r = Run @('mcp-config', 'wiki=proj', '--safe'); $r.Out -like '*"mini-a-wiki-safe-proj"*' -and $r.Out -like '*"mcp-safe", "wikiroot=/data/wikis/proj"*'
 }
 
+Invoke-Case 'cheatsheet needs no token or mounts' {
+  $r = Run @('cheatsheet')
+  $r.Code -eq 0 -and $r.Log[-1] -eq 'cheatsheet' -and -not (Has $r '-v') -and -not (Has $r '-e')
+}
 Invoke-Case 'help topics and help-wiki go to the container' {
   $r1 = Run @('help', 'wiki'); $r2 = Run @('help-wiki')
   $r1.Log[-2] -eq 'help' -and $r1.Log[-1] -eq 'wiki' -and $r2.Log[-1] -eq 'help-wiki'

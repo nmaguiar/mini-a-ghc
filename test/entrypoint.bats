@@ -412,6 +412,16 @@ EOS
   [ ! -f "$STUB_LOG_DIR/gh.log" ]
 }
 
+@test "'cheatsheet' renders the guide without login, INIT_SCRIPT or mini-a" {
+  export HELP_DIR="$BATS_TEST_TMPDIR/help"
+  export INIT_SCRIPT="$BATS_TEST_TMPDIR/does-not-exist.sh"
+  run "$ENTRYPOINT" cheatsheet
+  [ "$status" -eq 0 ]
+  [ "$(cat "$STUB_LOG_DIR/oafp.log")" = "oafp $HELP_DIR/cheatsheet.md.gz in=md mdtemplate=true" ]
+  [ ! -f "$STUB_LOG_DIR/gh.log" ]
+  [ ! -f "$STUB_LOG_DIR/opack.log" ]
+}
+
 @test "'help TOPIC' and 'help-wiki' render the topic pages" {
   export HELP_DIR="$BATS_TEST_TMPDIR/help"
 
@@ -425,6 +435,7 @@ EOS
     [ "$status" -eq 0 ]
     grep -q "oafp $HELP_DIR/$page.md.gz in=md" "$STUB_LOG_DIR/oafp.log"
   done <<'MAP'
+cheatsheet cheatsheet
 wiki wiki
 studio wiki
 web web
@@ -446,6 +457,7 @@ MAP
   run "$ENTRYPOINT" help nope
   [ "$status" -eq 1 ]
   [[ "$output" == *"Unknown help topic: nope"* ]]
+  [[ "$output" == *"cheatsheet"* ]]
   [[ "$output" == *"help-wiki"* ]]
   [[ "$output" == *"decide"* ]]
   [ ! -f "$STUB_LOG_DIR/oafp.log" ]

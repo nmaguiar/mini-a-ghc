@@ -1,6 +1,6 @@
 # mini-a-ghc Docker cheatsheet
 
-[Setup](#setup) · [Batch ingestion](#batch-ingestion) · [Batch Dream](#batch-dream) · [Wiki Studio](#wiki-studio) · [Wiki MCP](#wiki-mcp) · [Console](#console) · [Agent batch](#agent-batch) · [Web UIs](#web-uis) · [More commands](#more-commands)
+[Setup](#setup) · [GitHub login without gh](#github-login-without-gh) · [Batch ingestion](#batch-ingestion) · [Batch Dream](#batch-dream) · [Wiki Studio](#wiki-studio) · [Wiki MCP](#wiki-mcp) · [Console](#console) · [Agent batch](#agent-batch) · [Web UIs](#web-uis) · [More commands](#more-commands)
 
 ## Setup
 
@@ -38,7 +38,41 @@ New-Item -ItemType Directory -Force -Path "$miniAData/wikis", "$miniAData/studio
 
 ### Sign in for model-backed commands
 
-For Copilot, run `gh auth login` on the host once if you haven't signed in. Then load the token into your terminal session.
+For Copilot, use a GitHub account with Copilot access. Choose [Docker only](#github-login-without-gh) or [the GitHub CLI on your computer](#github-login-with-gh-installed). If you already have `GH_TOKEN` set, skip both.
+
+For another provider, set `OAF_MODEL` in your terminal and pass it with `-e OAF_MODEL`, as shown below. See [model configuration](help/models.md). Wiki MCP and the help commands can run before signing in. Studio can start without a model, and its ingestion and Dream jobs use the model.
+
+#### GitHub login without gh
+
+**Sign in once** using the GitHub CLI inside the image. In Bash, Zsh or PowerShell, run the command below with the same image tag you chose in [Setup](#setup).
+
+Docker keeps the login in the `mini-a-gh` volume after the container exits. The [login command](https://cli.github.com/manual/gh_auth_login) stores the token in plain text, so use a trusted Docker host and keep the volume private.
+
+```text
+docker run --rm -it --user 0:0 -v mini-a-gh:/gh -e GH_CONFIG_DIR=/gh --entrypoint gh mini-a-ghc:local auth login --hostname github.com --git-protocol https --web --insecure-storage
+```
+
+Open [github.com/login/device](https://github.com/login/device) in your computer's browser, enter the one-time code shown in the terminal and authorize GitHub CLI. Wait for the terminal to confirm the login.
+
+**Reuse the login** now and in each new terminal after [Setup](#setup). Run the command for your shell to load the saved token into `GH_TOKEN` without printing it. You can then use the examples below unchanged.
+
+**macOS / Linux / WSL**
+
+```bash
+export GH_TOKEN="$(docker run --rm --user 0:0 -v mini-a-gh:/gh:ro -e GH_CONFIG_DIR=/gh --entrypoint gh "$mini_a_image" auth token --hostname github.com)"
+```
+
+**Windows (PowerShell)**
+
+```powershell
+$env:GH_TOKEN = docker run --rm --user 0:0 -v mini-a-gh:/gh:ro -e GH_CONFIG_DIR=/gh --entrypoint gh $miniAImage auth token --hostname github.com
+```
+
+If the token expires or `gh` reports a read-only error during a configuration upgrade, repeat the sign-in command above. It mounts the volume with write access. Then reload `GH_TOKEN`.
+
+#### GitHub login with gh installed
+
+Run `gh auth login` on the host once if you haven't signed in. Then load the token into each terminal session.
 
 **macOS / Linux / WSL**
 
@@ -51,8 +85,6 @@ export GH_TOKEN="$(gh auth token)"
 ```powershell
 $env:GH_TOKEN = gh auth token
 ```
-
-For another provider, set `OAF_MODEL` in your terminal and pass it with `-e OAF_MODEL`, as shown below. See [model configuration](help/models.md). Wiki MCP and the help commands can run before signing in. Studio can start without a model, and its ingestion and Dream jobs use the model.
 
 ## Batch ingestion
 
@@ -225,7 +257,7 @@ docker run --rm -it -e GH_TOKEN -e OAF_MODEL -p 127.0.0.1:12345:12345 -v "$miniA
 Start the local server in Bash, Zsh or PowerShell. Use a second terminal for the client.
 
 ```text
-docker run --rm -e GH_TOKEN="$(gh auth token)" -p 127.0.0.1:12349:12349 mini-a-ghc:local decision-api
+docker run --rm -e GH_TOKEN -p 127.0.0.1:12349:12349 mini-a-ghc:local decision-api
 ```
 
 In Bash or Zsh
@@ -248,6 +280,7 @@ These commands work as written in Bash, Zsh and PowerShell. Replace `ingest` wit
 
 ```text
 docker run --rm mini-a-ghc:local help
+docker run --rm -it mini-a-ghc:local cheatsheet
 docker run --rm mini-a-ghc:local help wiki
 docker run --rm mini-a-ghc:local wiki ingest -jobhelp
 ```
@@ -255,11 +288,11 @@ docker run --rm mini-a-ghc:local wiki ingest -jobhelp
 Ask a decision model typed questions (the GitHub Copilot default decision model, or `OAF_DECIDE_MODEL`). See `help decide`.
 
 ```bash
-docker run --rm -i -e GH_TOKEN="$(gh auth token)" mini-a-ghc:local decide < request.json
+docker run --rm -i -e GH_TOKEN mini-a-ghc:local decide < request.json
 ```
 
 ```powershell
-Get-Content request.json | docker run --rm -i -e GH_TOKEN="$(gh auth token)" mini-a-ghc:local decide
+Get-Content request.json | docker run --rm -i -e GH_TOKEN mini-a-ghc:local decide
 ```
 
 [Laptop launcher](README.md#quick-start-laptop-launcher-macos-windows-linux) · [Docker Compose](README.md#quick-start-docker-compose) · [Running a custom oJob](README.md#running-an-ojob) · [Wiki lint, reindex and graph export](help/wiki.md)

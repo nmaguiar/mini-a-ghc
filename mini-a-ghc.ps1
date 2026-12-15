@@ -43,7 +43,8 @@ Agent:
   decide [--raw] [FILE]   (request on stdin)    ask a decision model typed questions (help decide)
 
 Other:
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
+  cheatsheet                       Docker commands for Bash, Zsh and PowerShell (no token needed)
+  help [topic] | help-wiki         guides: cheatsheet, wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
   doctor | bash | <command> ... | key=value ...
 
 The current folder is mounted at /work (-NoMount to skip). wiki=NAME means
@@ -189,7 +190,7 @@ $rest = @($argv | Select-Object -Skip 1)
 $interactive = -not [Console]::IsInputRedirected -and -not [Console]::IsOutputRedirected
 
 switch ($cmd) {
-  { $_ -in 'help', 'help-wiki' } {
+  { $_ -in 'help', 'help-wiki', 'cheatsheet' } {
     $a = @('run', '--rm'); if ($interactive) { $a += '-ti' }
     & $DockerBin @a $Image $cmd @rest; exit $LASTEXITCODE
   }

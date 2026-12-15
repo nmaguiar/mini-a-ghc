@@ -11,6 +11,10 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 
 {{{$acolor 'FAINT,ITALIC' 'docker run --rm -ti -e GH_TOKEN="$(gh auth token)" -v "$(pwd)":/work -w /work nmaguiar/mini-a-ghc'}}}
 
+**Without `gh` on your computer**, open the Docker cheatsheet for GitHub sign-in and token reuse.
+
+{{{$acolor 'FAINT,ITALIC' 'docker run --rm -ti nmaguiar/mini-a-ghc cheatsheet'}}}
+
 ---
 
 ## 🗺️  What do you want to do?
@@ -27,7 +31,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | Serve a wiki to Claude / VS Code / Copilot over MCP | `mini-a-ghc mcp wiki=NAME` | `help mcp` |
 | The same for untrusted clients | `mini-a-ghc mcp-safe wiki=NAME` | `help mcp` |
 | Run an agent goal without interaction | `mini-a-ghc batch goal="..." outfile=/work/out.md` | `help batch` |
-| Ask a decision model typed questions (yes/no, choice, score) | `mini-a-ghc decide < request.json` | `help decide` |
+| Ask a decision model typed questions (yes/no, choice, score) | `mini-a-ghc decide request.json` | `help decide` |
 | Serve Copilot decisions over HTTP | `mini-a-ghc decision-api` | `help decision-api` |
 | Use another model provider | set `OAF_MODEL` | `help models` |
 | See every command and variable | `mini-a-ghc commands` | `help reference` |
@@ -37,6 +41,7 @@ Mini-A agent runtime with GitHub Copilot support, wiki tools and MCP servers, in
 | Command | Shows |
 |---------|-------|
 | `help` | This overview |
+| `cheatsheet` (or `help cheatsheet`) | Docker commands for Bash, Zsh and PowerShell |
 | `help wiki` (or `help-wiki`) | Ingestion and folder indexes, wiki graph, Wiki Studio, maintenance and serving |
 | `help web` | Console, simple web and Advanced web UIs |
 | `help mcp` | MCP servers (normal, safe, ops) and client configuration |
@@ -53,6 +58,6 @@ With the launcher: `mini-a-ghc help wiki`. With Docker: `docker run --rm -ti nma
 * **Folders:** the current folder is `/work`. Wikis live in `/data/wikis`, which is `~/mini-a/wikis` with the launcher. `wiki=NAME` means `wikiroot=/data/wikis/NAME`.
 * **Copilot models:** `mini-a-ghc list` shows the models your Copilot plan allows. Choose one with `MINI_A_MODEL` (for example `MINI_A_MODEL=gpt-6-luna`).
 * **Servers on your laptop:** inside the container `localhost` is the container itself. Use `host.docker.internal` to reach Ollama or other servers on your laptop.
-* **Ports:** the launcher publishes servers on `localhost` only. If a port is busy, pass `onport=<other>`.
+* **Ports:** the launcher publishes servers on `localhost` only. If a port is busy, choose another port with `onport=8891`.
 
 More: https://mini-a.ai and https://github.com/nmaguiar/mini-a-ghc

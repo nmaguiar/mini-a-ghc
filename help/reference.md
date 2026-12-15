@@ -15,6 +15,7 @@
 | `decision-api [onport=12349]` | Serve Copilot decisions on localhost without folder mounts (`help decision-api`) |
 | `doctor` | Checks Docker, the image, the token, folders and ports |
 | `help [topic]`, `help-wiki` | This help (no token needed) |
+| `cheatsheet` | Docker commands for Bash, Zsh and PowerShell (no token needed) |
 | `commands` | Short launcher usage |
 | `list` | Models available to the configured provider |
 | `bash`, any executable | Runs it in the container |
@@ -28,6 +29,7 @@ Launcher options: `--no-mount` (macOS/Linux) or `-NoMount` (PowerShell) skips mo
 |---------|--------------|
 | (no arguments) | Starts the interactive Mini-A console |
 | `help [topic]`, `help-wiki` | Shows this help |
+| `cheatsheet` | Shows the Docker cheatsheet |
 | `list` | Lists the models available to the configured `OAF_MODEL` |
 | `wiki COMMAND` | Runs a bundled wiki oJob |
 | `decide [--raw] [FILE]` | Answers a decision request from stdin or FILE; run with `docker run -i` (`help decide`) |

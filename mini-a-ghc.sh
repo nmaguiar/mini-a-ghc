@@ -59,7 +59,8 @@ Agent:
 
 Other:
   doctor                            check Docker, image, token, folders and ports
-  help [topic] | help-wiki         guides: wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
+  cheatsheet                       Docker commands for Bash, Zsh and PowerShell (no token needed)
+  help [topic] | help-wiki         guides: cheatsheet, wiki, web, mcp, batch, decide, decision-api, models, reference (no token needed)
   bash | <command> ...              run a command in the container
   key=value ...                     plain Mini-A arguments (as before)
 
@@ -225,7 +226,7 @@ fi
 
 cmd="${1:-}"
 case "$cmd" in
-  help|help-wiki)
+  help|help-wiki|cheatsheet)
     shift
     args=("$DOCKER_BIN" run --rm)
     if [ -t 0 ] && [ -t 1 ]; then args+=(-ti); fi

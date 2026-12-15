@@ -29,6 +29,7 @@ RUN printf '%s\n' \
   "alias mini-a='/openaf/opack exec mini-a'" \
   "alias oafp-decide='/openaf/oafp libs=@ghcopilot/ghcopilot.js in=llmdecide'" \
   "alias help='/usr/local/bin/mini-a-ghc-entrypoint.sh help'" \
+  "alias cheatsheet='/usr/local/bin/mini-a-ghc-entrypoint.sh cheatsheet'" \
   "alias help-wiki='/usr/local/bin/mini-a-ghc-entrypoint.sh help-wiki'" \
   'export PATH="$PATH:/openaf:/openaf/ojobs"' \
   > /etc/profile.d/openaf-mini-a.sh \
@@ -41,6 +42,7 @@ RUN sed 's|^"$JAVA_HOME"/bin/java |exec "$JAVA_HOME"/bin/java |' /openaf/ojob > 
 COPY decision-api.yaml /openaf/ojobs/decision-api.yaml
 COPY USAGE.md /openaf/USAGE.md
 COPY help/ /openaf/help/
+COPY CHEATSHEET.md /openaf/help/cheatsheet.md
 COPY entrypoint.sh /usr/local/bin/mini-a-ghc-entrypoint.sh
 COPY wiki.sh /usr/local/bin/wiki
 COPY decide.sh /usr/local/bin/decide

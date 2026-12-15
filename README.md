@@ -91,6 +91,7 @@ The image ships short guides, rendered in the terminal. None of them needs a tok
 | Command | Guide |
 |---------|-------|
 | `mini-a-ghc help` | Overview: what to run for each task |
+| `mini-a-ghc cheatsheet` (or `help cheatsheet`) | Docker commands for Bash, Zsh and PowerShell, including GitHub login without a host `gh` |
 | `mini-a-ghc help wiki` (or `help-wiki`) | Wikis step by step: build, try, Wiki Studio, maintain, serve, troubleshooting |
 | `mini-a-ghc help web` | Console, simple web and Advanced web UIs |
 | `mini-a-ghc help mcp` | MCP servers and client configuration |
@@ -100,7 +101,7 @@ The image ships short guides, rendered in the terminal. None of them needs a tok
 | `mini-a-ghc help models` | Model setup: GitHub Copilot, AWS Bedrock, OpenAI (and compatible APIs), Anthropic, Microsoft Foundry, Gemini, Ollama |
 | `mini-a-ghc help reference` | Commands, folders and environment variables |
 
-Without the launcher use `docker run --rm -ti nmaguiar/mini-a-ghc help wiki`; in a container shell, `help wiki` or `help-wiki`. The sources are [`USAGE.md`](USAGE.md) and [`help/`](help/).
+Without the launcher, run `docker run --rm -ti nmaguiar/mini-a-ghc cheatsheet` or `docker run --rm -ti nmaguiar/mini-a-ghc help wiki`. In a container shell, use `cheatsheet`, `help wiki` or `help-wiki`. The sources are [`CHEATSHEET.md`](CHEATSHEET.md), [`USAGE.md`](USAGE.md) and [`help/`](help/).
 
 ## Quick start (laptop launcher: macOS, Windows, Linux)
 
@@ -371,7 +372,7 @@ The image also adds a few shell conveniences:
 - `mini-a` as an alias for `/openaf/opack exec mini-a`
 - `list` as a shortcut to print available LLM models
 - `decide [--raw] [FILE]` to ask a decision model, and `oafp-decide` as `oafp libs=@ghcopilot/ghcopilot.js in=llmdecide` (see [Decisions](#decisions-decide-and-oafp-inllmdecide))
-- `help [topic]` and `help-wiki` to show the built-in guides (see [Built-in help](#built-in-help))
+- `help [topic]`, `help-wiki` and `cheatsheet` to show the built-in guides (see [Built-in help](#built-in-help))
 - `wiki <command>` for the bundled wiki oJobs (see [Wiki commands](#wiki-commands))
 - `oafptab`, `oaf-light-theme`, and `oaf-dark-theme` for OpenAF output formatting
 - `PATH` includes `/openaf` and `/openaf/ojobs`
