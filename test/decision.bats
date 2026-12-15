@@ -139,3 +139,33 @@ failure() {
     failure 1 "${boolean[@]}" <<<ticket
   done
 }
+
+@test "score preserves level order and accepts fractional scores and endpoints" {
+  scale=(-p "Rate urgency" --decision score --level "No impact" --level Minor --level Critical)
+  for value in 0 1.1 2; do
+    BODY=$(jq -nc --argjson score "$value" '{answers:{decision:{type:"score",score:$score}}}')
+    run "$client" "${scale[@]}" <<<ticket
+    [ "$status" = 0 ]
+    [ "$output" = "$value" ]
+  done
+  jq -e '.questions.decision == {type:"score",instructions:"Rate urgency",
+    criteria:["No impact","Minor","Critical"]}' request
+}
+
+@test "score requires ordered levels and rejects mixed options before curl" {
+  failure 2 -p x --decision score --level Low <<<ticket
+  failure 2 -p x --decision score --level Low --level ' ' <<<ticket
+  failure 2 -p x --decision score --level Low --level High --choice x <<<ticket
+  failure 2 "${choice[@]}" --level Low <<<ticket
+  failure 2 "${boolean[@]}" --level Low <<<ticket
+  [ ! -e args ]
+}
+
+@test "score validates the supplied scale and stats even in raw mode" {
+  for value in -0.1 1.01 null '"0.5"' false; do
+    BODY=$(jq -nc --argjson score "$value" '{answers:{decision:{type:"score",score:$score}}}')
+    failure 1 -p x --decision score --level Low --level High --raw <<<ticket
+  done
+  BODY='{"answers":{"decision":{"type":"score","score":1,"probabilities":{"0":2}}}}'
+  failure 1 -p x --decision score --level Low --level High --raw <<<ticket
+}

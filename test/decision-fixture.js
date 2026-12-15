@@ -14,7 +14,10 @@ provider._decisionAsk = p => {
     if (p.context.text === "timeout") throw d.error("LLM_DECISION_PROVIDER_ERROR", "ghcopilot", 504)
     return {
       model: p.model || "runtime-default",
-      usage: { inputTokens: 42, outputTokens: 0, cachedInputTokens: 0, cacheWriteTokens: 0, reasoningTokens: 0 },
+      latencyMs: p.context.text === "slow" ? undefined : 37,
+      usage: p.context.text === "missing" ? undefined :
+        p.context.text === "slow" ? { inputTokens: 91, cachedInputTokens: 64 } :
+        { inputTokens: 42, outputTokens: 0, cachedInputTokens: 0, cacheWriteTokens: 0, reasoningTokens: 0 },
       answers: p.questions.map(q => {
         var a = { name: q.name, kind: q.kind }
         if (q.kind === "boolean") a.probability = 0.5

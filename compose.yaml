@@ -104,6 +104,7 @@ services:
       MINI_A_DEC_MODEL: ${MINI_A_DEC_MODEL:-}
       OAF_DECIDE_MODEL: ${OAF_DECIDE_MODEL:-}
       DECISION_API_TOKEN: ${DECISION_API_TOKEN:-}
+      OJOB_JSONLOG: "${OJOB_JSONLOG:-false}"
     ports: ["127.0.0.1:12349:12349"]
 
   decide:

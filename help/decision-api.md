@@ -28,6 +28,35 @@ With Compose, set `GH_TOKEN` in the environment or your private `.env` and run `
 * Use a listed model ID or `default`. The latter uses `OAF_DECIDE_MODEL` (a ghcopilot JSON or SLON definition), then `MINI_A_DEC_MODEL`, then Copilot's default. Unset a non-Copilot `OAF_DECIDE_MODEL` before starting this server. The separate `decide` command still supports other providers.
 * Each request uses one native Copilot decision call. Calls share a client and run one at a time. Send up to 32 questions and 64 KiB of JSON per request. Individual models can impose lower limits.
 
+## HTTP audit logs
+
+OpenAF logs each request at INFO level, including health checks and rejected requests. For example, `AUDIT HTTP | GET /v1/models 401` records the method, route and response status. Unknown paths appear as `unknown`. Audit records omit query strings, headers and bodies.
+
+When either endpoint runs a decision, the audit message includes timing and token counts from OpenAF’s `decideWithStats` call.
+
+```text
+AUDIT HTTP | POST /v1/decisions 200 elapsed_ms=237 input_tokens=91 cached_input_tokens=64
+```
+
+`elapsed_ms` uses Copilot’s reported latency when available. Otherwise the server times the decision call, excluding time spent waiting for the shared client. `input_tokens` and `cached_input_tokens` show the reported prompt and cache-read counts. A dash means the count was unavailable, including when a call failed without returning stats. A reported zero stays `0`.
+
+To enable JSON logs in Bash or Zsh, run
+
+```bash
+OJOB_JSONLOG=true mini-a-ghc decision-api
+```
+
+In PowerShell, run
+
+```powershell
+$env:OJOB_JSONLOG = 'true'
+mini-a-ghc decision-api
+```
+
+For plain Docker, add `-e OJOB_JSONLOG=true` before the image name. For Compose, set `OJOB_JSONLOG=true` in the environment or your private `.env` before running `docker compose up decision-api`.
+
+Each OpenAF log entry becomes one JSON object with `@timestamp`, `level` and `message`. oJob startup output can still include plain text.
+
 ## Standalone Bash client
 
 Save the standalone client from the image in Bash or Zsh. No GitHub token is needed to export it.
@@ -45,13 +74,18 @@ echo "What is the supported PostgreSQL version?" |
 echo "What is the supported PostgreSQL version?" |
   ./decision.sh -p "Classify this issue" --decision choice \
     --choice bug --choice feature --choice information-query
+
+echo "Checkout is down" |
+  ./decision.sh -p "Rate urgency" --decision score \
+    --level Low --level Medium --level High
 ```
 
 Use `-p` or `--prompt` for instructions. The script sends all of stdin as plain text in `state`, preserving line breaks. Both inputs must contain non-whitespace text. Each invocation sends one question to `POST /v1/systemone`.
 
 * `--decision boolean` prints `true` when the System One `noul` probability is at least 0.5 and `false` otherwise.
 * `--decision choice` requires at least two distinct `--choice` values. Each value serves as both label and description. Quote labels containing spaces. The script prints the selected label.
-* `--raw` prints the full validated JSON response, including the probability or choice confidence. Use `-h` or `--help` for usage.
+* `--decision score` requires at least two `--level` descriptions, ordered from lowest to highest. The first level has index 0. The script prints the expected index, which can be fractional. On the three-level scale above, a score of `1.1` falls between Medium and High.
+* `--raw` prints the full validated JSON response. For scores this includes the level legend, confidence and probabilities. Use `-h` or `--help` for usage.
 
 | Environment variable | Default | Command-line override |
 |---|---|---|

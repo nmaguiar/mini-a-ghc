@@ -63,6 +63,7 @@ Container shell extras: `mini-a` (alias for `opack exec mini-a`), `oafp-decide` 
 | `MINI_A_MODEL` | Copilot model for the automatic setup (default `gpt-6-luna`) |
 | `MINI_A_LC_MODEL`, `MINI_A_VAL_MODEL`, `MINI_A_DEC_MODEL` | Copilot model names for the optional roles (decisions: for example `gpt-6-luna-decisions`) |
 | `DECISION_API_TOKEN` | Optional bearer secret for all decision API routes |
+| `OJOB_JSONLOG` | Set to `true` for JSON OpenAF logs, including HTTP audit records in `decision-api` |
 | `OAFP_MODEL` | Model for `oafp` and `decide` only; takes precedence over `OAF_DECIDE_MODEL` |
 | `INIT_SCRIPT` | Script to run before Mini-A starts (for example to install extra tools) |
 | `OJOB` | Run an oJob instead of Mini-A |

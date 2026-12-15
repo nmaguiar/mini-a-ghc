@@ -16,7 +16,8 @@ todo:
 - (httpdStart): "${onport:-12349}"
 - (httpdService): "${onport:-12349}"
   ((uri)): /
-  ((audit)): false
+  ((audit)): true
+  ((auditTemplate)): "AUDIT HTTP | {{method}} {{{auditRoute}}} {{reply.status}}{{{auditStats}}}"
   ((execURI)): |
     return global.decisionAPI(request)
 - (httpdStop): "${onport:-12349}"
@@ -231,19 +232,33 @@ jobs:
       return u
     }
 
-    function decide(body, system) {
+    function decide(body, system, request) {
       var req = system ? systemRequest(body) : openAIRequest(body)
       var model = d.has(body, "model") ? body.model : "default"
       if (typeof model !== "string" || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(model)) d.invalid()
       var opts = { strategy: "native", requireProbabilities: true }
       if (model !== "default") opts.model = model
-      var result = serialized(() => llm.decideWithStats(req.state, req.questions, opts))
+      var result = serialized(() => {
+        // Time only the decision call, excluding time waiting for the shared client.
+        var start = nowNano(), stats = {}
+        try {
+          var decision = llm.decideWithStats(req.state, req.questions, opts)
+          stats = decision.stats || {}
+          return decision
+        } finally {
+          var elapsed = isDef(stats.latencyMs) ? stats.latencyMs : Math.round((nowNano() - start) / 1e6)
+          var tokens = stats.tokens || {}
+          request.auditStats = " elapsed_ms=" + elapsed +
+            " input_tokens=" + (isDef(tokens.prompt) ? tokens.prompt : "-") +
+            " cached_input_tokens=" + (isDef(tokens.cacheRead) ? tokens.cacheRead : "-")
+        }
+      })
       var answers = result.response.answers
       return {
         // The Ollama client validates an exact match, including the default alias.
         model: system ? model : result.response.model,
         answers: system ? systemAnswers(req, answers) : openAIAnswers(req, answers),
-        usage: usage(result.stats.tokens, system)
+        usage: usage(result.stats && result.stats.tokens, system)
       }
     }
 
@@ -255,6 +270,9 @@ jobs:
 
     global.decisionAPI = function(request) {
       var path = String(request.uri), system = path === "/v1/systemone"
+      // Keep arbitrary paths and query data out of the OpenAF audit log.
+      var known = system || ["/v1/decisions", "/v1/models", "/healthz"].indexOf(path) >= 0
+      request.auditRoute = known ? path : "unknown"
       var headers = { "Cache-Control": "no-store" }
       function reply(status, obj) {
         return ow.server.httpd.reply(JSON.stringify(obj), status, "application/json", headers)
@@ -273,7 +291,7 @@ jobs:
             return error(401, "invalid_api_key", "A valid bearer token is required.")
           }
         }
-        if (!system && ["/v1/decisions", "/v1/models", "/healthz"].indexOf(path) < 0)
+        if (!known)
           return error(404, "not_found", "Unknown endpoint.")
         var method = system || path === "/v1/decisions" ? "POST" : "GET"
         if (request.method != method) {
@@ -289,7 +307,7 @@ jobs:
           return error(415, "unsupported_media_type", "Send application/json.")
         var body = parseBody(raw)
         if (d.map(body) && (d.has(body, "images") || d.has(body, "assets"))) throw { code: "unsupported_media" }
-        return reply(200, decide(body, system))
+        return reply(200, decide(body, system, request))
       } catch (e) {
         // Never expose provider messages, request data, metadata or credentials.
         if (e.code === "unsupported_media") return error(400, "unsupported_media", "Only text and JSON evidence are supported. Remove media inputs.")

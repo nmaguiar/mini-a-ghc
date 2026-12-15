@@ -82,9 +82,9 @@ Invoke-Case 'decide uses -i without a TTY and needs a token unless OAF_DECIDE_MO
     $r3.Code -eq 0 -and -not (Has $r3 'GH_TOKEN')
 }
 Invoke-Case 'decision-api uses localhost, no mounts and only decision settings' {
-  $env:GH_TOKEN = 'tok'; $env:DECISION_API_TOKEN = 'secret'; $env:MINI_A_DEC_MODEL = 'fixture'
+  $env:GH_TOKEN = 'tok'; $env:DECISION_API_TOKEN = 'secret'; $env:OJOB_JSONLOG = 'true'; $env:MINI_A_DEC_MODEL = 'fixture'
   $r = Run @('decision-api'); $custom = Run @('decision-api', 'onport=12399')
-  $r.Code -eq 0 -and (Pair $r '-p' '127.0.0.1:12349:12349') -and (Pair $r '-e' 'DECISION_API_TOKEN') -and
+  $r.Code -eq 0 -and (Pair $r '-p' '127.0.0.1:12349:12349') -and (Pair $r '-e' 'DECISION_API_TOKEN') -and (Pair $r '-e' 'OJOB_JSONLOG') -and
     (Pair $r '-e' 'MINI_A_DEC_MODEL') -and (Pair $r '-e' 'GH_TOKEN') -and -not (Has $r 'OAF_MODEL') -and
     -not (Has $r '-v') -and -not (Has $r 'secret') -and ($r.Log[-2..-1] -join ' ') -eq 'decision-api onport=12349' -and
     (Pair $custom '-p' '127.0.0.1:12399:12399') -and -not (Has $custom 'onport=12349')

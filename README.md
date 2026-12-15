@@ -300,6 +300,8 @@ docker run --rm -e GH_TOKEN="$(gh auth token)" -p 127.0.0.1:12349:12349 nmaguiar
 
 Send JSON to `POST /v1/systemone` (Ollama) or `POST /v1/decisions` (OpenAI). Use `GET /v1/models` for decision model IDs and `GET /healthz` for liveness. The optional `DECISION_API_TOKEN` requires a separate bearer secret on all four routes. Only the server needs GitHub credentials. The launcher and Compose skip work and wiki mounts for this command.
 
+OpenAF logs the HTTP method, route and response status for each request. Decision calls also log elapsed milliseconds, input tokens and cached input tokens. Run `OJOB_JSONLOG=true mini-a-ghc decision-api` in Bash or Zsh for JSON log records. See [HTTP audit logs](help/decision-api.md#http-audit-logs) for PowerShell, Docker and Compose.
+
 Use `default` or a specific Copilot decision model. A ghcopilot `OAF_DECIDE_MODEL` takes precedence over `MINI_A_DEC_MODEL`. See [requests, limits and client compatibility](help/decision-api.md) or run `mini-a-ghc help decision-api`.
 
 ### Standalone Bash client
@@ -319,9 +321,13 @@ echo "What is the supported PostgreSQL version?" |
 echo "What is the supported PostgreSQL version?" |
   ./decision.sh -p "Classify this issue" --decision choice \
     --choice bug --choice feature --choice information-query
+
+echo "Checkout is down" |
+  ./decision.sh -p "Rate urgency" --decision score \
+    --level Low --level Medium --level High
 ```
 
-For this question you might get `false` and `information-query`, depending on the model. Both are successful results. Add `--raw` for the full JSON response.
+The first two examples might return `false` and `information-query`. The third prints a numeric score from 0 (Low) to 2 (High), including fractional values. Add `--raw` for the full JSON response.
 
 The client uses `DECISION_API_URL` (default `http://127.0.0.1:12349`) and `DECISION_API_MODEL` (default `microsoft-decision-1-1`). Override them with `--url` and `--model`. If the server requires authentication, export the matching `DECISION_API_TOKEN` on the client. See [client options and exit codes](help/decision-api.md#standalone-bash-client).
 

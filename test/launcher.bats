@@ -252,13 +252,14 @@ has_pair() { grep -A1 -xF -- "$1" "$STUB_LOG_DIR/docker.log" | grep -qxF -- "$2"
 }
 
 @test "decision-api uses only decision settings and a localhost port with no mounts" {
-  export GH_TOKEN=tok MINI_A_DEC_MODEL=fixture DECISION_API_TOKEN=secret OAF_MODEL='(type: ollama)'
+  export GH_TOKEN=tok MINI_A_DEC_MODEL=fixture DECISION_API_TOKEN=secret OJOB_JSONLOG=true OAF_MODEL='(type: ollama)'
   run "$LAUNCHER" decision-api
   [ "$status" -eq 0 ]
   has_pair -p 127.0.0.1:12349:12349
   has_pair -e GH_TOKEN
   has_pair -e MINI_A_DEC_MODEL
   has_pair -e DECISION_API_TOKEN
+  has_pair -e OJOB_JSONLOG
   ! has secret
   ! has OAF_MODEL
   ! has -v

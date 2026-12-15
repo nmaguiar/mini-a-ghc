@@ -2,6 +2,7 @@
 import concurrent.futures
 import json
 import os
+import re
 from pathlib import Path
 import signal
 import socket
@@ -52,6 +53,11 @@ def verify_shell(client, env):
 
     assert run('boolean') == 'true\n'
     assert run('choice', '--choice', 'billing', '--choice', 'technical') == 'billing\n'
+    scale = ('score', '--level', 'Low', '--level', 'Medium', '--level', 'High')
+    assert run(*scale) == '1.1\n'
+    score = json.loads(run(*scale, '--raw'))['answers']['decision']
+    assert score['legend'] == {'0': 'Low', '1': 'Medium', '2': 'High'}
+    assert score['probabilities'] == {'0': 0.1, '1': 0.7, '2': 0.2}
     raw = json.loads(run('boolean', '--raw', '--model', 'other'))
     assert raw['model'] == 'other' and raw['answers']['decision']['noul'] == 0.5
     run('boolean', status=1, DECISION_API_TOKEN='wrong')
@@ -67,7 +73,7 @@ def verify(client, env):
         call(path, auth=None, status=401)
         call(path, auth='Bearer wrong', status=401)
     assert [m['id'] for m in call('/v1/models')['data']] == ['fixture', 'other']
-    call('/v1/chat/completions', status=404)
+    call('/hidden-path?key=hidden-query', status=404)
     call(ai, status=405)
     call('/healthz', {}, 405)
     call(system, {}, 415, content_type='text/plain')
@@ -115,6 +121,7 @@ def verify(client, env):
                    dict(questions={'x': dict(noul, criteria={})}), dict(images=[]), dict(options={})]:
         call(system, dict(state, **change), 400)
     assert call(system, state)['answers']['x'] == dict(type='noul', noul=0.5)
+    assert 'usage' not in call(system, dict(state, state='missing'))
     for text, code in [('fail', 502), ('bad', 502), ('rate', 429), ('timeout', 504)]:
         call(system, dict(state, state=text), code)
         call(ai, dict(body, input=text), code)
@@ -159,8 +166,15 @@ def main():
                     if proc.poll() is not None:
                         raise RuntimeError(log.read_text())
                     try:
-                        if client.call('/healthz') == {'status': 'ok'}:
-                            break
+                        # The listener can return an empty 401 before oJob registers the route.
+                        probe = Request(client.base_url + '/healthz', headers={'Authorization': TOKEN})
+                        with urlopen(probe, timeout=2) as response:
+                            assert json.load(response) == {'status': 'ok'}
+                        break
+                    except HTTPError as e:
+                        if e.code != 401 or e.read():
+                            raise
+                        time.sleep(.1)
                     except URLError:
                         time.sleep(.1)
                 else:
@@ -171,6 +185,25 @@ def main():
                     os.killpg(proc.pid, signal.SIGTERM)
                 proc.wait(timeout=10)
         logs = log.read_text()
+        audit = [line for line in logs.splitlines() if 'AUDIT HTTP | ' in line]
+        if env.get('OJOB_JSONLOG', '').lower() == 'true':
+            records = [json.loads(line) for line in audit]
+            assert all(r['level'] == 'INFO' and r['@timestamp'] for r in records)
+            audit = [r['message'] for r in records]
+        messages = [line.split('AUDIT HTTP | ', 1)[1] for line in audit]
+        for expected in ('GET /healthz 200', 'GET /v1/models 401', 'GET /v1/decisions 405',
+                         'POST /v1/systemone 200 elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
+                         'POST /v1/decisions 200 elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
+                         'POST /v1/systemone 200 elapsed_ms=37 input_tokens=- cached_input_tokens=-'):
+            assert expected in messages, messages
+        assert any(re.fullmatch(r'POST /v1/decisions 504 elapsed_ms=\d+ input_tokens=- cached_input_tokens=-',
+                                m) for m in messages), messages
+        slow = [re.fullmatch(r'POST /v1/decisions 200 elapsed_ms=(\d+) input_tokens=91 cached_input_tokens=64',
+                             m) for m in messages]
+        times = [int(m[1]) for m in slow if m]
+        assert len(times) == 6 and min(times) >= 55, messages
+        assert messages.count('GET unknown 404') == 1
+        assert 'hidden-path' not in logs and 'hidden-query' not in logs
         assert 'fixture closed' in logs, logs[-900:]
         assert 'hidden-id' not in logs and 'hidden-duration' not in logs and 'fixture-token' not in logs
         assert 'first\\nsecond' in logs and '"whenTrue":"Yes"' in logs and '"kind":"json"' in logs

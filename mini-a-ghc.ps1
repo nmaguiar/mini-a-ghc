@@ -322,7 +322,7 @@ if ($tty -eq 'auto' -and $interactive) { $a += '-ti' }
 elseif ($tty -eq 'stdin') { $a += '-i' }
 
 $vars = if ($cmd -eq 'decision-api') {
-  'GH_TOKEN', 'OAF_DECIDE_MODEL', 'MINI_A_DEC_MODEL', 'DECISION_API_TOKEN'
+  'GH_TOKEN', 'OAF_DECIDE_MODEL', 'MINI_A_DEC_MODEL', 'DECISION_API_TOKEN', 'OJOB_JSONLOG'
 } else {
   'OAF_MODEL', 'GH_TOKEN', 'OAF_LC_MODEL', 'OAF_VAL_MODEL', 'OAF_DECIDE_MODEL', 'OAF_MINI_A_LIBS', 'OAF_MINI_A_MODE', 'STUDIO_TOKEN',
                'AWS_ACCESS_KEY_ID', 'AWS_SECRET_ACCESS_KEY', 'AWS_SESSION_TOKEN', 'AWS_REGION', 'AWS_DEFAULT_REGION', 'AWS_PROFILE'
