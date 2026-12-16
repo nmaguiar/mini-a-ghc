@@ -300,7 +300,7 @@ docker run --rm -e GH_TOKEN="$(gh auth token)" -p 127.0.0.1:12349:12349 nmaguiar
 
 Send JSON to `POST /v1/systemone` (Ollama) or `POST /v1/decisions` (OpenAI). Use `GET /v1/models` for decision model IDs and `GET /healthz` for liveness. The optional `DECISION_API_TOKEN` requires a separate bearer secret on all four routes. Only the server needs GitHub credentials. The launcher and Compose skip work and wiki mounts for this command.
 
-OpenAF logs the HTTP method, route and response status for each request. Decision calls also log elapsed milliseconds, input tokens and cached input tokens. Run `OJOB_JSONLOG=true mini-a-ghc decision-api` in Bash or Zsh for JSON log records. See [HTTP audit logs](help/decision-api.md#http-audit-logs) for PowerShell, Docker and Compose.
+OpenAF logs the HTTP method, route and response status for each request. Decision calls also log the selected model, elapsed milliseconds, input tokens and cached input tokens. Run `OJOB_JSONLOG=true mini-a-ghc decision-api` in Bash or Zsh for JSON log records. See [HTTP audit logs](help/decision-api.md#http-audit-logs) for PowerShell, Docker and Compose.
 
 Use `default` or a specific Copilot decision model. A ghcopilot `OAF_DECIDE_MODEL` takes precedence over `MINI_A_DEC_MODEL`. See [requests, limits and client compatibility](help/decision-api.md) or run `mini-a-ghc help decision-api`.
 

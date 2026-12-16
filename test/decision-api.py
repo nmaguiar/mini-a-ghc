@@ -194,15 +194,16 @@ def main():
             audit = [r['message'] for r in records]
         messages = [line.split('AUDIT HTTP | ', 1)[1] for line in audit]
         for expected in ('GET /healthz 200', 'GET /v1/models 401', 'GET /v1/decisions 405',
-                         'POST /v1/systemone 200 elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
-                         'POST /v1/decisions 200 elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
-                         'POST /v1/systemone 200 elapsed_ms=37 input_tokens=- cached_input_tokens=-'):
+                         'POST /v1/systemone 200 model=fixture elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
+                         'POST /v1/decisions 200 model=fixture elapsed_ms=37 input_tokens=42 cached_input_tokens=0',
+                         'POST /v1/systemone 200 model=fixture elapsed_ms=37 input_tokens=- cached_input_tokens=-'):
             assert expected in messages, messages
-        assert any(re.fullmatch(r'POST /v1/decisions 504 elapsed_ms=\d+ input_tokens=- cached_input_tokens=-',
+        assert any(re.fullmatch(r'POST /v1/decisions 504 model=fixture elapsed_ms=\d+ input_tokens=- cached_input_tokens=-',
                                 m) for m in messages), messages
-        slow = [re.fullmatch(r'POST /v1/decisions 200 elapsed_ms=(\d+) input_tokens=91 cached_input_tokens=64',
+        slow = [re.fullmatch(r'POST /v1/decisions 200 model=(fixture|other) elapsed_ms=(\d+) input_tokens=91 cached_input_tokens=64',
                              m) for m in messages]
-        times = [int(m[1]) for m in slow if m]
+        assert sorted(m[1] for m in slow if m) == ["fixture"] * 3 + ["other"] * 3, messages
+        times = [int(m[2]) for m in slow if m]
         assert len(times) == 6 and min(times) >= 55, messages
         assert messages.count('GET unknown 404') == 1
         assert 'hidden-path' not in logs and 'hidden-query' not in logs

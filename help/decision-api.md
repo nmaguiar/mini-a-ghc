@@ -32,11 +32,13 @@ With Compose, set `GH_TOKEN` in the environment or your private `.env` and run `
 
 OpenAF logs each request at INFO level, including health checks and rejected requests. For example, `AUDIT HTTP | GET /v1/models 401` records the method, route and response status. Unknown paths appear as `unknown`. Audit records omit query strings, headers and bodies.
 
-When either endpoint runs a decision, the audit message includes timing and token counts from OpenAF’s `decideWithStats` call.
+When either endpoint runs a decision, the audit message includes the selected model, timing and token counts from OpenAF’s `decideWithStats` call.
 
 ```text
-AUDIT HTTP | POST /v1/decisions 200 elapsed_ms=237 input_tokens=91 cached_input_tokens=64
+AUDIT HTTP | POST /v1/decisions 200 model=example-model elapsed_ms=237 input_tokens=91 cached_input_tokens=64
 ```
+
+`model` shows the model ID returned by OpenAF, even when the System One response echoes `default`. If the call fails, the log uses the requested model or the configured default. A dash indicates an ID outside the accepted model format.
 
 `elapsed_ms` uses Copilot’s reported latency when available. Otherwise the server times the decision call, excluding time spent waiting for the shared client. `input_tokens` and `cached_input_tokens` show the reported prompt and cache-read counts. A dash means the count was unavailable, including when a call failed without returning stats. A reported zero stays `0`.
 

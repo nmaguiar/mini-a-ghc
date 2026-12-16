@@ -33,6 +33,8 @@ jobs:
     var lock = new java.util.concurrent.locks.ReentrantLock(true)
     var stopping = new java.util.concurrent.atomic.AtomicBoolean(false)
 
+    var configuredModel
+    var modelId = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/
     function createClient() {
       var def = getEnv("OAF_DECIDE_MODEL")
       var cfg = def ? af.fromJSSLON(def) : { type: "ghcopilot", options: { decisionModel: getEnv("MINI_A_DEC_MODEL") || "default" } }
@@ -52,6 +54,7 @@ jobs:
       // Avoid treating an explicit per-request ID as the oPack's chat model.
       opts.model = opts.decisionModel || cfg.model || opts.model || "default"
       if (opts.model === "default") opts.decisionModel = "default"
+      configuredModel = opts.model
       return $llm(cfg)
     }
 
@@ -235,20 +238,23 @@ jobs:
     function decide(body, system, request) {
       var req = system ? systemRequest(body) : openAIRequest(body)
       var model = d.has(body, "model") ? body.model : "default"
-      if (typeof model !== "string" || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/.test(model)) d.invalid()
+      if (typeof model !== "string" || !modelId.test(model)) d.invalid()
       var opts = { strategy: "native", requireProbabilities: true }
       if (model !== "default") opts.model = model
       var result = serialized(() => {
         // Time only the decision call, excluding time waiting for the shared client.
+        var chosenModel = opts.model || configuredModel
         var start = nowNano(), stats = {}
         try {
           var decision = llm.decideWithStats(req.state, req.questions, opts)
+          chosenModel = decision.response.model || chosenModel
           stats = decision.stats || {}
           return decision
         } finally {
           var elapsed = isDef(stats.latencyMs) ? stats.latencyMs : Math.round((nowNano() - start) / 1e6)
           var tokens = stats.tokens || {}
-          request.auditStats = " elapsed_ms=" + elapsed +
+          request.auditStats = " model=" + (typeof chosenModel === "string" && modelId.test(chosenModel) ? chosenModel : "-") +
+            " elapsed_ms=" + elapsed +
             " input_tokens=" + (isDef(tokens.prompt) ? tokens.prompt : "-") +
             " cached_input_tokens=" + (isDef(tokens.cacheRead) ? tokens.cacheRead : "-")
         }
