@@ -6274,6 +6274,84 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-15534
     PublishedDate: '2026-08-09T18:16:42.8Z'
     LastModifiedDate: '2026-10-23T20:10:00.16Z'
+  - VulnerabilityID: CVE-2026-149763
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: 75086ce2f8f76af1
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f7083581f77a1c2f22b88ce
+      DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f65a37ab1f1438405515b
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-149763
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:6a42c8252000e369a9d7c736c2fdc9f6d0cde8f4d5d324304cddb7862fd3ba89
+    Title: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ...
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L428-L432
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
+    - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
+    - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://www.cve.org/CVERecord?id=CVE-2026-149763
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
+    PublishedDate: '2026-12-10T19:21:45.38Z'
+    LastModifiedDate: '2026-12-11T17:16:44.043Z'
+  - VulnerabilityID: CVE-2026-150135
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: 75086ce2f8f76af1
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:4a2353d9dfedbfc3ec44f0a69c233af034cd95a15f7083581f77a1c2f22b88ce
+      DiffID: sha256:02bda2cd7cd5b212df359863b8e4d71dba362be2f31f65a37ab1f1438405515b
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-150135
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:9a7b143fb61390c3c288b5ae28988695ba2fb60936906c58838fb2c70bb6a436
+    Title: 'sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd'
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server. Attackers can send an AlertMessage followed by two AcceptMessages, or an AcceptMessage and RejectMessage, on one connection to trigger strdup on a NULL iolog_path, stopping central sudo log collection.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-150135
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd.c#L611-L627
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L211-L214
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L276-L278
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L547-L548
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3%20%28main%29
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-150135
+    - https://www.cve.org/CVERecord?id=CVE-2026-150135
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+    PublishedDate: '2026-12-11T17:20:48.707Z'
+    LastModifiedDate: '2026-12-11T20:28:11.37Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: systemd@261.3-0ubuntu3
     PkgName: systemd
