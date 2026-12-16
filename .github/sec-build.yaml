@@ -12,15 +12,15 @@
     InstalledVersion: 1:2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:518d179e6eae20e4ffcda4658d6d77bb59a6b1be23ad3534633350dd4edebcb2
+    Fingerprint: sha256:6f446beda0cf4dc962ff714bf495695d2a5899cf0836b1b2b703c28ce42ac003
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -99,15 +99,15 @@
     InstalledVersion: 1:2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:e910c69de84e4f2135e7858034a91b2ff59566bf6566a55154fd154c71095d48
+    Fingerprint: sha256:05d51c77bae4c72e600ce4ee68209751b8041ce9ec9a056c5acefa633c69c3cc
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -183,15 +183,15 @@
     InstalledVersion: 1:2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:9463f74ff0e6e6aa4d972fbf85fdb01c0cb78ae292a3b80fbbe893cac40e7763
+    Fingerprint: sha256:ae20597b41b39d81100a385750af2cf85aad08a4bf61592922187552f41a102e
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -225,15 +225,15 @@
     InstalledVersion: 1:2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:23eb9a17bec9ebc7a90c57ad1e7be56d9356a96f56f37d491568d12aed5ebd43
+    Fingerprint: sha256:d87af0f3ac465898bbeea4b2ed7bcf7ec6bffe104b2524794fe7e92fcf7d96c1
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -307,15 +307,15 @@
     InstalledVersion: 0.5.12-12ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102473
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:8535ed7de10c142c5f6edc23e29b9ba4d85e8a84b533a77969c598ebc4c3ed65
+    Fingerprint: sha256:9b296aa3724b76d060d0ea7a0c16911d9dd893e15a24cc982645a9345d9e7ec5
     Title: 'dash: dash: Super-polynomial backtracking in pmatch when libc fnmatch is disabled'
     Description: A flaw was found in dash. When built without libc fnmatch, the internal pmatch() matcher implements * by unbounded recursion over candidate positions. A local user who can plant filenames, or otherwise feed that matcher, can make a short multi-star pattern such as *.*.*.*.*.tar.gz consume excessive CPU.
     Severity: MEDIUM
@@ -344,15 +344,15 @@
     InstalledVersion: 0.5.12-12ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102474
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:6e0916ea393d0d4a3933692a93a9762f2336141f7587286aced3548bec3b51a0
+    Fingerprint: sha256:5ace18179ce1717bf0b5ac29bffa38444430f15f472cff25b66d18a30b4e1259
     Title: 'dash: dash: Heap out-of-bounds write in conv_escape via undersized Unicode escape reservation'
     Description: A flaw was found in dash. The printf builtin reserves four bytes before converting a Unicode \u or \U escape, but the multi-byte token can need five or six bytes. A local user who can supply such an escape to dash printf or echo %b, including through dash -c and a positional argument, can write one or two bytes past that reservation.
     Severity: MEDIUM
@@ -381,15 +381,15 @@
     InstalledVersion: 2:1.02.205-2ubuntu4
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-19617
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:7b9f39471ec9bd16083d9e522b428d8c380956bc3a0a8b1b155317c4973936eb
+    Fingerprint: sha256:68df918f7ded2e341707f4e61fed5839cf99cc934e1048a2e93d35149ede1ed9
     Title: 'libdm: lvm2: libdm: Denial of Service via uncontrolled recursion in config parser'
     Description: A flaw was found in libdm. A local attacker could craft a malicious Logical Volume Manager (LVM) metadata configuration with deeply nested structures. This could lead to uncontrolled recursion in the libdm configuration file parser, exhausting the stack and causing any LVM command reading the metadata to crash. This vulnerability results in a Denial of Service (DoS) for affected systems.
     Severity: MEDIUM
@@ -420,15 +420,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:8916dfcccebf07e63aede8aed9a337b448f38a3d71db92da4a57175d5ad12aee
+    Fingerprint: sha256:0828d35da357810fe8b03d2dc9169c4c78015789cfb33cbf6724c8597210d806
     Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
     Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
     Severity: MEDIUM
@@ -525,15 +525,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:0b2a2ee94347086aa046bbaca0e5fd62dd1f30e1057dfbbbe0d34fc479a76ffe
+    Fingerprint: sha256:3efd64e58ac6ae891af5551bc16f0e7674bcc744998df6b955f37da2171ddb56
     Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
     Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
     Severity: MEDIUM
@@ -592,15 +592,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:94dab7fc4d05ef5df9c1530f575447a2d70355d21190219d2ce1b8830e03ef3e
+    Fingerprint: sha256:259aa5c97411b355cb0ae1a6e4c9ff64e74519330848f79387cd59840d6630fb
     Title: 'gcc: Integer wrap in `std'
     Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
     Severity: MEDIUM
@@ -659,15 +659,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:2fd83c696d5deecbb0076ec75820f82a1ae16f3721f8ecb729d024b183fbe38f
+    Fingerprint: sha256:42485ae5327b3d6322ee3842bae55806b72186706d8b81260564449823da1681
     Title: 'gcc: Stack overflow in std::bitset on libstdc++'
     Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
     Severity: MEDIUM
@@ -727,15 +727,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:571e0fb74942a65538124dfe2347ce713fc39e6840d93ae4e97b51d1431d4b7e
+    Fingerprint: sha256:94dcdf75cd998a72c28f4a7c59fd502fd21ffc1e8e8a1ffa98968956f229221b
     Title: 'gcc: Out-of-bounds read in std::from_chars'
     Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
     Severity: MEDIUM
@@ -797,15 +797,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:86bcac91653ea33eeeba57d11f9292b134911a5841dc132622087e08daf29fbd
+    Fingerprint: sha256:c1642d6f6ff9c5edf6880df6c27aaf4c7d992105a632f96a95c49a56f68a0523
     Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
     Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
     Severity: MEDIUM
@@ -836,15 +836,15 @@
     InstalledVersion: 1.22.1-3ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107708
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:bbe480667003893c2d5a228f454a157d88abe23cd2cb27851b946c0e18ecde5e
+    Fingerprint: sha256:f5106f08d499d2d9f3194d85572844f16788902c343a34f43194e5cf595021a0
     Title: 'krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy requests'
     Description: MIT krb5 through 1.22.2 contains a NULL pointer dereference vulnerability in the KDC's get_pac_princ_with_realm() that returns success while leaving the client principal NULL on malformed names. A malicious or compromised cross-realm trusted KDC can send an S4U2Proxy request with a PAC carrying a malformed client name to crash krb5kdc and deny authentication.
     Severity: MEDIUM
@@ -947,15 +947,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:149db878ebaf56e549341a7dc242f0af1c65598e710dba06ead58c0ccbe00710
+    Fingerprint: sha256:2e5b408860fc6adc714f217579a351f6258926301c8be5bfa7d2b9ef9ea3413c
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -1034,15 +1034,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:ee7889dda51875e729461dc733fcd4d429a784c964bfdaeb1096c465bec52a89
+    Fingerprint: sha256:d38f121ff6761b36b1f8a9fa9b904e75d0207a6baf535eeab3e485d504a71ac6
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -1118,15 +1118,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:43cc1a1658beb361edeea237ec526bebd0861e82244dbb26b7a337b9c9c2e4a9
+    Fingerprint: sha256:550fce8a63d8719e55eef8c843fb9b06faf0f0538ba42b4f165d795b157eaea3
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -1160,15 +1160,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:95c56d45f7a33984dd2da32692d822af3d86eeac670bbdc1a41e850f66727b75
+    Fingerprint: sha256:b6849adcd9db67b60cdf56c630df72515da33c23444e120082b4b05643139a41
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -1242,15 +1242,15 @@
     InstalledVersion: 2.44-1ubuntu2.2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121757
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:f81ce9413377fa0b242451eb88e55a422d2b947e97e8d9f4b95a37042995108f
+    Fingerprint: sha256:4af6f5a54fb89f1575985ac0331052b61d4960fd77cf5488d3cf27b22e687595
     Title: 'glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion'
     Description: |-
       Converting crafted CP949 input to UTF-8 character encoding and ignoring invalid characters, in the GNU C Library version 2.1 or later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
@@ -1284,15 +1284,15 @@
     InstalledVersion: 2.44-1ubuntu2.2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121757
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:e7d1b2eda873deccd1f5d73d9621ae7c279968265374df987ffc257ea6478e98
+    Fingerprint: sha256:8e43d11a11d2ba3093957e9a5a037a92807cad5c1b69ac503b7e7953d1db57dd
     Title: 'glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion'
     Description: |-
       Converting crafted CP949 input to UTF-8 character encoding and ignoring invalid characters, in the GNU C Library version 2.1 or later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
@@ -1326,15 +1326,15 @@
     InstalledVersion: 2.44-1ubuntu2.2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121757
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:71f3f59e9565a809abd8352f472e438979cccb2ca7c348a0816a8f64032b1391
+    Fingerprint: sha256:c14ab8e13010db7e75f0e5c8ec337d106a3d5b5ea69b416b1246eaace58ee867
     Title: 'glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion'
     Description: |-
       Converting crafted CP949 input to UTF-8 character encoding and ignoring invalid characters, in the GNU C Library version 2.1 or later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
@@ -1368,15 +1368,15 @@
     InstalledVersion: 2:1.02.205-2ubuntu4
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-19617
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:7ae27f1782839ba285da866e91e57b7e869fd997db4019737af4da1a056d0c28
+    Fingerprint: sha256:52c479dc4344c78247aa45630bdb570c0c54ad00fb8c2dd2acf37f95e62dcf7e
     Title: 'libdm: lvm2: libdm: Denial of Service via uncontrolled recursion in config parser'
     Description: A flaw was found in libdm. A local attacker could craft a malicious Logical Volume Manager (LVM) metadata configuration with deeply nested structures. This could lead to uncontrolled recursion in the libdm configuration file parser, exhausting the stack and causing any LVM command reading the metadata to crash. This vulnerability results in a Denial of Service (DoS) for affected systems.
     Severity: MEDIUM
@@ -1407,15 +1407,15 @@
     InstalledVersion: 2.8.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-66382
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:03be11fe9784660c0fd34259aa3d2f6c7d88f50d1cf6c450f8bafb28d9681910
+    Fingerprint: sha256:b544a1b921fd9fbfff638ff33c30480861de83bd5006693e33efa867875d141d
     Title: 'libexpat: libexpat: Denial of service via crafted file processing'
     Description: In libexpat through 2.7.3, a crafted file with an approximate size of 2 MiB can lead to dozens of seconds of processing time.
     Severity: MEDIUM
@@ -1456,15 +1456,15 @@
     InstalledVersion: 2.8.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102633
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a4c09eb5a1cbdef5027c2033595077ca5a8a6e536c52dcfa1832b651ea19a1a5
+    Fingerprint: sha256:cdeb09d2cb7c42b88a5542165e9750d77b8c08c2acb31b4ea1413f20b2b003cd
     Title: 'expat: expat: Denial of Service via integer overflow in expat_realloc'
     Description: libexpat versions 2.7.2 through 2.8.5 contain an integer overflow vulnerability in expat_realloc() function on 32-bit platforms when computing allocation sizes. Attackers supplying malicious XML to applications parsing with vulnerable libexpat can cause heap buffer overflow, memory corruption, or denial of service.
     Severity: MEDIUM
@@ -1519,15 +1519,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:5292e4237a0bfefcc5f14a773267cd4c58704624a1d668db503a4d310dd0f93f
+    Fingerprint: sha256:8fdeeacf41690ce41e70b4fcb90a21cdfb0f15a68d84208eabdb2ecff249ecc1
     Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
     Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
     Severity: MEDIUM
@@ -1624,15 +1624,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:3533ffde0f6a9b5eeb09770252c33da5b7a303526262f705fb647687bc97cff3
+    Fingerprint: sha256:6f0fbb41d6fce6dc7f2824c754789caecda3f1bc28224b4d37417efe970cf114
     Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
     Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
     Severity: MEDIUM
@@ -1691,15 +1691,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:87aca732c27e656b93997ca3809f95978f94139a675eecb37024b383b35a9552
+    Fingerprint: sha256:bd8bfaebf0cd6023936d650a3b0583a2c26e4f08a08b10893a76b4716d463574
     Title: 'gcc: Integer wrap in `std'
     Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
     Severity: MEDIUM
@@ -1758,15 +1758,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:1e4848a5a539dd05fadddf6e6a2e7ce022919d8c3ec5eb0451b4d77e4c302eda
+    Fingerprint: sha256:19f47cfa7f79894a2a6c8fe993d049e0c158a29e88703e7f5047a58227b98929
     Title: 'gcc: Stack overflow in std::bitset on libstdc++'
     Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
     Severity: MEDIUM
@@ -1826,15 +1826,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:913f4f049e68551d7ef92abf9e11850cb25fa93b3b0e2b8fa93260cdb04f0b78
+    Fingerprint: sha256:ac60eb0d712a38b6a0078396c54a37b2b08af704d7c3db67aab68c1efe5b71c8
     Title: 'gcc: Out-of-bounds read in std::from_chars'
     Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
     Severity: MEDIUM
@@ -1896,15 +1896,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:79cd9add0503592dc66375f3fda928c335c55672b69facdefe7f9095717b82cd
+    Fingerprint: sha256:6ba78961cbb2e337e0149bf2c2b3b2e1a50e32e2c8b55e55ac177024fcaaf4bd
     Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
     Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
     Severity: MEDIUM
@@ -1935,15 +1935,15 @@
     InstalledVersion: 1.22.1-3ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107708
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:eea3ca8d83feb3a6c90a4d2040727f24a783efcf43b5ea2170db46f8bc555968
+    Fingerprint: sha256:7fd2911388386374dc7a6464d96285b43525d92c97ffdae420f7fb86dcb05c22
     Title: 'krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy requests'
     Description: MIT krb5 through 1.22.2 contains a NULL pointer dereference vulnerability in the KDC's get_pac_princ_with_realm() that returns success while leaving the client principal NULL on malformed names. A malicious or compromised cross-realm trusted KDC can send an S4U2Proxy request with a PAC carrying a malformed client name to crash krb5kdc and deny authentication.
     Severity: MEDIUM
@@ -2046,15 +2046,15 @@
     InstalledVersion: 1.22.1-3ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107708
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:58d7d109b4e3617d54ada11f9c8b51d8b4c1cb75b9238abd191d8ff6c604a2a8
+    Fingerprint: sha256:4f12d24022a41f8f4dbd71909c05a3113d7c74bfd1e3b9e8aad2d5ee7a0047a9
     Title: 'krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy requests'
     Description: MIT krb5 through 1.22.2 contains a NULL pointer dereference vulnerability in the KDC's get_pac_princ_with_realm() that returns success while leaving the client principal NULL on malformed names. A malicious or compromised cross-realm trusted KDC can send an S4U2Proxy request with a PAC carrying a malformed client name to crash krb5kdc and deny authentication.
     Severity: MEDIUM
@@ -2157,15 +2157,15 @@
     InstalledVersion: 1.22.1-3ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107708
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:d4d5a14c4e36eea429e338ba99ea07ced58fb1809434b0b5b7e16352bd192710
+    Fingerprint: sha256:f2d39841a30d4c8dbf85ed4a510001cc4897eee8fb34d94f27f51f42ccef85c5
     Title: 'krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy requests'
     Description: MIT krb5 through 1.22.2 contains a NULL pointer dereference vulnerability in the KDC's get_pac_princ_with_realm() that returns success while leaving the client principal NULL on malformed names. A malicious or compromised cross-realm trusted KDC can send an S4U2Proxy request with a PAC carrying a malformed client name to crash krb5kdc and deny authentication.
     Severity: MEDIUM
@@ -2268,15 +2268,15 @@
     InstalledVersion: 1.22.1-3ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107708
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:754e45ce706bee2fef087ab7d49377e1f29233edd32f9c3bc31750b03240f1db
+    Fingerprint: sha256:4b9b96b866ea582fc1e06205ba8467cc75afc513d07bbb4138a5b099b0b98aff
     Title: 'krb5: krb5: Denial of Service via malformed PAC in S4U2Proxy requests'
     Description: MIT krb5 through 1.22.2 contains a NULL pointer dereference vulnerability in the KDC's get_pac_princ_with_realm() that returns success while leaving the client principal NULL on malformed names. A malicious or compromised cross-realm trusted KDC can send an S4U2Proxy request with a PAC carrying a malformed client name to crash krb5kdc and deny authentication.
     Severity: MEDIUM
@@ -2379,15 +2379,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:f78f5aa55fbdadd357bc548a17ca44defe71cde0b1789504792ae20caaaee0f3
+    Fingerprint: sha256:336fbffa2bca7755c44f82ef741fe8f3a8ef2666c76e884528442089a36fda5b
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -2466,15 +2466,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:2e4c9625805b154ea70fe5b1e3a96ca12a61ceb331bc8f727e47d7960436b230
+    Fingerprint: sha256:276c6d0f78dec7d06eb936ff1eee23e9e5644e1e8299c518656e5fd03498db52
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -2550,15 +2550,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:34cbcfb74967230eae0540a749bf1aa5a7452eee06ddb80c919e44d95e4bc7e1
+    Fingerprint: sha256:913ab71864ada6520b176c28c69e2e4c96b61dbc2f4085ffac8337fd65850fd0
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -2592,15 +2592,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a4ac70cf1e0a4cdbafd0f6539c7679c80702171776d9b4c43e89b526da3723c6
+    Fingerprint: sha256:90d74faf11309bc3c831173344da99584adfd6651224c3383d8666b96c51294e
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -2674,15 +2674,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:b4d1790061984b85a77370054e2a653df815492b09134acb35125962874b45a6
+    Fingerprint: sha256:12422dce11ab6d1254a5d22cf09974c0519c4c97a72bd8b62f8d21518d15b2ef
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -2861,15 +2861,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:cff102c4d5119bdd0a604e90f822719072b711a7bb97c891853930eaaef3340b
+    Fingerprint: sha256:77b82d22588c1ee025a28ca411677b14ae2e52c18ce1ab74eda79879efa4a51a
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -2903,15 +2903,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:ff980aa3f9901eecdb417b7748c3875395a5713194d5285555957e289b92b2c5
+    Fingerprint: sha256:c2f77412c35897d34d40ec83b001111e1511daf0aba1f8ce0b548d9a16a2dc9c
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -3090,15 +3090,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:040a52481ba4aecdbf29280df28d80d9b03eebdd6ed3b543e4561128c266e250
+    Fingerprint: sha256:b0879840e21d9a690d4868c873a64a9aa40f78a2f13d693d3392726d2655f12c
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -3132,15 +3132,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:6ce2a5a433cb5797719ab073940f90dc2e9a2725abf94ee0d51ef91df58cb113
+    Fingerprint: sha256:ff8cfe49998df35ad3d1f9be5b86dfa1d57127f7eaacf0522971868621aa5798
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -3219,15 +3219,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:d09e878780057850191363907a229471a7580e41190d8d6b8698069af658eb69
+    Fingerprint: sha256:095f2edcf92d0d4907be34013c5198244f0d2d8a2d1285c481483a975cf6a097
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -3303,15 +3303,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:944e7ef4d6d20f6fabacbe29072fccd8bfb618cb0cc4d914779e7bf494089cb6
+    Fingerprint: sha256:6f513ee3bd7271cbef6da5228d384613a70c2e476170fd7d4f4e34c0f056dda8
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -3345,15 +3345,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:0cf4f1200f8d75bc9bb7c9f655ff703906609c7fb71b36771a3a0acb38e42c1b
+    Fingerprint: sha256:6855454abd677cd82dc5e85813201933229744f7703bfcc56f109c576f8a36fd
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -3427,15 +3427,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:dfa8f06e4130fd40646b8084a87fd59c74aaa1758b12cab762e319e0dfcdb2f2
+    Fingerprint: sha256:0d1fa512497ec11eb6a7c03150a4c9cb14877e0b891e94fb163641d1e6f086cb
     Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
     Description: |-
       Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
@@ -3510,15 +3510,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120667
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:31ddba3564cfb78d2b76e5e46b67f684f223827b217786515bee0a0f8879425f
+    Fingerprint: sha256:54e3b3c657baa862e0842970d0bc4f0976b2d223255a1575ebc8b09c8fdbbd57
     Title: 'openssl: OpenSSL: Denial of Service via heap buffer overflow during ASN.1 re-encoding'
     Description: |-
       Issue summary: An application that parses a maliciously crafted DER CRL,
@@ -3582,15 +3582,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-123780
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:bb1bec80937db960d9e7509c94ae06cc17d6f11ea6fcc1a63a6dee2f4b5835ce
+    Fingerprint: sha256:41af4c3cbd17679df4624f3c1dc3df67f779998e1ef63a5480ed6d7090f5534a
     Title: 'openssl: OpenSSL: Denial of Service via memory exhaustion from repeated ClientHello messages'
     Description: |-
       Issue summary: A peer that can make an OpenSSL TLS or DTLS server process
@@ -3663,15 +3663,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-102010
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:37ceec0caf570804a5a39db4477130384b2c1ad5f0f1150bbf6a63348303a608
+    Fingerprint: sha256:3d71986ddd039fe62727a27fbeac6a334d1c167ea2296d01412b41ed0ba7413d
     Title: 'gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of Service via use-after-free in binary heap erase_if'
     Description: A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc++, the library reallocates storage but fails to update its internal entry pointer. An attacker capable of triggering this operation can exploit this use-after-free condition, leading to a Denial of Service (DoS) via an application crash or potential memory corruption.
     Severity: MEDIUM
@@ -3768,15 +3768,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114690
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:825a8de87fd9e28f16601eb0eef83cab347f06c6a208dcae5d13ec8139a118c5
+    Fingerprint: sha256:b2be195d632ea92e712ab1b00665dbfa64334e573c292fbdc944cd707aaf1e67
     Title: 'gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std'
     Description: A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).
     Severity: MEDIUM
@@ -3835,15 +3835,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114691
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:f53f39b74543bf86b3425f2fb55e7afeb8052033506cc863f628ba594a21d220
+    Fingerprint: sha256:3ad5f23a633f0c986908685742480979c7820c78bdeb827aced30ac0b397c9a2
     Title: 'gcc: Integer wrap in `std'
     Description: A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector<bool>) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.
     Severity: MEDIUM
@@ -3902,15 +3902,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115455
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:3ed4eed534f0506d241494eb4a792efcc134fd78c8c8fc3d8224dbc6325ded9f
+    Fingerprint: sha256:b620f942968df3ac5371e4b3b55b82c779f82f8ae706cadf120effeb4b58b2f5
     Title: 'gcc: Stack overflow in std::bitset on libstdc++'
     Description: A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).
     Severity: MEDIUM
@@ -3970,15 +3970,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115456
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a9f2187d27e249a48d80e7c398ee4aa646920e196f7663f5950158c808a1bbe6
+    Fingerprint: sha256:b06db025a1fc875cca2b6e16ae67922ad9e3c777b68b45b61a492670f469f553
     Title: 'gcc: Out-of-bounds read in std::from_chars'
     Description: A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.
     Severity: MEDIUM
@@ -4040,15 +4040,15 @@
     InstalledVersion: 16.2.0-3ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125709
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:af194bdab4531b32ed54aefd272ac18e67a582ca4ee175c945975d111a9e9c14
+    Fingerprint: sha256:7e5ec46b293874c5321cdc0c34b2f2d843a13fd11df59f8ba3cfea2ac937e2fb
     Title: 'libstdc++: overflow leaves streambuf in inconsistent state on I/O error.'
     Description: A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.
     Severity: MEDIUM
@@ -4079,15 +4079,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:c401e436ef5d7438e17deaeb51cc6ba20cbf5e965f148da962000678976506c3
+    Fingerprint: sha256:253b425502e3893c45d9f6ed649e7a26e1547cf90ebd46a1155e8b5e6e5d3622
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -4266,15 +4266,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:bbce5c52397b904c5e1636cdaf0c0397c1b5fc3e6f7445b0aab093480ca17766
+    Fingerprint: sha256:979d317ef1049ae22db90704f7313092bd7f0d9794eb6893744ad1d269de20d8
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -4308,15 +4308,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:6c0143808da90889a4e92dff309f2f8d44bef0a7b6d816b9fbca305cfb7e59f6
+    Fingerprint: sha256:28f5fde5835ed2e28292d14d930a0afde4051553a600dbb5f7625d36796bfc83
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -4495,15 +4495,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:7678b57ad0a4621f6a29c6bf7ae9f238723208377d6bfd6eab709993be247e34
+    Fingerprint: sha256:83314ce4755ac32e637dda21d0da758da743be2c0b50e72dde44fa5787794173
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -4537,15 +4537,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:394b28a927ee9fd8fc7330a4f0ca71233f8ff871f189cda746d18dd1adceed6d
+    Fingerprint: sha256:86235e87aa2b7773c47c60adf931ef80a93d1ce0729e54509e7be5e8bcdfaf78
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -4724,15 +4724,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a2f07a392e08508a74253465907f7833b088f7ee914b24d4184f00a850d3ff09
+    Fingerprint: sha256:9f5964e73446b8ac6b9530f771a5de43b473e87c967cba545cec3ebd1c4d186f
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -4766,15 +4766,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:fcce695350f79c98744ec46afa0c84ca1272801dd919e73fc7b5345f320fddc4
+    Fingerprint: sha256:c35d6c71221a6d1396e81e09ca16f5891a4d46f75d773ee4b546a49ead4b4f6d
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -4853,15 +4853,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:523e57a1b1df03448c4ee38f06b45c202bc01f5a6494d6628011ca103920ed31
+    Fingerprint: sha256:7bd7736d78402f92d46ac78d8cf86dc616665322e99ed294b28a19b09ab85f56
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -4937,15 +4937,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:8b1538d7351a8d9acab16000156aa3549f4cb112b51f08a9724965a6e9b00ee3
+    Fingerprint: sha256:72055a765076f8abd95500f7762b291e1667e10a0772081fbe1979186b220dc4
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -4979,15 +4979,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:6400be9875ed2cb466555ad515beeaf1f346440c858be75446e773c9e11e04f8
+    Fingerprint: sha256:311a2b68306bc1e59ec473ddef839c9261f0c0414282ac265c8d93fae62e447f
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -5061,15 +5061,15 @@
     InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:61ce0c7dba476b0460a2dbfbe5aab7d7acc88e479a66fc04d1eb71a1da9c698f
+    Fingerprint: sha256:3ed92dcac0fa5130cbc594478b592a0975984b019b8ae430a9d4737dcb36872b
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -5148,15 +5148,15 @@
     InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:c6890a9c23387a5a2be5b20ea3f55e66f98e837bccd4bb54ccbb47804c70264c
+    Fingerprint: sha256:032dc8ab31b790bdea21842ab5e98ce2102622827bfda4b9b25b55279b8e5040
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -5232,15 +5232,15 @@
     InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:eb7d2704372cef1f243210784e9a3569f601e09c6e43edf02c9518ac8e887743
+    Fingerprint: sha256:4bfd286b0f68d763a60d188873c09b4277efbbfac2fa07f0bb66989b0b3cd9a7
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -5274,15 +5274,15 @@
     InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:062daf9fbfa3b5688e0b5dee07a70880146fa7d5cf00126757e5e451ae6ac876
+    Fingerprint: sha256:aaaea8878e9395eccb28dbe27f73cde30e8ea1369761c50e1e0f99ae4ec212ee
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -5356,15 +5356,15 @@
     InstalledVersion: 1:4.19.3-2ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2024-56433
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:031bab0d8df248e0d9f02c99f3f5dc7f9d16cb67ae63935214389ca8155a7d78
+    Fingerprint: sha256:d53660cf3952e05f43123ba6ab7617e30cc63e92eac74f280b16364cbbb49bc9
     Title: 'shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise'
     Description: 'shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a default /etc/subuid behavior (e.g., uid 100000 through 165535 for the first user account) that can realistically conflict with the uids of users defined on locally administered networks, potentially leading to account takeover, e.g., by leveraging newuidmap for access to an NFS home directory (or same-host resources in the case of remote logins by these local network users). NOTE: it may also be argued that system administrators should not have assigned uids, within local networks, that are within the range that can occur in /etc/subuid.'
     Severity: LOW
@@ -5410,15 +5410,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a594a88a61f6d52da2dd748c3af9c1283d7997351b53c9b9e5dce5c4c8779809
+    Fingerprint: sha256:b9df2d9500d18e724a8bd26adf176bf62b912bdb0864694d5f0a0e10311bb26a
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -5497,15 +5497,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:ee8d75484934696d43c59fbbb0d811fbe838bb6ea4cf13d680fb2ed1c351479c
+    Fingerprint: sha256:17220a8135f2f8fcae4556d4577af58e039c2412f0ab9fd96c51a423fde29e14
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -5581,15 +5581,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:82547195d7165711701f161b731a03c48617547dd8d0880d6be4dd967983e159
+    Fingerprint: sha256:d8822ee3cf69ff7cfce1a0d43405a9bf9451ff8c31c97869677816b36496a056
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -5623,15 +5623,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:4ce687358e0c92dd63859e3286121770cc0d981fc9152477687a013b5750193f
+    Fingerprint: sha256:f661794d3b50d165bfae221caaf0981233bbe7da8d97854dec2988b9695c66df
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -5705,15 +5705,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:9b3c5df71e3fe6eea1e61d54cc0fa70df80f315f79be77c1d95006a1504f4b19
+    Fingerprint: sha256:0985468bd7973708dfb64eb7be6ae7883b5aff430b9860b02e613beb404c8e34
     Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
     Description: |-
       Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
@@ -5788,15 +5788,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120667
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:d9499ae23b2acc1e7d6135328a01cdb2e8c4c050688dd0a138d9b49c8ccf18bb
+    Fingerprint: sha256:e505f1c14cccf6d91f2c222f8f3db4b3ff47c032a57a88ec2ae182882047e9c4
     Title: 'openssl: OpenSSL: Denial of Service via heap buffer overflow during ASN.1 re-encoding'
     Description: |-
       Issue summary: An application that parses a maliciously crafted DER CRL,
@@ -5860,15 +5860,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-123780
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:26f0cc93417ac6f190092ab19f6881035a6af0db5c88f01ba0a7ccc2cfa2f39f
+    Fingerprint: sha256:c0f4b30ac66086fd2f3b1d17e114f78b4d2c603142df39fba3d88fb00c804e41
     Title: 'openssl: OpenSSL: Denial of Service via memory exhaustion from repeated ClientHello messages'
     Description: |-
       Issue summary: A peer that can make an OpenSSL TLS or DTLS server process
@@ -5941,15 +5941,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120665
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:90ad4dfd8d5432147248500d87270bcedd8fc76ecc6c66c2711065c9dcb8a54b
+    Fingerprint: sha256:c150202cbd8158d5a62656e720c49a0ca0234046926722a7625a1f9c9fe1e1e9
     Title: 'openssl: OpenSSL: Server impersonation via improper ECH certificate validation'
     Description: |-
       Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to
@@ -6024,15 +6024,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120667
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:ea71e696316e973801de19705950e1f04bb85f89a345fda8494a06350e7200ef
+    Fingerprint: sha256:328a5e5adb08c5c0b7bfd772f36d9c7270bb43ddcd57170c830c6bb827318506
     Title: 'openssl: OpenSSL: Denial of Service via heap buffer overflow during ASN.1 re-encoding'
     Description: |-
       Issue summary: An application that parses a maliciously crafted DER CRL,
@@ -6096,15 +6096,15 @@
     InstalledVersion: 4.0.3-1ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-123780
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:a18ec6c05cba55ff3a0a9362cdf1ed0d56285f11b6aa0bb086a042a9c0354058
+    Fingerprint: sha256:d2da09390d1be9f30484ffaf47a5638c3c7df01d701256772b8409b1bc52099c
     Title: 'openssl: OpenSSL: Denial of Service via memory exhaustion from repeated ClientHello messages'
     Description: |-
       Issue summary: A peer that can make an OpenSSL TLS or DTLS server process
@@ -6177,15 +6177,15 @@
     InstalledVersion: 1:4.19.3-2ubuntu2.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2024-56433
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:1006d3fa407bed7a525edda3121bbccc20c8ed3d7646c2c5d58987143b7f411b
+    Fingerprint: sha256:67aedffb98ff31026c70f05c63f96e3dcf1e6726d80b622805af0e9cda793abe
     Title: 'shadow-utils: Default subordinate ID configuration in /etc/login.defs could lead to compromise'
     Description: 'shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a default /etc/subuid behavior (e.g., uid 100000 through 165535 for the first user account) that can realistically conflict with the uids of users defined on locally administered networks, potentially leading to account takeover, e.g., by leveraging newuidmap for access to an NFS home directory (or same-host resources in the case of remote logins by these local network users). NOTE: it may also be argued that system administrators should not have assigned uids, within local networks, that are within the range that can occur in /etc/subuid.'
     Severity: LOW
@@ -6231,15 +6231,15 @@
     InstalledVersion: 5.42.3-1ubuntu0.1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-15534
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:557a56616bbe860e6330535c3ce8d5070fa1fabbc4cc8be2e32e850ede65eeb0
+    Fingerprint: sha256:bd252fa8f57aa28c503c1d1950e2ca862b4c79c908636ca87ab0e79d54b41033
     Title: 'perl: Perl: Arbitrary code execution via out-of-bounds memory access in regular expression engine.'
     Description: |-
       Perl versions through 5.45.1 have out-of-bounds heap reads and writes during regular expression matching via an undersized superlinear cache in S_regmatch.
@@ -6274,6 +6274,84 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-15534
     PublishedDate: '2026-08-09T18:16:42.8Z'
     LastModifiedDate: '2026-10-23T20:10:00.16Z'
+  - VulnerabilityID: CVE-2026-149763
+    PkgID: sudo@1.9.17p2-7ubuntu5.1
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5.1?arch=amd64&distro=ubuntu-26.10
+      UID: 7c2a79099d2230ea
+    InstalledVersion: 1.9.17p2-7ubuntu5.1
+    Status: affected
+    Layer:
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-149763
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:a0a6a87b7cb23c3c1a21db3a5fbf762acf9ae316c9c3021870f5e30af36d7d47
+    Title: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ...
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L428-L432
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
+    - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
+    - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://www.cve.org/CVERecord?id=CVE-2026-149763
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
+    PublishedDate: '2026-12-10T19:21:45.38Z'
+    LastModifiedDate: '2026-12-11T17:16:44.043Z'
+  - VulnerabilityID: CVE-2026-150135
+    PkgID: sudo@1.9.17p2-7ubuntu5.1
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5.1?arch=amd64&distro=ubuntu-26.10
+      UID: 7c2a79099d2230ea
+    InstalledVersion: 1.9.17p2-7ubuntu5.1
+    Status: affected
+    Layer:
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-150135
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:9d9565bf89ca739d85547de470b468124ee7f8ec384f2ed0fc027651210171d3
+    Title: 'sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd'
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server. Attackers can send an AlertMessage followed by two AcceptMessages, or an AcceptMessage and RejectMessage, on one connection to trigger strdup on a NULL iolog_path, stopping central sudo log collection.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-150135
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd.c#L611-L627
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L211-L214
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L276-L278
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L547-L548
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3%20%28main%29
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-150135
+    - https://www.cve.org/CVERecord?id=CVE-2026-150135
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+    PublishedDate: '2026-12-11T17:20:48.707Z'
+    LastModifiedDate: '2026-12-11T20:28:11.37Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: systemd@261.3-0ubuntu3
     PkgName: systemd
@@ -6283,15 +6361,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:314640834e47ae224ef485e1ea6f035feac8f2d5d19aaa6bf4648615f5a65e43
+    Fingerprint: sha256:567d3d7e7bc2433954eb385dbb4e3cbd5d82229b538e4e20d5f577057b7f8904
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -6470,15 +6548,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:123b1fe807eb1008985e43aea752f8d6e750bf8f947b80a88b49b0252f3ef063
+    Fingerprint: sha256:44d084d187143072c19842f7b4af997087632473e9816ae5b3f46d2e03a2006a
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -6512,15 +6590,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:9926c658a4e74fd7a7e0af4deb44e794c8b49df1eafff01922ee836b43daa7ce
+    Fingerprint: sha256:428c122584176498bd02c5ae2d267a1224a7f7b40054483d374cb13725b60ff7
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -6699,15 +6777,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:d5f0742abdcd6b50d43354c392068be81bdf46dd833c49d3f3441f37a8f2d5db
+    Fingerprint: sha256:583430cbaea762ec4685e207787d9d7da8462d93cf03e3a5adbe812d8284b937
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -6741,15 +6819,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:5663681804af5c74e03a79ec785514955da28dc03fd77648af50fb546305af22
+    Fingerprint: sha256:1451ebdc9e54b20b0e1aa53666ee6667ebde29b98ef502acc2b5e6bd0e4c3447
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -6928,15 +7006,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:c8bfd1d385f9420e282f31f81ff19886e03011213d497fd9eb990f7fc057415b
+    Fingerprint: sha256:b8e4a3e00d9e2b6c5d2f8e02163fd9dd680d2255a83c8ce386e93b2e41c0b820
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -6970,15 +7048,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:c66006bd56ca5f79fcd186ec4b3c9565b24dfe68ee3970923560942ffa7aab2e
+    Fingerprint: sha256:9c691528d268a5c581384e33f39f3fee5d7868aab65ddc5055ec7fcb951a500d
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -7157,15 +7235,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:d0bfd2ec2c9880b1a226ddb36d445cb3e9ab5cce9fa7e9ff76fafacdecc31fe9
+    Fingerprint: sha256:0d61c46888c18b5c3a0e84e70b9a961bc076331e35acc68704ecf0f603b732f8
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -7199,15 +7277,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:c63ae8c1b5d871a86d7062c3502c716b58aff4b7ac2bb01e93d327635daacc6b
+    Fingerprint: sha256:efae66bdbc1d21e014effb62193ab2a171833a4f472a69291a72d94b2fb66f87
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -7386,15 +7464,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:75d2ea909b713451073e8fcc38fb695610f6ef078466159d99a9f2a8c198aa1c
+    Fingerprint: sha256:a245c56db6ef6462c059c544bd1ebc6abcad1beaeb0fa1200c7e42e3df27a42e
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -7428,15 +7506,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121876
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:55eb532f76faa145d12006883437eeded0fc4fe44a6a20e0636613188bd6b528
+    Fingerprint: sha256:95e6d40360898149cc0aca42f5bb10d6ee99fe59b4a4d2d20aded4560c84391d
     Title: 'sandboxed-containers: kernel: systemd-gpt-auto-generator: Guest Data Leakage in Confidential Computing (Sandboxed Containers)'
     Description: |-
       A flaw was found in the interaction between systemd-gpt-auto-generator and 
@@ -7615,15 +7693,15 @@
     InstalledVersion: 261.3-0ubuntu3
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40228
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:9798385e49a7609a639ea73c30eeec99ad2f0cf3c5f567bcfebebb34f3353874
+    Fingerprint: sha256:1b9211bf945a696608d94bf76efca9463bcd853042df56848251f13aa0f22007
     Title: 'systemd: systemd-journald: Unintended output to user terminals via logger command'
     Description: In systemd 259, systemd-journald can send ANSI escape sequences to the terminals of arbitrary users when a "logger -p emerg" command is executed, if ForwardToWall=yes is set.
     Severity: LOW
@@ -7657,15 +7735,15 @@
     InstalledVersion: 1.35+dfsg-5ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-18477
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:5c29af0c82655562c1923c6e6913d454d6d1dfbe67fea0a49c7539310551a0d0
+    Fingerprint: sha256:891d325e6ba641088b9d3fbd643ec0c337434416a0f931e1640b7489f8863e86
     Title: 'tar: tar: TOCTOU in incremental dumpdir ''X'' rename handling allows restore path escape'
     Description: A TOCTOU (Time-of-Check Time-of-Use) vulnerability in GNU tar's incremental dumpdir 'X' rename handling allows a local attacker with write access to a directory being backed up to influence the restore process if the attacker has access to the system where the restore is being performed. During restoration, files or directories may be created, renamed or overwritten outside the intended extraction directory. This could lead to unauthorized file modification or, in some cases, privilege escalation. Exploitation does not require the attacker to modify or craft the archive, and standard backup and restore workflows—including extracting into a newly created directory without using the -P option do not mitigate the issue.
     Severity: MEDIUM
@@ -7723,15 +7801,15 @@
     InstalledVersion: 1.35+dfsg-5ubuntu1
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-18508
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:da126781942532423208fb0d57d3f3d00645e4314d06770bb5203339b1d10022
+    Fingerprint: sha256:0b504ffad5f8bce5f63d2188f31db9e884f82f86ad4984ee0258f0479630f1f6
     Title: 'tar: tar: --one-top-level hardlink targets not confined to top-level directory enabling arbitrary file overwrite'
     Description: A flaw was found in GNU tar. When extracting an archive with the --one-top-level option, hardlink targets are not confined to the designated top-level directory and may resolve relative to the extraction working directory. A crafted archive can create hardlinks that escape the intended boundary and, when combined with a preexisting symbolic link under the working directory, may allow writing outside that boundary during a single extraction.
     Severity: MEDIUM
@@ -7789,15 +7867,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-76642
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:3024bd067f35a1b0893a010f384147296502f23d068c3c73fdfeaded250ea1e4
+    Fingerprint: sha256:c7f9b2a4b54cd6c32aab6594d2117b9ccdbafd62ce37c5a763b1b53df4c7cebd
     Title: 'util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks'
     Description: util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks, allowing unprivileged users to execute privileged operations on pre-existing filesystems. Attackers can exploit X-mount.idmap or X-mount.owner hooks to clone filesystems with inherited suid bits or modify target inode permissions after a helper fails, achieving privilege escalation.
     Severity: MEDIUM
@@ -7876,15 +7954,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78408
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:8ccf44931d18044126d630412defba8b62f777fb4709f2d7bbec409e7aa8fa19
+    Fingerprint: sha256:0e18f7b6a6ad9571442e16aa5184ca4065edf41cfae8cea0b1f464eea0bd5483
     Title: 'util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority'
     Description: The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open across later namespace and credential changes and across execve(). Because the kernel checks later cgroup migrations using the credentials from the original open, a program run in an attacker-controlled target can inherit root's ability to move host processes between cgroups. After a privileged operator uses --join-cgroup against that target, an unprivileged user can migrate and terminate unrelated root processes.
     Severity: MEDIUM
@@ -7960,15 +8038,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78409
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:ab43a250205a2968c6d8ec853e36b675efe882204fbcfd9be4a0bbd8fd730cbb
+    Fingerprint: sha256:f5d5e5c79bdbeae85583977e11a202802a8afcc0f117658da21b1828d2059fc8
     Title: 'util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks'
     Description: The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirectory to open_tree() with AT_SYMLINK_NOFOLLOW. That flag does not stop intermediate symlink traversal or keep resolution inside the newly mounted filesystem. A local unprivileged user with an fstab-authorized X-mount.subdir entry can attach a host path at the intended mountpoint.
     Severity: MEDIUM
@@ -8002,15 +8080,15 @@
     InstalledVersion: 2.42.2-1ubuntu2
     Status: affected
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     SeveritySource: ubuntu
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-78410
     DataSource:
       ID: ubuntu
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
-    Fingerprint: sha256:823ee57cd0a74969017bee750c14140643ab950c87f5d94fc57d6b332c77a138
+    Fingerprint: sha256:1c542d101322ec733b2abf8c05ca19052ae2139a99d161d6a89e35c840e23455
     Title: 'util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection'
     Description: A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source before the privileged mount. A local unprivileged user who can replace the authorized source or a writable ancestor can redirect SUID mount(8) to bind another host directory. If the fstab entry also sets X-mount.owner, X-mount.group, or X-mount.mode, root then changes ownership or mode on that redirected inode.
     Severity: MEDIUM
@@ -8096,14 +8174,14 @@
     FixedVersion: 1.26.11, 1.27.4
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97054
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:260eeda590e8ccf6df8e51d43e9814661a14f45a81295fb728b2dadcaca1ea85
+    Fingerprint: sha256:c3db45f009e6ec3e23d634ffbc89b7c19d2d6d4522a9ac67be2ba2941e190d8b
     Title: 'net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests'
     Description: 'For HTTP/1 servers, when MaxBytesReader''s limit is exceeded, "Connection: close" header is automatically set without synchronization, which might race with another header being set explicitly in the server handler. As a result, an HTTP/1 server that utilizes MaxBytesReader or MaxBytesHandler can crash due to runtime panic if its handler reads the request body concurrently with writing the response header.'
     Severity: MEDIUM
@@ -8190,14 +8268,14 @@
     FixedVersion: 1.26.12, 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97044
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:ac27fe55228213b36c281938304f6f7431402e5dc6523a4ace686a43097622d2
+    Fingerprint: sha256:ae6dda6825e36ed99b471066d07cf17b34291506317877a0fad8351b25243e7f
     Title: Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...
     Description: Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.
     Severity: UNKNOWN
@@ -8224,14 +8302,14 @@
     FixedVersion: 1.26.12, 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97047
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:bd43a549e5b2e5617aae809ff6b79af9033382b2c2c46d3e4bb16fceda5d5044
+    Fingerprint: sha256:4b151147677d14af5fa736f6ec04dac1c637bf2f17ddcf4b6586b796a0974ebf
     Title: A malicious backend returning a very large number of trailers could ca ...
     Description: A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.
     Severity: UNKNOWN
@@ -8258,14 +8336,14 @@
     FixedVersion: 1.26.12, 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97048
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:bee0e1eda0c48f02969bb0670445ceceef81a4396d1e779e863a8dbcc968f429
+    Fingerprint: sha256:2fce57c3a8dcc6eeef5d21f362349f7a1f805cd4d3ff166b5484762ce40f70d7
     Title: A maliciously-crafted Content-Type or Content-Disposition header could ...
     Description: A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.
     Severity: UNKNOWN
@@ -8288,14 +8366,14 @@
     FixedVersion: 1.26.12, 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97049
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:aaa27dbb026c3d5a450e4c7bf0d40525f3dcd11bbdc98bc967c3816fcf869eb6
+    Fingerprint: sha256:3c0b758d9856cd2872f81fb9e1617515e24030ca7d35dfebcdb156a7dec4ca53
     Title: A Content-Disposition header containing a small field and/or file name ...
     Description: A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.
     Severity: UNKNOWN
@@ -8318,14 +8396,14 @@
     FixedVersion: 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:a26d940bc6ea1a40a841aed1b1a917cb99e38a1869016374e1cb89c6e5ebed2d
+    Fingerprint: sha256:b1358e78a54b0038ecb6c86acb570e4d69ba44c6ac6432324cbb5d1b58678f0e
     Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
     Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
     Severity: UNKNOWN
@@ -8349,14 +8427,14 @@
     FixedVersion: 1.26.12, 1.27.5
     Status: fixed
     Layer:
-      Digest: sha256:c46f6925556b344ba5b0014a436b1d02094a36a3dcc4b8ebbc68c4f5291bf13a
-      DiffID: sha256:b61f4dc5d8c7029dc6694efe220cbaeb40b7eb99415dff60c54b701c8036d9d9
+      Digest: sha256:f51aa89504c8ff06d5a50b861fb68e41c23fc6fc17b755c00c39ae7d86c88cc7
+      DiffID: sha256:b84c40ab88e73e47e13a8c6c5af1766e717d63ec3dfc834adb4b5a56c39c4725
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97053
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:bc092345334f5d327bb0cf2b2db948acc70ba53fb6e41020c8d41eacb99f57c5
+    Fingerprint: sha256:9b2ec827814411277deeac83c8281d8fdec71d7f92a012b0a47346b8a7ad1748
     Title: Under certain circumstances, an HTTPS proxy could observe the content  ...
     Description: Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.
     Severity: UNKNOWN
