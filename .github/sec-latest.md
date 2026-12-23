@@ -180,7 +180,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:93461            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:95365            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-78408       
-│                       │       │                  https://bugzilla.redhat.com/2454956                         
+│                       │       │                  https://go.dev/cl/870225                                    
 │                       │       │                  https://bugzilla.redhat.com/2494101                         
 │                       │       │                  https://bugzilla.redhat.com/2519646                         
 │                       │       │                  https://bugzilla.redhat.com/2519647                         
@@ -423,6 +423,9 @@
 │                       │       │                    result in a heap use-after-free and potentially a
 │                       │       │                   double-free. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -438,7 +441,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111480      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:23.733Z 
 │                       ├ [5]   ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -472,6 +475,9 @@
 │                       │       │                   encountering the too long
 │                       │       │                   line, ignoring all subsequent valid cookies in the file. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                   
+│                       │       │                  ────────
+│                       │       │                  CWE-1284
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -487,7 +493,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111481      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:23.913Z 
 │                       ├ [6]   ╭ VulnerabilityID : CVE-2026-111482 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -520,6 +526,9 @@
 │                       │       │                   the requested hostname, port and server key, rejecting
 │                       │       │                   mismatches by default. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-187
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -535,7 +544,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111482      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.87Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:24.087Z 
 │                       ├ [7]   ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -563,6 +572,9 @@
 │                       │       │                   that used an
 │                       │       │                   OpenSSL provider. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -578,7 +590,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111878      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.05Z 
 │                       ├ [8]   ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -610,6 +622,9 @@
 │                       │       │                    URL scheme or
 │                       │       │                   application protocol family. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-295
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -625,7 +640,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111950      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.42Z 
 │                       ├ [9]   ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -659,6 +674,9 @@
 │                       │       │                   documented no-overwrite
 │                       │       │                   behavior. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                 
+│                       │       │                  ──────
+│                       │       │                  CWE-73
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -675,7 +693,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111951      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.583Z 
 │                       ├ [10]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -707,6 +725,9 @@
 │                       │       │                   heap-use-after-free upon a
 │                       │       │                   subsequent connection shutdown. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -722,7 +743,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111952      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:43.103Z 
 │                       ├ [11]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -759,6 +780,9 @@
 │                       │       │                   same handle, it might
 │                       │       │                   read already freed memory. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -774,7 +798,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111954      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:43.48Z 
 │                       ├ [12]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -845,6 +869,9 @@
 │                       │       │                   `curl_easy_perform()`
 │                       │       │                   returns CURLE_OK, even with host key verification on. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-390
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -860,7 +887,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124334      
 │                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:21:01.867Z 
 │                       ├ [14]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : curl@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : curl 
@@ -888,6 +915,9 @@
 │                       │       │                   cleared and then the
 │                       │       │                   curl handle is duplicated. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -903,7 +933,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125700      
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:21:14.507Z 
 │                       ├ [15]  ╭ VulnerabilityID : CVE-2026-102473 
 │                       │       ├ PkgID           : dash@0.5.12-12ubuntu3 
 │                       │       ├ PkgName         : dash 
@@ -1948,6 +1978,8 @@
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-131917      
+│                       │       │                  https://github.com/krb5/krb5/commit/7481bbaa80b6865b5af2bf6c
+│                       │       │                  ae57bc06020826bd                                            
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-131917            
@@ -2178,8 +2210,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:39c79729c256adc995cfb4ba56dc415c690edfc2f30e92cb3a88
 │                       │       │                   7f606184cecd 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
-│                       │       │                   authenticated attacker  ... 
+│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
+│                       │       │                   consumption during cross-realm principal lookup 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -2189,11 +2221,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-789
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144714      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144714            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -2221,8 +2260,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:871f351cf242bdc245f5f95a9055dd14ce65671d555d9e81ce3b
 │                       │       │                   cc730e782d6c 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
+│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
+│                       │       │                   impersonation in iprop service 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -2234,11 +2273,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-289
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:N 
+│                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144716      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144716            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -2842,7 +2888,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-122
-│                       │       ├ VendorSeverity   ╭ oracle-oval: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -2851,13 +2898,16 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:116483           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:115930           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-146838      
+│                       │       │                  https://bugzilla.redhat.com/2594346                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2594346         
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1468
 │                       │       │                  38                                                          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:116483              
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-115930.html        
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:115930              
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-146838.html           
 │                       │       │                                                                              
@@ -3017,7 +3067,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-122
-│                       │       ├ VendorSeverity   ╭ oracle-oval: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -3026,13 +3077,16 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:116483           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:115930           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-146838      
+│                       │       │                  https://bugzilla.redhat.com/2594346                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2594346         
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1468
 │                       │       │                  38                                                          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:116483              
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-115930.html        
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:115930              
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-146838.html           
 │                       │       │                                                                              
@@ -3192,7 +3246,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-122
-│                       │       ├ VendorSeverity   ╭ oracle-oval: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -3201,13 +3256,16 @@
 │                       │       │                           ╰ V3Score : 7.4 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:116483           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:115930           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-146838      
+│                       │       │                  https://bugzilla.redhat.com/2594346                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2594346         
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1468
 │                       │       │                  38                                                          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:116483              
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-115930.html        
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:115930              
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-146838.html           
 │                       │       │                                                                              
@@ -3345,6 +3403,9 @@
 │                       │       │                    result in a heap use-after-free and potentially a
 │                       │       │                   double-free. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -3360,7 +3421,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111480      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:23.733Z 
 │                       ├ [51]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3394,6 +3455,9 @@
 │                       │       │                   encountering the too long
 │                       │       │                   line, ignoring all subsequent valid cookies in the file. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                   
+│                       │       │                  ────────
+│                       │       │                  CWE-1284
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -3409,7 +3473,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111481      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:23.913Z 
 │                       ├ [52]  ╭ VulnerabilityID : CVE-2026-111482 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3442,6 +3506,9 @@
 │                       │       │                   the requested hostname, port and server key, rejecting
 │                       │       │                   mismatches by default. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-187
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -3457,7 +3524,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111482      
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.87Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T14:19:24.087Z 
 │                       ├ [53]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3485,6 +3552,9 @@
 │                       │       │                   that used an
 │                       │       │                   OpenSSL provider. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -3500,7 +3570,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111878      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.05Z 
 │                       ├ [54]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3532,6 +3602,9 @@
 │                       │       │                    URL scheme or
 │                       │       │                   application protocol family. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-295
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -3547,7 +3620,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111950      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.42Z 
 │                       ├ [55]  ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3581,6 +3654,9 @@
 │                       │       │                   documented no-overwrite
 │                       │       │                   behavior. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                 
+│                       │       │                  ──────
+│                       │       │                  CWE-73
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -3597,7 +3673,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111951      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:42.583Z 
 │                       ├ [56]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3629,6 +3705,9 @@
 │                       │       │                   heap-use-after-free upon a
 │                       │       │                   subsequent connection shutdown. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -3644,7 +3723,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111952      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:43.103Z 
 │                       ├ [57]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3681,6 +3760,9 @@
 │                       │       │                   same handle, it might
 │                       │       │                   read already freed memory. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -3696,7 +3778,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-111954      
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:19:43.48Z 
 │                       ├ [58]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3767,6 +3849,9 @@
 │                       │       │                   `curl_easy_perform()`
 │                       │       │                   returns CURLE_OK, even with host key verification on. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-390
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
@@ -3782,7 +3867,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124334      
 │                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:21:01.867Z 
 │                       ├ [60]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : libcurl4t64@8.20.0-2ubuntu11.1 
 │                       │       ├ PkgName         : libcurl4t64 
@@ -3810,6 +3895,9 @@
 │                       │       │                   cleared and then the
 │                       │       │                   curl handle is duplicated. 
 │                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-416
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
@@ -3825,7 +3913,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9886-1        
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125700      
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T16:21:14.507Z 
 │                       ├ [61]  ╭ VulnerabilityID : CVE-2026-19617 
 │                       │       ├ PkgID           : libdevmapper1.02.1@2:1.02.205-2ubuntu4 
 │                       │       ├ PkgName         : libdevmapper1.02.1 
@@ -4877,6 +4965,8 @@
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-131917      
+│                       │       │                  https://github.com/krb5/krb5/commit/7481bbaa80b6865b5af2bf6c
+│                       │       │                  ae57bc06020826bd                                            
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-131917            
@@ -5107,8 +5197,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:15ed88033f7e29f567de381741951fd3f4ea1fa642f2483790ad
 │                       │       │                   fbee5b98a828 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
-│                       │       │                   authenticated attacker  ... 
+│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
+│                       │       │                   consumption during cross-realm principal lookup 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -5118,11 +5208,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-789
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144714      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144714            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -5150,8 +5247,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:c26dc693506450eb751351ac66d9602ad8bbf9b85170d6419104
 │                       │       │                   0f43b6c10711 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
+│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
+│                       │       │                   impersonation in iprop service 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -5163,11 +5260,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-289
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:N 
+│                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144716      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144716            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -5514,6 +5618,8 @@
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-131917      
+│                       │       │                  https://github.com/krb5/krb5/commit/7481bbaa80b6865b5af2bf6c
+│                       │       │                  ae57bc06020826bd                                            
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-131917            
@@ -5744,8 +5850,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:ced6e74742c7b1ebb5a1f50163125b4eb0fe2d88c3a8fe2ede77
 │                       │       │                   c1338c6b6e3d 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
-│                       │       │                   authenticated attacker  ... 
+│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
+│                       │       │                   consumption during cross-realm principal lookup 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -5755,11 +5861,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-789
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144714      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144714            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -5787,8 +5900,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:924068f42d7f7f983770c896179ef054f6a5da0b6873fc06377a
 │                       │       │                   a02481bff4b8 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
+│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
+│                       │       │                   impersonation in iprop service 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -5800,11 +5913,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-289
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:N 
+│                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144716      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144716            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -6151,6 +6271,8 @@
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-131917      
+│                       │       │                  https://github.com/krb5/krb5/commit/7481bbaa80b6865b5af2bf6c
+│                       │       │                  ae57bc06020826bd                                            
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-131917            
@@ -6381,8 +6503,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:3678778b0ef16423570478444bc11c7addd32c2007409e0a62dd
 │                       │       │                   ba2475dd77e0 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
-│                       │       │                   authenticated attacker  ... 
+│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
+│                       │       │                   consumption during cross-realm principal lookup 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -6392,11 +6514,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-789
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144714      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144714            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -6424,8 +6553,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:1bce5d79d766503808d3326fa574820e9634c9a11437f3023cb7
 │                       │       │                   6b27c4f61c23 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
+│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
+│                       │       │                   impersonation in iprop service 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -6437,11 +6566,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-289
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:N 
+│                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144716      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144716            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -6788,6 +6924,8 @@
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-131917      
+│                       │       │                  https://github.com/krb5/krb5/commit/7481bbaa80b6865b5af2bf6c
+│                       │       │                  ae57bc06020826bd                                            
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-131917            
@@ -7018,8 +7156,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:a4975efec1a4e2478cc96595b770593ee2bd299489db18bab944
 │                       │       │                   e641cb4152b5 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
-│                       │       │                   authenticated attacker  ... 
+│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
+│                       │       │                   consumption during cross-realm principal lookup 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -7029,11 +7167,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-789
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144714      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144714            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -7061,8 +7206,8 @@
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                       │       ├ Fingerprint     : sha256:ab93ada556c2dc716e7f0f339d6f6c9ae54ad3b0159c7d6c72d9
 │                       │       │                   ac13383cad4a 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
+│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
+│                       │       │                   impersonation in iprop service 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -7074,11 +7219,18 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-289
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:N 
+│                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-144716      
 │                       │       │                  https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/0
 │                       │       │                  00214.html                                                  
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-144716            
+│                       │       │                                                                              
 │                       │       │                  https://ubuntu.com/security/notices/USN-9887-1              
 │                       │       │                                                                              
 │                       │       │                  https://web.mit.edu/kerberos/krb5-1.22/                     
@@ -10274,6 +10426,7 @@
 │                       │       │                  CWE-88
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -10287,13 +10440,14 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:117530           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:118837           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:121299           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:121604           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-150246      
 │                       │       │                  https://bugzilla.redhat.com/2596984                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2596984         
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1502
 │                       │       │                  46                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-118837.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-121299.html        
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:118837              
 │                       │       │                                                                              
@@ -10303,7 +10457,7 @@
 │                       │       │                  ce/-/work_items/157                                         
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-150246.html           
 │                       │       │                                                                              
-│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-118837.html       
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-121299.html       
 │                       │       │                                                                              
 │                       │       │                  https://lists.debian.org/debian-lts-announce/2026/12/msg0003
 │                       │       │                  3.html                                                      
@@ -10313,7 +10467,7 @@
 │                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-150246            
 │                       │       ├ PublishedDate   : 2026-12-15T18:17:58.823Z 
-│                       │       ╰ LastModifiedDate: 2026-12-22T06:19:38.72Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T18:19:36.733Z 
 │                       ├ [140] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : login.defs@1:4.19.3-2ubuntu2.1 
 │                       │       ├ PkgName         : login.defs 
@@ -12463,6 +12617,7 @@
 │                       │       │                  CWE-88
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -12476,13 +12631,14 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:117530           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:118837           
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:121299           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:121604           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-150246      
 │                       │       │                  https://bugzilla.redhat.com/2596984                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2596984         
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1502
 │                       │       │                  46                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-118837.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-121299.html        
 │                       │       │                                                                              
 │                       │       │                  https://errata.rockylinux.org/RLSA-2026:118837              
 │                       │       │                                                                              
@@ -12492,7 +12648,7 @@
 │                       │       │                  ce/-/work_items/157                                         
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-150246.html           
 │                       │       │                                                                              
-│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-118837.html       
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-121299.html       
 │                       │       │                                                                              
 │                       │       │                  https://lists.debian.org/debian-lts-announce/2026/12/msg0003
 │                       │       │                  3.html                                                      
@@ -12502,7 +12658,7 @@
 │                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-150246            
 │                       │       ├ PublishedDate   : 2026-12-15T18:17:58.823Z 
-│                       │       ╰ LastModifiedDate: 2026-12-22T06:19:38.72Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T18:19:36.733Z 
 │                       ├ [158] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : passwd@1:4.19.3-2ubuntu2.1 
 │                       │       ├ PkgName         : passwd 
@@ -13436,6 +13592,7 @@
 │                       │       │                           ╰ V3Score : 4.4 
 │                       │       ├ References                                                                    
 │                       │       │                  ─────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:121516            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:49361             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:61581             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:61586             
@@ -13461,7 +13618,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9755-1               
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
-│                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T15:18:49.673Z 
 │                       ├ [175] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
@@ -13510,6 +13667,7 @@
 │                       │       │                           ╰ V3Score : 4.4 
 │                       │       ├ References                                                                    
 │                       │       │                  ─────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:121516            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:50807             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:61581             
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:61586             
@@ -13535,7 +13693,7 @@
 │                       │       │                  https://ubuntu.com/security/notices/USN-9755-1               
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
-│                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T15:18:49.97Z 
 │                       ├ [176] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
@@ -13992,7 +14150,7 @@
                         │     │                  https://go.dev/issue/82374                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97044.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html    
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97044          
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7051                     
                         │     │                  https://www.cve.org/CVERecord?id=CVE-2026-97044          
@@ -14042,7 +14200,7 @@
                         │     │                  https://go.dev/issue/83243                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-119834.html    
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
@@ -14090,7 +14248,7 @@
                         │     │                  https://go.dev/issue/83244                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97049.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-119834.html    
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97049          
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7039                     
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.75Z 
@@ -14140,7 +14298,7 @@
                         │     │                  https://go.dev/issue/83251                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97050.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-119834.html    
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97050          
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7038                     
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.867Z 
@@ -14195,7 +14353,7 @@
                         │     │                  https://go.dev/issue/83349                               
                         │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97053.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-119834.html    
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97053          
                         │     │                  https://pkg.go.dev/vuln/GO-2026-7049                     
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.98Z 
@@ -14260,7 +14418,7 @@
                         │     │                                                                                
                         │     │                  https://linux.oracle.com/cve/CVE-2026-97047.html              
                         │     │                                                                                
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-115888.html         
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html         
                         │     │                                                                                
                         │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047               
                         │     │                                                                                
