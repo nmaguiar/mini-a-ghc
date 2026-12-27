@@ -9544,13 +9544,16 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-415
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec
 │                       │       │                  _intercept.c#L189-L219                                      
 │                       │       │                  https://github.com/sudo-project/sudo/commit/508b5673d73d3cae
 │                       │       │                  ce10ccc3ab46297e34337763                                    
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-155025            
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-155025            
 │                       │       │                                                                              
 │                       │       │                  https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-
