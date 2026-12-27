@@ -343,7 +343,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:93461            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:95365            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-78410       
-│                       │       │                  https://bugzilla.redhat.com/2454956                         
+│                       │       │                  https://bugzilla.redhat.com/2571447                         
 │                       │       │                  https://bugzilla.redhat.com/2494101                         
 │                       │       │                  https://bugzilla.redhat.com/2519646                         
 │                       │       │                  https://bugzilla.redhat.com/2519647                         
@@ -357,7 +357,7 @@
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519646         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519647         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519648         
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521999         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522497         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522684         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2552551         
@@ -13540,13 +13540,16 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-415
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
 │                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec
 │                       │       │                  _intercept.c#L189-L219                                      
 │                       │       │                  https://github.com/sudo-project/sudo/commit/508b5673d73d3cae
 │                       │       │                  ce10ccc3ab46297e34337763                                    
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-155025            
+│                       │       │                                                                              
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-155025            
 │                       │       │                                                                              
 │                       │       │                  https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-
