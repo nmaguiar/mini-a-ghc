@@ -343,7 +343,7 @@
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:93461            
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:95365            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-78410       
-│                       │       │                  https://bugzilla.redhat.com/2571447                         
+│                       │       │                  https://bugzilla.redhat.com/2454956                         
 │                       │       │                  https://bugzilla.redhat.com/2494101                         
 │                       │       │                  https://bugzilla.redhat.com/2519646                         
 │                       │       │                  https://bugzilla.redhat.com/2519647                         
@@ -357,7 +357,7 @@
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519646         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519647         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2519648         
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571450         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521999         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522497         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522684         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2552551         
@@ -14444,7 +14444,7 @@
 │     ╰ Vulnerabilities ─ [0] ╭ VulnerabilityID : CVE-2026-142242 
 │                             ├ VendorIDs                           
 │                             │                  ───────────────────
-│                             │                  GHSA-j78m-9g88-c867
+│                             │                  GO-2026-7051       
 │                             ├ PkgName         : io.jsonwebtoken:jjwt-impl 
 │                             ├ PkgPath         : openaf/openaf.jar 
 │                             ├ PkgIdentifier    ╭ PURL: pkg:maven/io.jsonwebtoken/jjwt-impl@0.13.0 
@@ -14597,15 +14597,15 @@
                         │     ├ CVSS             ─ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
                         │     │                            │           /A:H 
                         │     │                            ╰ V3Score : 7.5 
-                        │     ├ References                                                                
-                        │     │                  ─────────────────────────────────────────────────────────
-                        │     │                  https://go.dev/cl/870223                                 
-                        │     │                  https://go.dev/issue/83243                               
-                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html         
-                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html    
-                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048          
-                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                     
+                        │     ├ References                                                                    
+                        │     │                  ─────────────────────────────────────────────────────────────
+                        │     │                  https://go.dev/cl/870223                                     
+                        │     │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27456
+                        │     │                  https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI    
+                        │     │                  https://linux.oracle.com/cve/CVE-2026-97048.html             
+                        │     │                  https://linux.oracle.com/errata/ELSA-2026-121178.html        
+                        │     │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97048              
+                        │     │                  https://pkg.go.dev/vuln/GO-2026-7037                         
                         │     ├ PublishedDate   : 2026-12-10T22:21:08.653Z 
                         │     ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
                         ├ [2] ╭ VulnerabilityID : CVE-2026-97049 
