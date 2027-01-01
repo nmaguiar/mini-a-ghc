@@ -14492,7 +14492,7 @@
 │     ╰ Vulnerabilities ─ [0] ╭ VulnerabilityID : CVE-2026-142242 
 │                             ├ VendorIDs                           
 │                             │                  ───────────────────
-│                             │                  GO-2026-7051       
+│                             │                  GHSA-j78m-9g88-c867
 │                             ├ PkgName         : io.jsonwebtoken:jjwt-impl 
 │                             ├ PkgPath         : openaf/openaf.jar 
 │                             ├ PkgIdentifier    ╭ PURL: pkg:maven/io.jsonwebtoken/jjwt-impl@0.13.0 
